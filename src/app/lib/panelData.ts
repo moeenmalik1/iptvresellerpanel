@@ -1,3 +1,5 @@
+import { FOUR_K_OTT_LOCALIZED } from "./fourKottSeoContent";
+
 export interface PanelSpec { label: string; value: string; }
 export interface PanelFAQ { q: string; a: string; }
 
@@ -4141,93 +4143,13 @@ const panelLocalizedContent2: Record<string, Record<string, Partial<PanelData>>>
   // 4K OTT IPTV
   // ─────────────────────────────────────────────
   "4k-ott-iptv-reseller-panel": {
-    "es": {
-      tagline: "Panel Reseller 4K OTT IPTV — Streaming 4K Fiable para Revendedores en Crecimiento",
-      description: "4K OTT es un panel de revendedor de IPTV sólido y fiable que ofrece calidad de streaming 4K consistente con un panel de control fácil de usar. Perfecto para revendedores en España que quieren un rendimiento confiable y una gestión de suscripciones sencilla sin complicaciones técnicas.",
-      longDescription: "4K OTT proporciona streaming 4K estable con un panel de control de revendedor intuitivo adecuado para todos los niveles de experiencia. El sistema de créditos es sencillo — compra créditos, activa suscripciones, gestiona usuarios — con soporte completo para Xtream Codes, M3U y cajas MAG. Una excelente opción para revendedores en España que están construyendo su primera base de clientes de IPTV.",
-      features: [
-        "Streaming 4K Ultra HD constante y sin cortes",
-        "Panel de revendedor simple e intuitivo",
-        "Soporte Xtream Codes y M3U",
-        "Compatible con caja MAG y Smart TV",
-        "Sistema de activación rápida de créditos",
-        "Generación de pruebas gratuitas para clientes",
-        "Soporte de streaming en múltiples dispositivos",
-        "Soporte de revendedor por WhatsApp",
-      ],
-      specs: [
-        { label: "Calidad de transmisión", value: "4K Ultra HD" },
-        { label: "Tipos de conexión", value: "Xtream Codes, M3U, MAG" },
-        { label: "Tipo de panel", value: "Panel Fácil de Usar" },
-        { label: "Soporte", value: "WhatsApp Rápido" },
-        { label: "Activación de créditos", value: "Rápida" },
-        { label: "Uptime del servidor", value: "99.5%+" },
-      ],
-      faqs: [
-        { q: "¿Qué es el panel de revendedor 4K OTT IPTV?", a: "4K OTT es un panel de revendedor de IPTV fiable con un panel sencillo para gestionar suscripciones y créditos de IPTV. Soporta streaming 4K a través de Xtream Codes, M3U y conexiones de caja MAG." },
-        { q: "¿Es 4K OTT adecuado para revendedores principiantes en España?", a: "Sí. 4K OTT tiene uno de los paneles de revendedor más fáciles de usar, lo que lo convierte en un excelente punto de partida para los nuevos revendedores de IPTV en España que están aprendiendo el sistema de créditos." },
-        { q: "¿Cómo empiezo con los créditos de revendedor 4K OTT?", a: "Contacta con IPTV Reseller por WhatsApp. Configuraremos tu panel de revendedor 4K OTT y proporcionaremos activación instantánea de créditos para que puedas empezar a crear suscripciones de clientes de inmediato." },
-        { q: "¿Ofrece 4K OTT pruebas gratuitas para clientes?", a: "Sí. El panel 4K OTT incluye herramientas de generación de pruebas para que puedas ofrecer periodos de prueba a tus clientes antes de que se comprometan con una suscripción completa." },
-      ],
-    },
-    "fr": {
-      tagline: "Panneau Revendeur 4K OTT IPTV — Streaming 4K Fiable pour Revendeurs en Croissance",
-      description: "4K OTT est un panneau revendeur IPTV solide et fiable offrant une qualité de streaming 4K constante avec un tableau de bord convivial. Parfait pour les revendeurs en France et en Belgique qui veulent des performances fiables et une gestion des abonnements simple sans complexité technique.",
-      longDescription: "4K OTT offre un streaming 4K stable avec un panneau revendeur intuitif adapté à tous les niveaux d'expérience. Le système de crédits est simple — achetez des crédits, activez des abonnements, gérez vos utilisateurs — avec un support complet pour Xtream Codes, M3U et les boîtiers MAG. Un excellent choix pour les revendeurs en France qui construisent leur première clientèle IPTV.",
-      features: [
-        "Streaming 4K Ultra HD constant et sans coupure",
-        "Tableau de bord revendeur simple et intuitif",
-        "Support Xtream Codes et M3U",
-        "Compatible boîtier MAG et Smart TV",
-        "Système d'activation rapide des crédits",
-        "Génération d'essais gratuits pour les clients",
-        "Support streaming multi-appareils",
-        "Support revendeur via WhatsApp",
-      ],
-      specs: [
-        { label: "Qualité de streaming", value: "4K Ultra HD" },
-        { label: "Types de connexion", value: "Xtream Codes, M3U, MAG" },
-        { label: "Type de panneau", value: "Panneau Facile à Utiliser" },
-        { label: "Support technique", value: "WhatsApp Rapide" },
-        { label: "Activation des crédits", value: "Rapide" },
-        { label: "Uptime du serveur", value: "99.5%+" },
-      ],
-      faqs: [
-        { q: "Qu'est-ce que le panneau revendeur 4K OTT IPTV ?", a: "4K OTT est un panneau revendeur IPTV fiable avec un tableau de bord simple pour gérer les abonnements et crédits IPTV. Il supporte le streaming 4K via Xtream Codes, M3U et les connexions boîtier MAG." },
-        { q: "4K OTT est-il adapté aux revendeurs débutants en France ?", a: "Oui. 4K OTT dispose de l'un des tableaux de bord revendeur les plus conviviaux, ce qui en fait un excellent point de départ pour les nouveaux revendeurs IPTV en France qui apprennent le système de crédits." },
-        { q: "Comment démarrer avec les crédits revendeur 4K OTT ?", a: "Contactez IPTV Reseller sur WhatsApp. Nous configurerons votre panneau revendeur 4K OTT et fournirons une activation instantanée des crédits afin que vous puissiez commencer à créer des abonnements clients immédiatement." },
-        { q: "4K OTT propose-t-il des essais gratuits pour les clients ?", a: "Oui. Le panneau 4K OTT inclut des outils de génération d'essais pour que vous puissiez offrir des périodes de test à vos clients avant qu'ils s'engagent sur un abonnement complet." },
-      ],
-    },
-    "pt": {
-      tagline: "Painel Revendedor 4K OTT IPTV — Streaming 4K Fiável para Revendedores em Crescimento",
-      description: "4K OTT é um painel revendedor de IPTV sólido e fiável que oferece qualidade de streaming 4K consistente com um painel de controlo fácil de usar. Perfeito para revendedores em Portugal e no Brasil que querem desempenho confiável e gestão de subscrições simples sem complexidade técnica.",
-      longDescription: "4K OTT entrega streaming 4K estável com um painel de controlo de revendedor intuitivo adequado para todos os níveis de experiência. O sistema de créditos é simples — compre créditos, ative subscrições, gira utilizadores — com suporte completo para Xtream Codes, M3U e caixas MAG. Uma excelente escolha para revendedores em Portugal que estão a construir a sua primeira base de clientes de IPTV.",
-      features: [
-        "Streaming 4K Ultra HD constante e sem travamentos",
-        "Painel de revendedor simples e intuitivo",
-        "Suporte Xtream Codes e M3U",
-        "Compatível com caixa MAG e Smart TV",
-        "Sistema de ativação rápida de créditos",
-        "Geração de testes gratuitos para clientes",
-        "Suporte de streaming em múltiplos dispositivos",
-        "Suporte ao revendedor via WhatsApp",
-      ],
-      specs: [
-        { label: "Qualidade de streaming", value: "4K Ultra HD" },
-        { label: "Tipos de ligação", value: "Xtream Codes, M3U, MAG" },
-        { label: "Tipo de painel", value: "Painel Fácil de Usar" },
-        { label: "Suporte", value: "WhatsApp Rápido" },
-        { label: "Ativação de créditos", value: "Rápida" },
-        { label: "Disponibilidade do servidor", value: "99.5%+" },
-      ],
-      faqs: [
-        { q: "O que é o painel revendedor 4K OTT IPTV?", a: "4K OTT é um painel revendedor de IPTV fiável com um painel simples para gerir subscrições e créditos de IPTV. Suporta streaming 4K através de Xtream Codes, M3U e ligações de caixa MAG." },
-        { q: "O 4K OTT é adequado para revendedores iniciantes em Portugal?", a: "Sim. O 4K OTT tem um dos painéis de revendedor mais fáceis de usar, tornando-o um excelente ponto de partida para novos revendedores de IPTV em Portugal que estão a aprender o sistema de créditos." },
-        { q: "Como começo com os créditos de revendedor 4K OTT?", a: "Contacte a IPTV Reseller pelo WhatsApp. Iremos configurar o seu painel revendedor 4K OTT e fornecer ativação instantânea de créditos para que possa começar a criar subscrições de clientes de imediato." },
-        { q: "O 4K OTT oferece testes gratuitos para clientes?", a: "Sim. O painel 4K OTT inclui ferramentas de geração de testes para que possa oferecer períodos de teste aos seus clientes antes de se comprometerem com uma subscrição completa." },
-      ],
-    },
+    "en-gb": FOUR_K_OTT_LOCALIZED["en-gb"],
+    "en-au": FOUR_K_OTT_LOCALIZED["en-au"],
+    es: FOUR_K_OTT_LOCALIZED.es,
+    fr: FOUR_K_OTT_LOCALIZED.fr,
+    pt: FOUR_K_OTT_LOCALIZED.pt,
+    sv: FOUR_K_OTT_LOCALIZED.sv,
+    no: FOUR_K_OTT_LOCALIZED.no,
   },
 
   // ─────────────────────────────────────────────
@@ -6616,6 +6538,12 @@ const panelLocalizedContent2: Record<string, Record<string, Partial<PanelData>>>
 };
 
 function localizePanelData(panel: PanelData, locale: string): PanelData {
+  // Approved 4K OTT content takes priority for all 8 locales.
+  if (panel.slug === "4k-ott-iptv-reseller-panel") {
+    const approved = FOUR_K_OTT_LOCALIZED[locale];
+    if (approved) return { ...panel, ...approved };
+  }
+
   if (locale === "en") return panel;
 
   // Check rich localized content map first (sv, no, en-gb, en-au full overrides)

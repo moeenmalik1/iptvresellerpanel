@@ -6,6 +6,7 @@ import Header from "./Header";
 import Footer from "./Footer";
 import { useLocale } from "next-intl";
 import { PanelData, getRelatedPanels } from "../lib/panelData";
+import { FOUR_K_OTT_METADATA } from "../lib/fourKottSeoContent";
 import { PanelLogo } from "./PanelLogos";
 
 const WHATSAPP_URL = "https://wa.me/447463012833?text=Hello%2C%20I%27m%20interested%20in%20starting%20an%20IPTV%20reseller%20business";
@@ -95,11 +96,8 @@ export default function PanelPageTemplate({ panel }: Props) {
         title: "Strong 8K IPTV Reseller Panel | Credits & Features",
         description: "Explore Strong 8K IPTV reseller panel credits, dashboard features, device compatibility, subscription tools and FAQs. Check package terms before ordering.",
       }
-    : panel.slug === "4k-ott-iptv-reseller-panel" && locale === "en"
-    ? {
-        title: "4K OTT IPTV Reseller Panel | Credits & Features",
-        description: "Explore 4K OTT IPTV reseller panel credits, dashboard features, subscription management, device compatibility and FAQs. Review options before ordering.",
-      }
+    : panel.slug === "4k-ott-iptv-reseller-panel" && FOUR_K_OTT_METADATA[locale]
+      ? FOUR_K_OTT_METADATA[locale]
     : panel.slug === "lion-ott-iptv-reseller-panel" && locale === "en"
     ? {
         title: "Lion OTT IPTV Reseller Panel | Credits & Setup",
@@ -248,6 +246,7 @@ export default function PanelPageTemplate({ panel }: Props) {
 
   return (
     <>
+      {panel.slug !== "4k-ott-iptv-reseller-panel" && (<>
       <title>{pageTitle}</title>
       <meta name="description" content={pageDescription} />
       <meta name="keywords" content={[
@@ -277,6 +276,7 @@ export default function PanelPageTemplate({ panel }: Props) {
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content={`${pageTitle} | IPTV Reseller`} />
       <meta name="twitter:description" content={pageDescription} />
+      </>)}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(panelSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
