@@ -2,6 +2,54 @@ import { notFound } from "next/navigation";
 import { getLocalizedPanel, ALL_PANELS } from "@/app/lib/panelData";
 import PanelPageTemplate from "@/app/components/PanelPageTemplate";
 import { setRequestLocale } from "next-intl/server";
+import type { Metadata } from "next";
+import { FOUR_K_OTT_METADATA } from "@/app/lib/fourKottSeoContent";
+
+
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string; slug: string }>;
+}): Promise<Metadata> {
+  const { locale, slug } = await params;
+
+  if (slug !== "4k-ott-iptv-reseller-panel") {
+    return {};
+  }
+
+  const seo = FOUR_K_OTT_METADATA[locale];
+  if (!seo) return {};
+
+  const domain = "https://www.iptvreseller.live";
+  const canonical = `${domain}/${locale}/${slug}`;
+  const locales = ["en", "en-gb", "en-au", "es", "fr", "sv", "pt", "no"];
+
+  return {
+    title: seo.title,
+    description: seo.description,
+    alternates: {
+      canonical,
+      languages: {
+        ...Object.fromEntries(
+          locales.map(l => [l, `${domain}/${l}/${slug}`])
+        ),
+        "x-default": `${domain}/en/${slug}`,
+      },
+    },
+    openGraph: {
+      title: seo.title,
+      description: seo.description,
+      url: canonical,
+      type: "website",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: seo.title,
+      description: seo.description,
+    },
+  };
+}
 
 // Pre-render all 22 dynamic panels across all 8 localized markets (176 unique static routes)
 export async function generateStaticParams() {
