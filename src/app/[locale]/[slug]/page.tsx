@@ -4,6 +4,7 @@ import PanelPageTemplate from "@/app/components/PanelPageTemplate";
 import { setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import { FOUR_K_OTT_METADATA } from "@/app/lib/fourKottSeoContent";
+import { LION_DINO_METADATA } from "@/app/lib/lionDinoSeoMetadata";
 
 
 
@@ -14,11 +15,11 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale, slug } = await params;
 
-  if (slug !== "4k-ott-iptv-reseller-panel") {
-    return {};
-  }
+  const seo =
+    slug === "4k-ott-iptv-reseller-panel"
+      ? FOUR_K_OTT_METADATA[locale]
+      : LION_DINO_METADATA[slug]?.[locale];
 
-  const seo = FOUR_K_OTT_METADATA[locale];
   if (!seo) return {};
 
   const domain = "https://www.iptvreseller.live";

@@ -246,7 +246,11 @@ export default function PanelPageTemplate({ panel }: Props) {
 
   return (
     <>
-      {panel.slug !== "4k-ott-iptv-reseller-panel" && (<>
+      {![
+        "4k-ott-iptv-reseller-panel",
+        "lion-ott-iptv-reseller-panel",
+        "dino-iptv-reseller-panel",
+      ].includes(panel.slug) && (<>
       <title>{pageTitle}</title>
       <meta name="description" content={pageDescription} />
       <meta name="keywords" content={[

@@ -1,4 +1,5 @@
 import { FOUR_K_OTT_LOCALIZED } from "./fourKottSeoContent";
+import { LION_DINO_LOCALIZED } from "./lionDinoSeoContent";
 
 export interface PanelSpec { label: string; value: string; }
 export interface PanelFAQ { q: string; a: string; }
@@ -6543,6 +6544,10 @@ function localizePanelData(panel: PanelData, locale: string): PanelData {
     const approved = FOUR_K_OTT_LOCALIZED[locale];
     if (approved) return { ...panel, ...approved };
   }
+
+  // Approved Lion OTT and Dino IPTV content takes priority for all 8 locales.
+  const approvedPanel = LION_DINO_LOCALIZED[panel.slug]?.[locale];
+  if (approvedPanel) return { ...panel, ...approvedPanel };
 
   if (locale === "en") return panel;
 
