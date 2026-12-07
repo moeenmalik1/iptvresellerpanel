@@ -46,6 +46,12 @@ export default async function proxy(req: NextRequest) {
         return handleAdminAuth(req);
   }
 
+  // Serve the IPTV Reseller 2026 cornerstone page at a bare, non-locale-prefixed
+  // URL instead of letting next-intl redirect it to a locale-prefixed path.
+  if (pathname === "/iptv-reseller-2026-12-7") {
+    return NextResponse.next();
+  }
+
   return intlMiddleware(req);
 }
 
