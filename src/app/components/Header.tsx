@@ -104,6 +104,16 @@ export default function Header() {
 
   // Handle switching languages preserving sub-paths
   const handleLocaleChange = (newLocale: string) => {
+    // The IPTV Reseller 2026 cornerstone page is English-only and lives
+    // at a bare, non-locale-prefixed URL. Switching country from it
+    // should go to that country's own homepage, not a broken
+    // locale-prefixed copy of this page.
+    if (pathname === "/iptv-reseller-2026-12-7") {
+      setLangDropdownOpen(false);
+      router.push(`/${newLocale}`);
+      return;
+    }
+
     const segments = pathname.split("/");
     const supportedLocales = ["en", "en-gb", "en-au", "es", "fr", "sv", "pt", "no"];
 

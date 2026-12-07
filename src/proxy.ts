@@ -52,6 +52,16 @@ export default async function proxy(req: NextRequest) {
     return NextResponse.next();
   }
 
+  // Redirect locale-prefixed variants of the cornerstone page (e.g.
+  // /en-gb/iptv-reseller-2026-12-7) to the canonical bare path above,
+  // since this page is English-only with no per-locale versions.
+  const cornerstoneLocaleMatch = pathname.match(
+    /^\/(en|en-gb|en-au|es|fr|sv|pt|no)\/iptv-reseller-2026-12-7\/?$/
+  );
+  if (cornerstoneLocaleMatch) {
+    return NextResponse.redirect(new URL("/iptv-reseller-2026-12-7", req.url));
+  }
+
   return intlMiddleware(req);
 }
 
