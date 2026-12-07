@@ -101,9 +101,16 @@ const nextConfig: NextConfig = {
       },
 
       // One global English Homepage for all countries and languages
+      // (now the IPTV Reseller 2026 cornerstone page; see src/proxy.ts for the
+      // matching middleware bypass that keeps this path un-redirected by next-intl)
       {
         source: "/",
-        destination: "/en",
+        destination: "/iptv-reseller-2026-12-7",
+        permanent: true,
+      },
+      {
+        source: "/en",
+        destination: "/iptv-reseller-2026-12-7",
         permanent: true,
       },
 
