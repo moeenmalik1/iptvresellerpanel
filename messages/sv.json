@@ -107,5 +107,395 @@
     "a1": "Ja, absolut. Vi stöder IPTV-återförsäljare över hela Sverige med lokala servrar med låg latens, betalningsalternativ i SEK och kanalutbud anpassat för den svenska marknaden.",
     "q2": "Hur fungerar IPTV-resellerkrediter i Sverige?",
     "a2": "Krediter fungerar som valuta på din kontrollpanel. 1 kredit ger 1 månads abonnemang för 1 användare. Du köper krediter till grossistpris i SEK och sätter dina egna konsumentpriser, och behåller 100 % av vinstmarginalen."
+  },
+  "homepage2026": {
+    "home": "Hem",
+    "guidesCrumb": "Guider",
+    "pageCrumb": "IPTV-återförsäljare 2026",
+    "meta": {
+      "title": "IPTV-återförsäljare 2026: Guide till paneler, krediter och grossistpriser | IPTV Reseller",
+      "description": "Jämför IPTV-återförsäljarpaneler, grossistkrediter, installationssteg och kostnader för 2026. En praktisk köpguide för nya och växande återförsäljare."
+    },
+    "hero": {
+      "chipBold": "2026 års guide",
+      "chipRest": " · Paneler, krediter och grossistpriser",
+      "h1Prefix": "Guiden för ",
+      "h1Accent": "IPTV-återförsäljare",
+      "h1Suffix": " 2026",
+      "lead": "Jämför IPTV-återförsäljarpaneler, grossistkreditpaket, installationssteg och verkliga kostnader innan du binder dig till en leverantör. Skapad för nya och växande återförsäljare som vill ha en tydlig, praktisk utgångspunkt.",
+      "alt": "Guiden täcker paneltyper, kreditprissättning, en marginalkalkylator, en checklista för uppstart samt regionspecifika noteringar för Storbritannien, USA, Australien, Europa och andra regioner.",
+      "ctaPrimary": "Chatta på WhatsApp",
+      "ctaSecondary": "Se priser",
+      "micro": [
+        "Ingen fast minsta beställning",
+        "Underåterförsäljarnivåer stöds",
+        "Support via WhatsApp"
+      ]
+    },
+    "dashboard": {
+      "title": "Återförsäljarpanel",
+      "sample": "EXEMPELDATA",
+      "statLabels": [
+        "Aktiva kunder",
+        "Krediter kvar",
+        "Denna månaden"
+      ],
+      "recentActivations": "Senaste aktiveringar",
+      "tableHeaders": [
+        "Kund",
+        "Paket",
+        "Status",
+        "Dagar"
+      ],
+      "statusActive": "Aktiv",
+      "controls": [
+        "+ Ny aktivering",
+        "Fyll på krediter",
+        "Exportera rapport"
+      ],
+      "ribbonTitle": "Illustrativ vy av panelen",
+      "ribbonSub": "ingen riktig kunddata"
+    },
+    "metrics": [
+      {
+        "value": "120–500",
+        "label": "Krediter per paket"
+      },
+      {
+        "value": "WhatsApp",
+        "label": "Huvudsaklig supportkanal"
+      },
+      {
+        "value": "5 regioner",
+        "label": "Täcks i den här guiden"
+      },
+      {
+        "value": "6 paneler",
+        "label": "Typer som jämförs nedan"
+      }
+    ],
+    "overview": {
+      "eyebrow": "Översikt",
+      "h2": "Så här fungerar IPTV-återförsäljning i praktiken",
+      "p1": "En IPTV-återförsäljare köper grossistkrediter från en leverantör och använder en återförsäljarpanel för att aktivera och administrera enskilda kunders abonnemang. Istället för att sälja ett konto i taget arbetar återförsäljare genom en panel som håller styr på kreditsaldo, kundstatus och förnyelser.",
+      "p2": "Affärsmodellen fungerar bäst när en återförsäljare behandlar den som vilken annan tjänsteverksamhet som helst: välj ett marknad, förstå kostnaderna, dokumentera dina egna policyer och håll kunderna informerade om vad de köper och hur support fungerar.",
+      "quote": "Återförsäljarmodellen flyttar över hanteringsarbetet till dig — vilket är avvägningen mot bättre marginaler jämfört med att köpa enskilda abonnemang i detaljhandeln."
+    },
+    "flowSteps": [
+      {
+        "title": "Köp grossistkrediter",
+        "body": "Köp ett kreditpaket från en leverantör till grossistpris."
+      },
+      {
+        "title": "Aktivera kundkonton",
+        "body": "Använd panelen för att skapa och konfigurera varje kunds abonnemang."
+      },
+      {
+        "title": "Hantera förnyelser och support",
+        "body": "Håll koll på utgångsdatum, hantera förnyelser och svara på kundärenden."
+      },
+      {
+        "title": "Återinvestera i fler krediter",
+        "body": "Fyll på ditt kreditsaldo i takt med att kundbasen växer."
+      }
+    ],
+    "panelsSection": {
+      "eyebrow": "Paneltyper",
+      "h2": "Sex typer av återförsäljarpaneler att känna till",
+      "lead": "De flesta återförsäljarpaneler kombinerar flera av dessa funktioner — så här fungerar var och en.",
+      "note": "Vilka funktioner som finns varierar mellan leverantör och panelversion — bekräfta vad en specifik panel faktiskt innehåller innan du köper."
+    },
+    "panels": [
+      {
+        "icon": "📺",
+        "title": "Panel för livekanaler",
+        "desc": "Administrera kanalpaket och -listor för kundkonton från ett panel.",
+        "tag": "Vanligast"
+      },
+      {
+        "icon": "🎬",
+        "title": "VOD- och seriepanel",
+        "desc": "Organisera bibliotek med filmer och serier on demand tillsammans med åtkomst till livekanaler.",
+        "tag": "Innehållsbibliotek"
+      },
+      {
+        "icon": "👥",
+        "title": "Underåterförsäljarpanel",
+        "desc": "Låt betrodda underåterförsäljare skapa och administrera sina egna kundkonton under ditt varumärke.",
+        "tag": "Flera nivåer"
+      },
+      {
+        "icon": "💳",
+        "title": "Kredit- och faktureringspanel",
+        "desc": "Håll koll på kreditsaldon, påfyllningar och kundaktiveringar på ett och samma ställe.",
+        "tag": "Ekonomi"
+      },
+      {
+        "icon": "📱",
+        "title": "Enhets- och apppanel",
+        "desc": "Se vilka appar och enheter kunderna använder och administrera vilka spelare som stöds.",
+        "tag": "Kompatibilitet"
+      },
+      {
+        "icon": "🎫",
+        "title": "Support- och ärendepanel",
+        "desc": "Logga kundärenden och följ upp lösningen så att inga förnyelser faller mellan stolarna.",
+        "tag": "Kundlojalitet"
+      }
+    ],
+    "creditsSection": {
+      "eyebrow": "Krediter och grossistpriser",
+      "h2": "Så jämförs grossistpriser på krediter vanligtvis",
+      "lead": "Allmänna mönster på marknaden — faktiska priser och villkor varierar mellan leverantörer, så bekräfta aktuella tal innan du köper."
+    },
+    "comparisonHeaders": [
+      "Faktor",
+      "Små leverantörer",
+      "Medelstora leverantörer",
+      "Stora / långsamma leverantörer"
+    ],
+    "comparisonRows": [
+      [
+        "Minsta beställning",
+        "Ingen fast minimigräns",
+        "Varierar beroende på leverantör",
+        "Ofta 50+ krediter"
+      ],
+      [
+        "Typiskt styckpris",
+        "0,70–1,00 $ / kredit",
+        "0,90–1,30 $ / kredit",
+        "1,00–1,60 $ / kredit"
+      ],
+      [
+        "Supportkanal",
+        "WhatsApp + ärenden i panelen",
+        "Varierar",
+        "Endast e-post (långsammare)"
+      ],
+      [
+        "Återförsäljarpanel",
+        "Ingår",
+        "Ibland mot extra kostnad",
+        "Ingår sällan"
+      ],
+      [
+        "Underåterförsäljarnivåer",
+        "Stöds",
+        "Varierar",
+        "Stöds sällan"
+      ]
+    ],
+    "pricingSection": {
+      "eyebrow": "Priser",
+      "h2": "Exempel på grossistkreditpaket",
+      "lead": "Exempelpaket som för närvarande annonseras på kontaktsidan — bekräfta aktuella priser innan du beställer."
+    },
+    "pricing": [
+      {
+        "tier": "Starter",
+        "credits": "120 krediter",
+        "cost": "120 $",
+        "desc": "Ett startpaket för att testa marknaden med en liten kundbas.",
+        "features": [
+          "~1,00 $ per kredit",
+          "Tillgång till återförsäljarpanel",
+          "Support via WhatsApp"
+        ],
+        "cta": "Fråga om denna paket"
+      },
+      {
+        "popular": "Mest populär",
+        "tier": "Growth",
+        "credits": "200 krediter",
+        "cost": "180 $",
+        "desc": "Ett balanserat paket för återförsäljare som aktivt bygger upp sin kundbas.",
+        "features": [
+          "0,90 $ per kredit",
+          "Tillgång till återförsäljarpanel",
+          "Underåterförsäljarnivå tillgänglig",
+          "Support via WhatsApp"
+        ],
+        "cta": "Fråga om denna paket"
+      },
+      {
+        "tier": "Scale",
+        "credits": "500 krediter",
+        "cost": "350 $",
+        "desc": "Ett större paket för etablerade återförsäljare med högre månadsvolym.",
+        "features": [
+          "0,70 $ per kredit",
+          "Tillgång till återförsäljarpanel",
+          "Underåterförsäljarnivå tillgänglig",
+          "Prioriterad WhatsApp-support"
+        ],
+        "cta": "Fråga om denna paket"
+      }
+    ],
+    "calculator": {
+      "packLabel": "Kreditpaket",
+      "retailLabel": "Ditt återförsäljningspris per kund ($)",
+      "costPerCredit": "Kostnad per kredit",
+      "estMargin": "Uppskattad vinstmarginal",
+      "estRevenue": "Uppskattad intäkt för fullt paket",
+      "note": "Endast illustrativt — faktiska marginaler beror på din leverantörs villkor, kundbortfall, förnyelsegrad och supportkostnader."
+    },
+    "guideSection": {
+      "eyebrow": "Startguide",
+      "h2": "Fyra steg för att komma igång"
+    },
+    "checklistSection": {
+      "eyebrow": "Checklista",
+      "h2": "Bekräfta dessa sex saker innan du lanserar"
+    },
+    "checklist": [
+      "Bekräfta leverantörens distributionsrättigheter för ditt målland",
+      "Testa panelens kompatibilitet med enheter och appar innan lansering",
+      "Skriv din egen policy för återbetalning och förnyelse",
+      "Sätt förväntningar på supportens svarstider för kunderna",
+      "Håll koll på kreditanvändningen så att du inte tar slut mitt i en förnyelsecykel",
+      "Spara en logg över varje kundaktivering för din egen bokföring"
+    ],
+    "regionSection": {
+      "eyebrow": "Per region",
+      "h2": "Regionspecifika noteringar för återförsäljare"
+    },
+    "regionTabs": [
+      {
+        "key": "uk",
+        "label": "🇬🇧 Storbritannien"
+      },
+      {
+        "key": "us",
+        "label": "🇺🇸 USA"
+      },
+      {
+        "key": "au",
+        "label": "🇦🇺 Australien"
+      },
+      {
+        "key": "eu",
+        "label": "🇪🇺 Europa"
+      },
+      {
+        "key": "other",
+        "label": "🌐 Internationellt"
+      }
+    ],
+    "regionContent": {
+      "uk": {
+        "title": "För återförsäljare i Storbritannien",
+        "body": "Kontrollera supporttider för kunder i Storbritannien, hantering av betalningar i GBP, enhetskompatibilitet och om leverantören har rättigheter till innehållet som erbjuds i Storbritannien. Fråga hur moms samt konsumentens rätt till uppsägning och återbetalning gäller för din verksamhet. Anta inte att en tjänst som är godkänd på annat håll automatiskt är licensierad för distribution i Storbritannien."
+      },
+      "us": {
+        "title": "För återförsäljare i USA",
+        "body": "Kontrollera rättigheterna att distribuera innehåll i USA, ansvar för betalningar och omsättningsskatt, täckning för kundsupport samt enhetskompatibilitet. Bekräfta leverantörens svarstider över olika amerikanska tidszoner och sätt dina egna villkor för återbetalning och förnyelse skriftligt."
+      },
+      "au": {
+        "title": "För återförsäljare i Australien",
+        "body": "Kontrollera om tjänsten är godkänd för australiensiska kunder, om kunderna kan få support under lokala tider, och hur GST och konsumentskydd tillämpas. Fråga om vilka appar och enheter som stöds innan du marknadsför ett paket."
+      },
+      "eu": {
+        "title": "För återförsäljare i Europa",
+        "body": "Rättigheter och konsumentskyldigheter varierar mellan länder. Kontrollera licensterritorier, support på lokalt språk, momshantering, konsumentregler, betalningsmetoder och krav på dataskydd. Behandla inte alla EU-länder som en enda licensmarknad."
+      },
+      "other": {
+        "title": "För internationella återförsäljare",
+        "body": "Börja med det specifika land där du ska erbjuda tjänsten. Bekräfta distributionsrättigheter, lokala konsumentregler, betalningsmöjligheter, supporttider och enhetskompatibilitet. Ett erbjudande i flera länder kan kräva separata rättigheter och policyer per territorium."
+      }
+    },
+    "faqSection": {
+      "eyebrow": "Vanliga frågor",
+      "h2": "Vanliga frågor"
+    },
+    "faqs": [
+      {
+        "q": "Vad är skillnaden mellan en IPTV-prenumeration och en IPTV-återförsäljarpanel?",
+        "a": "En prenumeration är vanligtvis ett konto för slutanvändaren som vill titta på innehåll. En återförsäljarpanel är en hanteringspanel som ett företag använder för att skapa, övervaka och administrera många kundprenumerationer, beroende på leverantörens egna behörigheter och villkor."
+      },
+      {
+        "q": "Hur mycket kostar en IPTV-återförsäljarpanel?",
+        "a": "Kostnaden beror på leverantören, panelen, paketets storlek och vilka funktioner som ingår. IPTV Reseller annonserar för närvarande exempelpaket på 120 krediter för 120 $, 200 krediter för 180 $ och 500 krediter för 350 $ på sin kontaktsida, där större volym vanligtvis sänker kostnaden per kredit."
+      },
+      {
+        "q": "Är det lagligt att sälja vidare IPTV-tjänster?",
+        "a": "IPTV-tekniken i sig har många legitima användningsområden. Lagligheten för ett specifikt erbjudande beror på innehållsrättigheter, distributionsrättigheter, var du befinner dig och hur verksamheten faktiskt bedrivs — den här sidan utgör inte juridisk rådgivning."
+      },
+      {
+        "q": "Hur många kunder kan ett kreditpaket försörja?",
+        "a": "Det beror på hur många månaders åtkomst varje kundaktivering använder och hur din leverantör räknar krediter per aktivering — kontrollera de specifika villkoren för ditt paket innan du planerar din kapacitet."
+      },
+      {
+        "q": "Kan jag ha underåterförsäljare under mitt eget konto?",
+        "a": "Många paneler har stöd för en underåterförsäljarnivå så att betrodda partners kan administrera sina egna kunder under ditt konto — bekräfta att detta är aktiverat innan du lovar det till en partner."
+      },
+      {
+        "q": "Vilka enheter och appar brukar stödjas?",
+        "a": "Kompatibiliteten varierar mellan panel och leverantör. Kontrollera kompatibiliteten med de specifika appar och enheter som dina målkunder faktiskt använder innan du marknadsför ett paket för dem."
+      },
+      {
+        "q": "Hur fungerar förnyelser vanligtvis?",
+        "a": "Hanteringen av förnyelser varierar mellan leverantör och panel — vissa erbjuder automatiska påminnelser, andra lämnar uppföljningen av förnyelser till återförsäljaren. Bestäm och dokumentera din egen förnyelseprocess, oavsett vad panelen erbjuder."
+      },
+      {
+        "q": "Vilken support kan jag förvänta mig som återförsäljare?",
+        "a": "Supportkanaler och svarstider varierar mellan leverantörer. WhatsApp och ärendehantering i panelen tenderar att vara snabbare än enbart e-postsupport för tidskritiska frågor."
+      },
+      {
+        "q": "Hur jämför jag grossistpriser på krediter mellan leverantörer?",
+        "a": "Jämför den faktiska kostnaden per kredit för den paketstorlek du faktiskt planerar att köpa, inte bara det annonserade paketpriset, och väg in supportkvalitet och panelfunktioner tillsammans med priset."
+      }
+    ],
+    "ctaSection": {
+      "eyebrow": "Redo att komma igång?",
+      "h2": "Få aktuella kreditpriser via WhatsApp",
+      "p": "Skicka ett meddelande direkt till teamet för aktuella paketpriser, panelåtkomst och hjälp med installationen.",
+      "whatsapp": "Chatta på WhatsApp",
+      "contact": "Visa kontaktsidan",
+      "note": "Vanligtvis svar inom samma arbetsdag"
+    },
+    "relatedSection": {
+      "eyebrow": "Fortsätt utforska",
+      "h2": "Relaterade sidor"
+    },
+    "relatedLinks": [
+      {
+        "href": "/contact",
+        "eyebrow": "Kom igång",
+        "title": "Kontakt och priser",
+        "desc": "Se aktuella priser för kreditpaket och hör av dig via WhatsApp."
+      },
+      {
+        "href": "/about",
+        "eyebrow": "Företaget",
+        "title": "Om IPTV Reseller",
+        "desc": "Läs mer om hur tjänsten är positionerad för återförsäljare."
+      },
+      {
+        "href": "/disclaimer",
+        "eyebrow": "Juridiskt",
+        "title": "Ansvarsfriskrivning",
+        "desc": "Läs webbplatsens ansvarsfriskrivning innan du fattar affärsbeslut."
+      },
+      {
+        "href": "/editorial-guidelines",
+        "eyebrow": "Redaktionellt",
+        "title": "Redaktionella riktlinjer",
+        "desc": "Så researchas och granskas innehållet på den här webbplatsen."
+      },
+      {
+        "href": "/guides",
+        "eyebrow": "Guider",
+        "title": "Fler återförsäljarguider",
+        "desc": "Utforska fler guider om paneler, krediter och installation."
+      },
+      {
+        "href": "/sitemap",
+        "eyebrow": "Utforska",
+        "title": "Fullständig webbplatskarta",
+        "desc": "Se alla sidor som finns tillgängliga på webbplatsen."
+      }
+    ],
+    "waText": "Hej! Jag är intresserad av IPTV-återförsäljarens kreditpaket — kan du dela aktuella priser?"
   }
 }

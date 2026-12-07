@@ -107,5 +107,395 @@
     "a1": "Oui, absolument. Nous soutenons pleinement les revendeurs IPTV en France avec des serveurs européens à faible latence, des paiements en euros et des listes de chaînes optimisées pour le public français.",
     "q2": "Comment fonctionnent les crédits de revendeur IPTV en France ?",
     "a2": "Les crédits agissent comme une devise dans votre panneau. 1 crédit offre 1 mois d'abonnement pour 1 utilisateur. Vous achetez des crédits en gros en euros et fixez vos propres prix de vente, conservant 100% de la marge bénéficiaire."
+  },
+  "homepage2026": {
+    "home": "Accueil",
+    "guidesCrumb": "Guides",
+    "pageCrumb": "Revendeur IPTV 2026",
+    "meta": {
+      "title": "Revendeur IPTV 2026 : Guide des panels, crédits et tarifs de gros | IPTV Reseller",
+      "description": "Comparez les panels revendeur IPTV, les crédits de gros, les étapes de mise en place et les coûts pour 2026. Un guide d'achat pratique pour les revendeurs débutants et en croissance."
+    },
+    "hero": {
+      "chipBold": "Guide 2026",
+      "chipRest": " · Panels, crédits et tarifs de gros",
+      "h1Prefix": "Le ",
+      "h1Accent": "Guide",
+      "h1Suffix": " du revendeur IPTV 2026",
+      "lead": "Comparez les panels revendeur IPTV, les forfaits de crédits de gros, les étapes de mise en place et les coûts réels avant de vous engager avec un fournisseur. Conçu pour les revendeurs débutants et en croissance qui veulent un point de départ clair et concret.",
+      "alt": "Ce guide couvre les types de panel, la tarification des crédits, un calculateur de marge, une check-list de mise en place et des notes spécifiques par région pour le Royaume-Uni, les États-Unis, l'Australie, l'Europe et au-delà.",
+      "ctaPrimary": "Discuter sur WhatsApp",
+      "ctaSecondary": "Voir les tarifs",
+      "micro": [
+        "Aucune commande minimale fixe",
+        "Niveaux de sous-revendeur disponibles",
+        "Support via WhatsApp"
+      ]
+    },
+    "dashboard": {
+      "title": "Tableau de bord revendeur",
+      "sample": "DONNÉES D'EXEMPLE",
+      "statLabels": [
+        "Clients actifs",
+        "Crédits restants",
+        "Ce mois-ci"
+      ],
+      "recentActivations": "Activations récentes",
+      "tableHeaders": [
+        "Client",
+        "Forfait",
+        "Statut",
+        "Jours"
+      ],
+      "statusActive": "Actif",
+      "controls": [
+        "+ Nouvelle activation",
+        "Recharger les crédits",
+        "Exporter le rapport"
+      ],
+      "ribbonTitle": "Aperçu illustratif du panel",
+      "ribbonSub": "pas de vraies données clients"
+    },
+    "metrics": [
+      {
+        "value": "120-500",
+        "label": "Crédits par forfait"
+      },
+      {
+        "value": "WhatsApp",
+        "label": "Canal de support principal"
+      },
+      {
+        "value": "5 régions",
+        "label": "Couvertes dans ce guide"
+      },
+      {
+        "value": "6 panels",
+        "label": "Types comparés ci-dessous"
+      }
+    ],
+    "overview": {
+      "eyebrow": "Aperçu",
+      "h2": "Comment fonctionne réellement la revente IPTV",
+      "p1": "Un revendeur IPTV achète des crédits de gros auprès d'un fournisseur et utilise un panel revendeur pour activer et gérer les abonnements individuels de ses clients. Plutôt que de vendre un compte à la fois, les revendeurs travaillent via un tableau de bord qui suit les soldes de crédits, le statut des clients et les renouvellements.",
+      "p2": "Ce modèle économique fonctionne le mieux lorsqu'un revendeur le traite comme n'importe quelle autre activité de service : choisir un marché, comprendre les coûts, rédiger ses propres politiques et tenir les clients informés de ce qu'ils achètent et du fonctionnement du support.",
+      "quote": "Le modèle de revente vous transfère la charge de gestion — c'est la contrepartie de marges plus intéressantes que l'achat d'abonnements individuels au prix public."
+    },
+    "flowSteps": [
+      {
+        "title": "Achetez des crédits de gros",
+        "body": "Achetez un forfait de crédits auprès d'un fournisseur à un tarif de gros."
+      },
+      {
+        "title": "Activez les comptes clients",
+        "body": "Utilisez le panel pour créer et configurer les abonnements de chaque client."
+      },
+      {
+        "title": "Gérez les renouvellements et le support",
+        "body": "Suivez les dates d'expiration, gérez les renouvellements et répondez aux demandes des clients."
+      },
+      {
+        "title": "Réinvestissez dans d'autres crédits",
+        "body": "Rechargez votre solde de crédits à mesure que votre clientèle grandit."
+      }
+    ],
+    "panelsSection": {
+      "eyebrow": "Types de panel",
+      "h2": "Six types de panel revendeur à connaître",
+      "lead": "La plupart des tableaux de bord revendeur combinent plusieurs de ces fonctions — voici ce que couvre chacune d'elles.",
+      "note": "La disponibilité des fonctionnalités varie selon le fournisseur et la version du panel — vérifiez ce qu'inclut réellement un panel donné avant d'acheter."
+    },
+    "panels": [
+      {
+        "icon": "📺",
+        "title": "Panel Chaînes en direct",
+        "desc": "Gérez les bouquets et listes de chaînes en direct des comptes clients depuis un seul tableau de bord.",
+        "tag": "Le plus courant"
+      },
+      {
+        "icon": "🎬",
+        "title": "Panel VOD et séries",
+        "desc": "Organisez les bibliothèques de films et séries à la demande en plus de l'accès aux chaînes en direct.",
+        "tag": "Bibliothèque de contenu"
+      },
+      {
+        "icon": "👥",
+        "title": "Panel sous-revendeur",
+        "desc": "Permettez à des sous-revendeurs de confiance de créer et gérer leurs propres comptes clients sous votre marque.",
+        "tag": "Multi-niveaux"
+      },
+      {
+        "icon": "💳",
+        "title": "Panel crédits et facturation",
+        "desc": "Suivez les soldes de crédits, les recharges et les activations clients dans un seul registre.",
+        "tag": "Finance"
+      },
+      {
+        "icon": "📱",
+        "title": "Panel appareils et applications",
+        "desc": "Consultez les applications et appareils utilisés par vos clients et gérez les lecteurs pris en charge.",
+        "tag": "Compatibilité"
+      },
+      {
+        "icon": "🎫",
+        "title": "Panel support et tickets",
+        "desc": "Enregistrez les problèmes des clients et suivez leur résolution pour que les renouvellements ne vous échappent pas.",
+        "tag": "Fidélisation"
+      }
+    ],
+    "creditsSection": {
+      "eyebrow": "Crédits et tarifs de gros",
+      "h2": "Comment se comparent généralement les tarifs de crédits de gros",
+      "lead": "Tendances générales du marché — les tarifs et conditions réels varient selon le fournisseur, vérifiez donc les chiffres actuels avant d'acheter."
+    },
+    "comparisonHeaders": [
+      "Facteur",
+      "Petits fournisseurs",
+      "Fournisseurs moyens",
+      "Gros fournisseurs / lents"
+    ],
+    "comparisonRows": [
+      [
+        "Commande minimale",
+        "Aucun minimum fixe",
+        "Variable selon le fournisseur",
+        "Souvent 50+ crédits"
+      ],
+      [
+        "Coût unitaire typique",
+        "0,70–1,00 $ / crédit",
+        "0,90–1,30 $ / crédit",
+        "1,00–1,60 $ / crédit"
+      ],
+      [
+        "Canal de support",
+        "WhatsApp + tickets du panel",
+        "Variable",
+        "E-mail uniquement (plus lent)"
+      ],
+      [
+        "Tableau de bord revendeur",
+        "Inclus",
+        "Parfois en option payante",
+        "Rarement inclus"
+      ],
+      [
+        "Niveaux de sous-revendeur",
+        "Disponibles",
+        "Variable",
+        "Rarement disponibles"
+      ]
+    ],
+    "pricingSection": {
+      "eyebrow": "Tarifs",
+      "h2": "Exemples de forfaits de crédits de gros",
+      "lead": "Forfaits d'exemple actuellement affichés sur la page de contact — vérifiez les tarifs en vigueur avant de commander."
+    },
+    "pricing": [
+      {
+        "tier": "Starter",
+        "credits": "120 crédits",
+        "cost": "120 $",
+        "desc": "Un forfait de départ pour tester le marché avec une petite clientèle.",
+        "features": [
+          "~1,00 $ par crédit",
+          "Accès au tableau de bord revendeur",
+          "Support WhatsApp"
+        ],
+        "cta": "Demander ce forfait"
+      },
+      {
+        "popular": "Le plus populaire",
+        "tier": "Growth",
+        "credits": "200 crédits",
+        "cost": "180 $",
+        "desc": "Un forfait équilibré pour les revendeurs qui développent activement leur clientèle.",
+        "features": [
+          "0,90 $ par crédit",
+          "Accès au tableau de bord revendeur",
+          "Niveau sous-revendeur disponible",
+          "Support WhatsApp"
+        ],
+        "cta": "Demander ce forfait"
+      },
+      {
+        "tier": "Scale",
+        "credits": "500 crédits",
+        "cost": "350 $",
+        "desc": "Un forfait plus important pour les revendeurs établis à volume mensuel plus élevé.",
+        "features": [
+          "0,70 $ par crédit",
+          "Accès au tableau de bord revendeur",
+          "Niveau sous-revendeur disponible",
+          "Support WhatsApp prioritaire"
+        ],
+        "cta": "Demander ce forfait"
+      }
+    ],
+    "calculator": {
+      "packLabel": "Forfait de crédits",
+      "retailLabel": "Votre prix de vente par client ($)",
+      "costPerCredit": "Coût par crédit",
+      "estMargin": "Marge bénéficiaire estimée",
+      "estRevenue": "Revenu estimé pour le forfait complet",
+      "note": "À titre indicatif uniquement — les marges réelles dépendent des conditions de votre fournisseur, du taux d'attrition, du taux de renouvellement et des coûts de support."
+    },
+    "guideSection": {
+      "eyebrow": "Guide de mise en place",
+      "h2": "Quatre étapes pour démarrer"
+    },
+    "checklistSection": {
+      "eyebrow": "Check-list",
+      "h2": "Avant de vous lancer, vérifiez ces six points"
+    },
+    "checklist": [
+      "Confirmez les droits de distribution du fournisseur pour votre pays cible",
+      "Testez la compatibilité du panel avec les appareils et applications avant le lancement",
+      "Rédigez votre propre politique de remboursement et de renouvellement",
+      "Définissez vos délais de réponse au support pour vos clients",
+      "Suivez votre consommation de crédits pour ne pas en manquer en plein cycle de renouvellement",
+      "Conservez un enregistrement de chaque activation client pour votre propre comptabilité"
+    ],
+    "regionSection": {
+      "eyebrow": "Par région",
+      "h2": "Notes spécifiques par région pour les revendeurs"
+    },
+    "regionTabs": [
+      {
+        "key": "uk",
+        "label": "🇬🇧 Royaume-Uni"
+      },
+      {
+        "key": "us",
+        "label": "🇺🇸 États-Unis"
+      },
+      {
+        "key": "au",
+        "label": "🇦🇺 Australie"
+      },
+      {
+        "key": "eu",
+        "label": "🇪🇺 Europe"
+      },
+      {
+        "key": "other",
+        "label": "🌐 International"
+      }
+    ],
+    "regionContent": {
+      "uk": {
+        "title": "Pour les revendeurs au Royaume-Uni",
+        "body": "Vérifiez les horaires de support client au Royaume-Uni, la gestion des paiements en GBP, la compatibilité des appareils et si le fournisseur détient les droits sur le contenu proposé au Royaume-Uni. Demandez comment s'appliquent la TVA et les exigences de résiliation ou de remboursement pour les consommateurs. Évitez de supposer qu'un service approuvé ailleurs est automatiquement autorisé pour une distribution au Royaume-Uni."
+      },
+      "us": {
+        "title": "Pour les revendeurs aux États-Unis",
+        "body": "Vérifiez les droits de distribution du contenu aux États-Unis, les responsabilités en matière de paiement et de taxe de vente, la couverture du support client et la compatibilité des appareils. Confirmez les délais de réponse du fournisseur selon les fuseaux horaires américains et mettez par écrit vos propres conditions de remboursement et de renouvellement."
+      },
+      "au": {
+        "title": "Pour les revendeurs en Australie",
+        "body": "Vérifiez si le service est autorisé pour le public australien, si les clients peuvent obtenir du support aux heures locales, et comment s'appliquent la TPS (GST) et les protections du consommateur. Renseignez-vous sur les applications et appareils compatibles avant de promouvoir une offre."
+      },
+      "eu": {
+        "title": "Pour les revendeurs en Europe",
+        "body": "Les droits et obligations envers les consommateurs varient selon le pays. Vérifiez les territoires de licence, le support en langue locale, la gestion de la TVA, les règles de protection des consommateurs, les moyens de paiement et les exigences de confidentialité des données. Ne traitez pas tous les pays de l'UE comme un seul marché de licence."
+      },
+      "other": {
+        "title": "Pour les revendeurs à l'international",
+        "body": "Commencez par le pays précis où vous proposerez le service. Vérifiez l'autorisation de distribution, les règles locales de protection des consommateurs, l'accès aux moyens de paiement, les horaires de support et la compatibilité des appareils. Une offre multi-pays peut nécessiter des droits et des politiques distincts par territoire."
+      }
+    },
+    "faqSection": {
+      "eyebrow": "FAQ",
+      "h2": "Questions fréquentes"
+    },
+    "faqs": [
+      {
+        "q": "Quelle est la différence entre un abonnement IPTV et un panel revendeur IPTV ?",
+        "a": "Un abonnement est généralement un compte destiné à l'utilisateur final pour regarder du contenu. Un panel revendeur est un tableau de bord de gestion utilisé par une entreprise pour créer, surveiller et administrer de nombreux abonnements clients, selon les autorisations et conditions propres au fournisseur."
+      },
+      {
+        "q": "Combien coûte un panel revendeur IPTV ?",
+        "a": "Le coût dépend du fournisseur, du panel, de la taille du forfait et des fonctionnalités incluses. IPTV Reseller propose actuellement des forfaits d'exemple de 120 crédits pour 120 $, 200 crédits pour 180 $ et 500 crédits pour 350 $ sur sa page de contact, les volumes plus importants réduisant généralement le coût par crédit."
+      },
+      {
+        "q": "Est-il légal de revendre des services IPTV ?",
+        "a": "La technologie IPTV en elle-même a de nombreux usages légitimes. La légalité d'une offre précise dépend des droits de contenu, des droits de distribution, de votre localisation et de la façon dont l'activité est réellement exploitée — cette page ne constitue pas un conseil juridique."
+      },
+      {
+        "q": "Combien de clients un forfait de crédits peut-il prendre en charge ?",
+        "a": "Cela dépend du nombre de mois d'accès que consomme chaque activation client et de la façon dont votre fournisseur comptabilise les crédits par activation — vérifiez les conditions précises de votre forfait avant de planifier votre capacité."
+      },
+      {
+        "q": "Puis-je avoir des sous-revendeurs sous mon propre compte ?",
+        "a": "De nombreux panels proposent un niveau sous-revendeur permettant à des partenaires de confiance de gérer leurs propres clients sous votre compte — vérifiez que cette fonctionnalité est activée avant de la promettre à un partenaire."
+      },
+      {
+        "q": "Quels appareils et applications sont généralement pris en charge ?",
+        "a": "La compatibilité varie selon le panel et le fournisseur. Vérifiez la compatibilité avec les applications et appareils précis utilisés par vos clients cibles avant de leur proposer un forfait."
+      },
+      {
+        "q": "Comment fonctionnent généralement les renouvellements ?",
+        "a": "La gestion des renouvellements varie selon le fournisseur et le panel — certains offrent des rappels automatiques, d'autres laissent le suivi au revendeur. Définissez et documentez votre propre processus de renouvellement, quel que soit ce que propose le panel."
+      },
+      {
+        "q": "À quel support puis-je m'attendre en tant que revendeur ?",
+        "a": "Les canaux de support et les délais de réponse varient selon les fournisseurs. WhatsApp et les tickets intégrés au panel ont tendance à être plus rapides qu'un support uniquement par e-mail pour les demandes urgentes."
+      },
+      {
+        "q": "Comment comparer les tarifs de crédits de gros entre fournisseurs ?",
+        "a": "Comparez le coût effectif par crédit pour la taille de forfait que vous envisagez réellement d'acheter, pas seulement le prix affiché du forfait, et tenez compte aussi de la qualité du support et des fonctionnalités du panel, en plus du prix."
+      }
+    ],
+    "ctaSection": {
+      "eyebrow": "Prêt à démarrer ?",
+      "h2": "Obtenez les tarifs actuels des crédits sur WhatsApp",
+      "p": "Contactez directement l'équipe pour connaître les tarifs actuels des forfaits, l'accès au panel et de l'aide pour la mise en place.",
+      "whatsapp": "Discuter sur WhatsApp",
+      "contact": "Voir la page de contact",
+      "note": "Réponse généralement sous le même jour ouvré"
+    },
+    "relatedSection": {
+      "eyebrow": "Continuer la lecture",
+      "h2": "Pages associées"
+    },
+    "relatedLinks": [
+      {
+        "href": "/contact",
+        "eyebrow": "Pour commencer",
+        "title": "Contact et tarifs",
+        "desc": "Consultez les tarifs actuels des forfaits de crédits et contactez-nous sur WhatsApp."
+      },
+      {
+        "href": "/about",
+        "eyebrow": "Entreprise",
+        "title": "À propos d'IPTV Reseller",
+        "desc": "En savoir plus sur le positionnement du service pour les revendeurs."
+      },
+      {
+        "href": "/disclaimer",
+        "eyebrow": "Mentions légales",
+        "title": "Avertissement",
+        "desc": "Lisez l'avertissement du site avant de prendre des décisions commerciales."
+      },
+      {
+        "href": "/editorial-guidelines",
+        "eyebrow": "Rédaction",
+        "title": "Charte éditoriale",
+        "desc": "Comment le contenu de ce site est recherché et relu."
+      },
+      {
+        "href": "/guides",
+        "eyebrow": "Guides",
+        "title": "Plus de guides revendeur",
+        "desc": "Parcourez d'autres guides sur les panels, les crédits et la mise en place."
+      },
+      {
+        "href": "/sitemap",
+        "eyebrow": "Parcourir",
+        "title": "Plan du site complet",
+        "desc": "Consultez toutes les pages disponibles sur le site."
+      }
+    ],
+    "waText": "Bonjour ! Je suis intéressé(e) par les forfaits de crédits revendeur IPTV — pouvez-vous me communiquer les tarifs actuels ?"
   }
 }

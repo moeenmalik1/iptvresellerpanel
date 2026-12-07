@@ -107,5 +107,395 @@
     "a1": "Sim, absolutamente. Apoiamos revendedores de IPTV em Portugal com servidores europeus rápidos, pagamentos em euros e canais otimizados para o público português.",
     "q2": "Como funcionam os créditos de revendedor de IPTV em Portugal?",
     "a2": "Os créditos funcionam como saldo no seu painel. 1 crédito fornece 1 mês de subscrição para 1 utilizador. Compra os créditos em euros e define os seus próprios preços de venda, mantendo 100% do lucro."
+  },
+  "homepage2026": {
+    "home": "Início",
+    "guidesCrumb": "Guias",
+    "pageCrumb": "Revendedor IPTV 2026",
+    "meta": {
+      "title": "Revendedor IPTV 2026: Guia de Painéis, Créditos e Atacado | IPTV Reseller",
+      "description": "Compare painéis de revenda IPTV, créditos por atacado, etapas de configuração e custos para 2026. Um guia prático de compra para revendedores novos e em crescimento."
+    },
+    "hero": {
+      "chipBold": "Guia de 2026",
+      "chipRest": " · Painéis, créditos e atacado",
+      "h1Prefix": "O Guia do ",
+      "h1Accent": "Revendedor IPTV",
+      "h1Suffix": " para 2026",
+      "lead": "Compare painéis de revenda IPTV, pacotes de crédito por atacado, etapas de configuração e custos reais antes de se comprometer com um fornecedor. Criado para revendedores novos e em crescimento que querem um ponto de partida claro e prático.",
+      "alt": "O guia cobre tipos de painel, preços de crédito, uma calculadora de margem, uma checklist de lançamento e notas específicas por região para Reino Unido, EUA, Austrália, Europa e outras regiões.",
+      "ctaPrimary": "Conversar no WhatsApp",
+      "ctaSecondary": "Ver preços",
+      "micro": [
+        "Sem pedido mínimo fixo",
+        "Níveis de sub-revenda suportados",
+        "Suporte via WhatsApp"
+      ]
+    },
+    "dashboard": {
+      "title": "Painel do revendedor",
+      "sample": "DADOS DE EXEMPLO",
+      "statLabels": [
+        "Clientes ativos",
+        "Créditos restantes",
+        "Este mês"
+      ],
+      "recentActivations": "Ativações recentes",
+      "tableHeaders": [
+        "Cliente",
+        "Plano",
+        "Status",
+        "Dias"
+      ],
+      "statusActive": "Ativo",
+      "controls": [
+        "+ Nova ativação",
+        "Recarregar créditos",
+        "Exportar relatório"
+      ],
+      "ribbonTitle": "Vista ilustrativa do painel",
+      "ribbonSub": "não são dados reais de clientes"
+    },
+    "metrics": [
+      {
+        "value": "120–500",
+        "label": "Créditos por pacote"
+      },
+      {
+        "value": "WhatsApp",
+        "label": "Principal canal de suporte"
+      },
+      {
+        "value": "5 regiões",
+        "label": "Cobertas neste guia"
+      },
+      {
+        "value": "6 painéis",
+        "label": "Tipos comparados abaixo"
+      }
+    ],
+    "overview": {
+      "eyebrow": "Visão geral",
+      "h2": "Como a revenda de IPTV funciona na prática",
+      "p1": "Um revendedor IPTV compra créditos por atacado de um fornecedor e usa um painel de revenda para ativar e administrar as assinaturas de clientes individuais. Em vez de vender uma conta de cada vez, os revendedores trabalham através de um painel que controla o saldo de créditos, o status dos clientes e as renovações.",
+      "p2": "O modelo de negócio funciona melhor quando um revendedor o trata como qualquer outro negócio de serviços: escolha um mercado, entenda os custos, documente suas próprias políticas e mantenha os clientes informados sobre o que estão comprando e como funciona o suporte.",
+      "quote": "O modelo de revenda transfere o trabalho de gestão para você — essa é a troca por margens melhores em comparação a comprar assinaturas individuais no varejo."
+    },
+    "flowSteps": [
+      {
+        "title": "Compre créditos por atacado",
+        "body": "Compre um pacote de créditos de um fornecedor a preço de atacado."
+      },
+      {
+        "title": "Ative as contas dos clientes",
+        "body": "Use o painel para criar e configurar a assinatura de cada cliente."
+      },
+      {
+        "title": "Gerencie renovações e suporte",
+        "body": "Acompanhe as datas de expiração, lide com renovações e responda aos chamados dos clientes."
+      },
+      {
+        "title": "Reinvista em mais créditos",
+        "body": "Recarregue seu saldo de créditos à medida que sua base de clientes cresce."
+      }
+    ],
+    "panelsSection": {
+      "eyebrow": "Tipos de painel",
+      "h2": "Seis tipos de painéis de revenda para conhecer",
+      "lead": "A maioria dos painéis de revenda combina vários desses recursos — veja como cada um funciona.",
+      "note": "A disponibilidade de recursos varia por fornecedor e versão do painel — confirme o que um painel específico realmente inclui antes de comprar."
+    },
+    "panels": [
+      {
+        "icon": "📺",
+        "title": "Painel de canais ao vivo",
+        "desc": "Administre pacotes e listas de canais para contas de clientes a partir de um painel.",
+        "tag": "Mais comum"
+      },
+      {
+        "icon": "🎬",
+        "title": "Painel de VOD e séries",
+        "desc": "Organize bibliotecas de filmes e séries sob demanda junto com o acesso a canais ao vivo.",
+        "tag": "Biblioteca de conteúdo"
+      },
+      {
+        "icon": "👥",
+        "title": "Painel de sub-revenda",
+        "desc": "Permita que sub-revendedores de confiança criem e administrem seus próprios clientes sob a sua conta.",
+        "tag": "Multinível"
+      },
+      {
+        "icon": "💳",
+        "title": "Painel de créditos e faturamento",
+        "desc": "Acompanhe saldos de crédito, recargas e ativações de clientes em um só lugar.",
+        "tag": "Financeiro"
+      },
+      {
+        "icon": "📱",
+        "title": "Painel de dispositivos e apps",
+        "desc": "Veja quais apps e dispositivos os clientes usam e administre quais players são suportados.",
+        "tag": "Compatibilidade"
+      },
+      {
+        "icon": "🎫",
+        "title": "Painel de suporte e chamados",
+        "desc": "Registre chamados de clientes e acompanhe a resolução para que nenhuma renovação passe despercebida.",
+        "tag": "Retenção"
+      }
+    ],
+    "creditsSection": {
+      "eyebrow": "Créditos e atacado",
+      "h2": "Como os preços de crédito por atacado costumam se comparar",
+      "lead": "Padrões gerais do mercado — preços e termos reais variam por fornecedor, então confirme os números atuais antes de comprar."
+    },
+    "comparisonHeaders": [
+      "Fator",
+      "Fornecedores pequenos",
+      "Fornecedores médios",
+      "Fornecedores grandes / lentos"
+    ],
+    "comparisonRows": [
+      [
+        "Pedido mínimo",
+        "Sem mínimo fixo",
+        "Varia conforme o fornecedor",
+        "Frequentemente 50+ créditos"
+      ],
+      [
+        "Preço típico por unidade",
+        "US$ 0,70–1,00 / crédito",
+        "US$ 0,90–1,30 / crédito",
+        "US$ 1,00–1,60 / crédito"
+      ],
+      [
+        "Canal de suporte",
+        "WhatsApp + chamados no painel",
+        "Varia",
+        "Apenas e-mail (mais lento)"
+      ],
+      [
+        "Painel de revenda",
+        "Incluído",
+        "Às vezes com custo extra",
+        "Raramente incluído"
+      ],
+      [
+        "Níveis de sub-revenda",
+        "Suportado",
+        "Varia",
+        "Raramente suportado"
+      ]
+    ],
+    "pricingSection": {
+      "eyebrow": "Preços",
+      "h2": "Exemplos de pacotes de crédito por atacado",
+      "lead": "Pacotes de exemplo atualmente anunciados na página de contato — confirme os preços atuais antes de pedir."
+    },
+    "pricing": [
+      {
+        "tier": "Starter",
+        "credits": "120 créditos",
+        "cost": "US$ 120",
+        "desc": "Um pacote inicial para testar o mercado com uma base pequena de clientes.",
+        "features": [
+          "~US$ 1,00 por crédito",
+          "Acesso ao painel de revenda",
+          "Suporte via WhatsApp"
+        ],
+        "cta": "Perguntar sobre este pacote"
+      },
+      {
+        "popular": "Mais popular",
+        "tier": "Growth",
+        "credits": "200 créditos",
+        "cost": "US$ 180",
+        "desc": "Um pacote equilibrado para revendedores que estão construindo ativamente sua base de clientes.",
+        "features": [
+          "US$ 0,90 por crédito",
+          "Acesso ao painel de revenda",
+          "Nível de sub-revenda disponível",
+          "Suporte via WhatsApp"
+        ],
+        "cta": "Perguntar sobre este pacote"
+      },
+      {
+        "tier": "Scale",
+        "credits": "500 créditos",
+        "cost": "US$ 350",
+        "desc": "Um pacote maior para revendedores estabelecidos com volume mensal mais alto.",
+        "features": [
+          "US$ 0,70 por crédito",
+          "Acesso ao painel de revenda",
+          "Nível de sub-revenda disponível",
+          "Suporte prioritário via WhatsApp"
+        ],
+        "cta": "Perguntar sobre este pacote"
+      }
+    ],
+    "calculator": {
+      "packLabel": "Pacote de créditos",
+      "retailLabel": "Seu preço de revenda por cliente (US$)",
+      "costPerCredit": "Custo por crédito",
+      "estMargin": "Margem de lucro estimada",
+      "estRevenue": "Receita estimada do pacote completo",
+      "note": "Apenas ilustrativo — as margens reais dependem dos termos do seu fornecedor, da rotatividade de clientes, da taxa de renovação e dos custos de suporte."
+    },
+    "guideSection": {
+      "eyebrow": "Guia de configuração",
+      "h2": "Quatro passos para começar"
+    },
+    "checklistSection": {
+      "eyebrow": "Checklist",
+      "h2": "Confirme estas seis coisas antes de lançar"
+    },
+    "checklist": [
+      "Confirme os direitos de distribuição do fornecedor para o seu país-alvo",
+      "Teste a compatibilidade do painel com dispositivos e apps antes do lançamento",
+      "Escreva sua própria política de reembolso e renovação",
+      "Defina expectativas de tempo de resposta do suporte para seus clientes",
+      "Acompanhe o uso de créditos para não ficar sem eles no meio de um ciclo de renovação",
+      "Mantenha um registro de cada ativação de cliente para sua própria contabilidade"
+    ],
+    "regionSection": {
+      "eyebrow": "Por região",
+      "h2": "Notas específicas por região para revendedores"
+    },
+    "regionTabs": [
+      {
+        "key": "uk",
+        "label": "🇬🇧 Reino Unido"
+      },
+      {
+        "key": "us",
+        "label": "🇺🇸 EUA"
+      },
+      {
+        "key": "au",
+        "label": "🇦🇺 Austrália"
+      },
+      {
+        "key": "eu",
+        "label": "🇪🇺 Europa"
+      },
+      {
+        "key": "other",
+        "label": "🌐 Internacional"
+      }
+    ],
+    "regionContent": {
+      "uk": {
+        "title": "Para revendedores no Reino Unido",
+        "body": "Verifique os horários de suporte ao cliente no Reino Unido, o tratamento de pagamentos em GBP, a compatibilidade de dispositivos e se o fornecedor possui direitos sobre o conteúdo oferecido no Reino Unido. Pergunte como se aplicam o IVA e os requisitos de cancelamento ou reembolso para consumidores. Evite presumir que um serviço aprovado em outro lugar está automaticamente licenciado para distribuição no Reino Unido."
+      },
+      "us": {
+        "title": "Para revendedores nos EUA",
+        "body": "Verifique os direitos de distribuição de conteúdo nos EUA, as responsabilidades de pagamento e imposto sobre vendas, a cobertura de suporte ao cliente e a compatibilidade de dispositivos. Confirme os tempos de resposta do fornecedor entre os fusos horários americanos e coloque por escrito seus próprios termos de reembolso e renovação."
+      },
+      "au": {
+        "title": "Para revendedores na Austrália",
+        "body": "Verifique se o serviço é licenciado para o público australiano, se os clientes podem obter suporte em horários locais e como se aplicam o GST e as proteções ao consumidor. Pergunte sobre quais aplicativos e dispositivos são compatíveis antes de anunciar um pacote."
+      },
+      "eu": {
+        "title": "Para revendedores na Europa",
+        "body": "Os direitos e obrigações ao consumidor variam por país. Verifique os territórios de licença, o suporte no idioma local, o tratamento do IVA, as regras de proteção ao consumidor, os métodos de pagamento e os requisitos de privacidade de dados. Não trate todos os países da UE como um único mercado de licenciamento."
+      },
+      "other": {
+        "title": "Para revendedores internacionais",
+        "body": "Comece pelo país específico onde você vai oferecer o serviço. Confirme a autorização de distribuição, as regras locais de proteção ao consumidor, o acesso a métodos de pagamento, os horários de suporte e a compatibilidade de dispositivos. Uma oferta em vários países pode exigir direitos e políticas separados por território."
+      }
+    },
+    "faqSection": {
+      "eyebrow": "Perguntas frequentes",
+      "h2": "Perguntas frequentes"
+    },
+    "faqs": [
+      {
+        "q": "Qual é a diferença entre uma assinatura IPTV e um painel de revenda IPTV?",
+        "a": "Uma assinatura é geralmente uma conta voltada para o usuário final assistir a conteúdo. Um painel de revenda é um painel de gestão usado por uma empresa para criar, monitorar e administrar muitas assinaturas de clientes, de acordo com as permissões e os termos próprios do fornecedor."
+      },
+      {
+        "q": "Quanto custa um painel de revenda IPTV?",
+        "a": "O custo depende do fornecedor, do painel, do tamanho do pacote e dos recursos incluídos. A IPTV Reseller atualmente anuncia pacotes de exemplo de 120 créditos por US$ 120, 200 créditos por US$ 180 e 500 créditos por US$ 350 na sua página de contato, com volumes maiores geralmente reduzindo o custo por crédito."
+      },
+      {
+        "q": "É legal revender serviços de IPTV?",
+        "a": "A tecnologia IPTV em si tem muitos usos legítimos. A legalidade de uma oferta específica depende dos direitos de conteúdo, dos direitos de distribuição, da sua localização e de como o negócio é realmente operado — esta página não constitui aconselhamento jurídico."
+      },
+      {
+        "q": "Quantos clientes um pacote de créditos pode suportar?",
+        "a": "Isso depende de quantos meses de acesso cada ativação de cliente consome e de como o seu fornecedor conta os créditos por ativação — verifique os termos específicos do seu pacote antes de planejar sua capacidade."
+      },
+      {
+        "q": "Posso ter sub-revendedores sob a minha própria conta?",
+        "a": "Muitos painéis suportam um nível de sub-revenda para que parceiros de confiança administrem seus próprios clientes sob a sua conta — confirme se isso está ativado antes de prometer isso a um parceiro."
+      },
+      {
+        "q": "Quais dispositivos e aplicativos costumam ser suportados?",
+        "a": "A compatibilidade varia por painel e fornecedor. Verifique a compatibilidade com os aplicativos e dispositivos específicos que seus clientes-alvo realmente usam antes de anunciar um pacote para eles."
+      },
+      {
+        "q": "Como funcionam geralmente as renovações?",
+        "a": "O tratamento das renovações varia por fornecedor e painel — alguns oferecem lembretes automáticos, outros deixam o acompanhamento das renovações por conta do revendedor. Defina e documente o seu próprio processo de renovação, independentemente do que o painel oferece."
+      },
+      {
+        "q": "Que suporte posso esperar como revendedor?",
+        "a": "Os canais de suporte e os tempos de resposta variam entre fornecedores. WhatsApp e chamados integrados ao painel tendem a ser mais rápidos do que suporte apenas por e-mail para questões urgentes."
+      },
+      {
+        "q": "Como comparo preços de crédito por atacado entre fornecedores?",
+        "a": "Compare o custo efetivo por crédito para o tamanho de pacote que você realmente planeja comprar, não apenas o preço anunciado do pacote, e considere também a qualidade do suporte e os recursos do painel junto com o preço."
+      }
+    ],
+    "ctaSection": {
+      "eyebrow": "Pronto para começar?",
+      "h2": "Obtenha os preços atuais de crédito pelo WhatsApp",
+      "p": "Entre em contato diretamente com a equipe para preços atuais de pacotes, acesso ao painel e ajuda com a configuração.",
+      "whatsapp": "Conversar no WhatsApp",
+      "contact": "Ver página de contato",
+      "note": "Resposta geralmente no mesmo dia útil"
+    },
+    "relatedSection": {
+      "eyebrow": "Continue explorando",
+      "h2": "Páginas relacionadas"
+    },
+    "relatedLinks": [
+      {
+        "href": "/contact",
+        "eyebrow": "Comece aqui",
+        "title": "Contato e preços",
+        "desc": "Veja os preços atuais dos pacotes de crédito e entre em contato pelo WhatsApp."
+      },
+      {
+        "href": "/about",
+        "eyebrow": "Empresa",
+        "title": "Sobre a IPTV Reseller",
+        "desc": "Saiba mais sobre como o serviço é posicionado para revendedores."
+      },
+      {
+        "href": "/disclaimer",
+        "eyebrow": "Jurídico",
+        "title": "Aviso legal",
+        "desc": "Leia o aviso legal do site antes de tomar decisões de negócio."
+      },
+      {
+        "href": "/editorial-guidelines",
+        "eyebrow": "Editorial",
+        "title": "Diretrizes editoriais",
+        "desc": "Como o conteúdo deste site é pesquisado e revisado."
+      },
+      {
+        "href": "/guides",
+        "eyebrow": "Guias",
+        "title": "Mais guias de revenda",
+        "desc": "Explore mais guias sobre painéis, créditos e configuração."
+      },
+      {
+        "href": "/sitemap",
+        "eyebrow": "Explorar",
+        "title": "Mapa completo do site",
+        "desc": "Veja todas as páginas disponíveis no site."
+      }
+    ],
+    "waText": "Olá! Estou interessado(a) nos pacotes de crédito de revenda IPTV — você pode me informar os preços atuais?"
   }
 }
