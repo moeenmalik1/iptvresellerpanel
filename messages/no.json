@@ -107,5 +107,413 @@
     "a1": "Ja, absolutt. Vi støtter IPTV-forhandlere over hele Norge med raske lokale servere, betalingsalternativer i NOK og kanalutvalg tilpasset det norske markedet.",
     "q2": "Hvordan fungerer IPTV-forhandlerkreditter i Norge?",
     "a2": "Kreditter fungerer som valuta på kontrollpanelet ditt. 1 kreditt gir 1 måneders abonnement for 1 bruker. Du kjøper kreditter til engrospris i NOK og setter dine egne priser, og beholder 100 % av fortjenesten."
+  },
+  "homepage2026": {
+    "home": "Hjem",
+    "guidesCrumb": "Guider",
+    "pageCrumb": "IPTV-forhandler 2026",
+    "meta": {
+      "title": "IPTV-forhandler 2026: Guide til paneler, kreditter og engrospriser | IPTV Reseller",
+      "description": "Sammenlign IPTV-forhandlerpaneler, engroskreditter, oppsettstrinn og kostnader for 2026. En praktisk kjøpsguide for nye og voksende forhandlere."
+    },
+    "hero": {
+      "chipBold": "2026-guide",
+      "chipRest": " · Paneler, kreditter og engrospriser",
+      "h1Prefix": "Guiden for ",
+      "h1Accent": "IPTV-forhandlere",
+      "h1Suffix": " 2026",
+      "lead": "Sammenlign IPTV-forhandlerpaneler, engroskredittpakker, oppsettstrinn og reelle kostnader før du binder deg til en leverandør. Laget for nye og voksende forhandlere som vil ha et tydelig og praktisk utgangspunkt.",
+      "alt": "Guiden dekker paneltyper, kredittpriser, en marginkalkulator, en oppstartssjekkliste og regionspesifikke notater for Storbritannia, USA, Australia, Europa og andre regioner.",
+      "ctaPrimary": "Chat på WhatsApp",
+      "ctaSecondary": "Se priser",
+      "micro": [
+        "Ingen fast minstebestilling",
+        "Underforhandlernivåer støttes",
+        "Support via WhatsApp"
+      ]
+    },
+    "dashboard": {
+      "title": "Forhandlerpanel",
+      "sample": "EKSEMPELDATA",
+      "statLabels": [
+        "Aktive kunder",
+        "Gjenværende kreditter",
+        "Denne måneden"
+      ],
+      "recentActivations": "Nylige aktiveringer",
+      "tableHeaders": [
+        "Kunde",
+        "Plan",
+        "Status",
+        "Dager"
+      ],
+      "statusActive": "Aktiv",
+      "controls": [
+        "+ Ny aktivering",
+        "Fyll på kreditter",
+        "Eksporter rapport"
+      ],
+      "ribbonTitle": "Illustrativ visning av panelet",
+      "ribbonSub": "ingen reelle kundedata"
+    },
+    "metrics": [
+      {
+        "value": "120–500",
+        "label": "Kreditter per pakke"
+      },
+      {
+        "value": "WhatsApp",
+        "label": "Primær supportkanal"
+      },
+      {
+        "value": "5 regioner",
+        "label": "Dekket i denne guiden"
+      },
+      {
+        "value": "6 paneler",
+        "label": "Typer sammenlignet nedenfor"
+      }
+    ],
+    "overview": {
+      "eyebrow": "Oversikt",
+      "h2": "Slik fungerer IPTV-forhandling i praksis",
+      "p1": "En IPTV-forhandler kjøper engroskreditter fra en leverandør og bruker et forhandlerpanel til å aktivere og administrere individuelle kunders abonnementer. I stedet for å selge én konto om gangen, jobber forhandlere gjennom et panel som holder styr på kredittsaldo, kundestatus og forny elser.",
+      "p2": "Forretningsmodellen fungerer best når en forhandler behandler den som enhver annen tjenestevirksomhet: velg et marked, forstå kostnadene, dokumenter dine egne retningslinjer, og hold kundene informert om hva de kjøper og hvordan support fungerer.",
+      "quote": "Forhandlermodellen flytter administrasjonsarbeidet over på deg — det er avveiningen mot bedre marginer sammenlignet med å kjøpe individuelle abonnementer i detalj."
+    },
+    "flowSteps": [
+      {
+        "title": "Kjøp engroskreditter",
+        "body": "Kjøp en kredittpakke fra en leverandør til engrospris."
+      },
+      {
+        "title": "Aktiver kundekontoer",
+        "body": "Bruk panelet til å opprette og konfigurere hver kundes abonnement."
+      },
+      {
+        "title": "Håndter fornyelser og support",
+        "body": "Hold oversikt over utløpsdatoer, håndter fornyelser og svar på kundehenvendelser."
+      },
+      {
+        "title": "Reinvester i flere kreditter",
+        "body": "Fyll på kredittsaldoen din etter hvert som kundebasen din vokser."
+      }
+    ],
+    "panelsSection": {
+      "eyebrow": "Paneltyper",
+      "h2": "Seks typer forhandlerpaneler du bør kjenne til",
+      "lead": "De fleste forhandlerpaneler kombinerer flere av disse funksjonene — slik fungerer hver enkelt.",
+      "note": "Hvilke funksjoner som er tilgjengelige varierer mellom leverandør og panelversjon — bekreft hva et bestemt panel faktisk inneholder før du kjøper."
+    },
+    "panels": [
+      {
+        "icon": "📺",
+        "title": "Panel for direktekanaler",
+        "desc": "Administrer kanalpakker og -lister for kundekontoer fra ett panel.",
+        "tag": "Mest vanlig"
+      },
+      {
+        "icon": "🎬",
+        "title": "VOD- og seriepanel",
+        "desc": "Organiser bibliotek med filmer og serier på forespørsel sammen med tilgang til direktekanaler.",
+        "tag": "Innholdsbibliotek"
+      },
+      {
+        "icon": "👥",
+        "title": "Underforhandlerpanel",
+        "desc": "La betrodde underforhandlere opprette og administrere sine egne kunder under din konto.",
+        "tag": "Flere nivåer"
+      },
+      {
+        "icon": "💳",
+        "title": "Kreditt- og faktureringspanel",
+        "desc": "Hold oversikt over kredittsaldoer, påfyllinger og kundeaktiveringer på ett sted.",
+        "tag": "Økonomi"
+      },
+      {
+        "icon": "📱",
+        "title": "Enhets- og apppanel",
+        "desc": "Se hvilke apper og enheter kundene bruker, og administrer hvilke spillere som støttes.",
+        "tag": "Kompatibilitet"
+      },
+      {
+        "icon": "🎫",
+        "title": "Support- og saksbehandlingspanel",
+        "desc": "Logg kundehenvendelser og følg opp løsningen slik at ingen fornyelser faller mellom to stoler.",
+        "tag": "Kundelojalitet"
+      }
+    ],
+    "creditsSection": {
+      "eyebrow": "Kreditter og engrospriser",
+      "h2": "Slik sammenlignes engrospriser på kreditter vanligvis",
+      "lead": "Generelle mønstre i markedet — faktiske priser og vilkår varierer mellom leverandører, så bekreft gjeldende tall før du kjøper."
+    },
+    "comparisonHeaders": [
+      "Faktor",
+      "Små leverandører",
+      "Mellomstore leverandører",
+      "Store / trege leverandører"
+    ],
+    "comparisonRows": [
+      [
+        "Minstebestilling",
+        "Ingen fast nedre grense",
+        "Varierer etter leverandør",
+        "Ofte 50+ kreditter"
+      ],
+      [
+        "Typisk stykkpris",
+        "0,70–1,00 $ / kreditt",
+        "0,90–1,30 $ / kreditt",
+        "1,00–1,60 $ / kreditt"
+      ],
+      [
+        "Supportkanal",
+        "WhatsApp + saker i panelet",
+        "Varierer",
+        "Kun e-post (tregere)"
+      ],
+      [
+        "Forhandlerpanel",
+        "Inkludert",
+        "Noen ganger mot ekstra kostnad",
+        "Sjelden inkludert"
+      ],
+      [
+        "Underforhandlernivåer",
+        "Støttet",
+        "Varierer",
+        "Sjelden støttet"
+      ]
+    ],
+    "pricingSection": {
+      "eyebrow": "Priser",
+      "h2": "Eksempler på engroskredittpakker",
+      "lead": "Eksempelpakker som for øyeblikket annonseres på kontaktsiden — bekreft gjeldende priser før du bestiller."
+    },
+    "pricing": [
+      {
+        "tier": "Starter",
+        "credits": "120 kreditter",
+        "cost": "120 $",
+        "desc": "En startpakke for å teste markedet med en liten kundebase.",
+        "features": [
+          "~1,00 $ per kreditt",
+          "Tilgang til forhandlerpanel",
+          "Support via WhatsApp"
+        ],
+        "cta": "Spør om denne pakken"
+      },
+      {
+        "popular": "Mest populær",
+        "tier": "Growth",
+        "credits": "200 kreditter",
+        "cost": "180 $",
+        "desc": "En balansert pakke for forhandlere som aktivt bygger opp kundebasen sin.",
+        "features": [
+          "0,90 $ per kreditt",
+          "Tilgang til forhandlerpanel",
+          "Underforhandlernivå tilgjengelig",
+          "Support via WhatsApp"
+        ],
+        "cta": "Spør om denne pakken"
+      },
+      {
+        "tier": "Scale",
+        "credits": "500 kreditter",
+        "cost": "350 $",
+        "desc": "En større pakke for etablerte forhandlere med høyere månedlig volum.",
+        "features": [
+          "0,70 $ per kreditt",
+          "Tilgang til forhandlerpanel",
+          "Underforhandlernivå tilgjengelig",
+          "Prioritert WhatsApp-support"
+        ],
+        "cta": "Spør om denne pakken"
+      }
+    ],
+    "calculator": {
+      "packLabel": "Kredittpakke",
+      "retailLabel": "Din utsalgspris per kunde ($)",
+      "costPerCredit": "Kostnad per kreditt",
+      "estMargin": "Estimert fortjenestemargin",
+      "estRevenue": "Estimert inntekt for full pakke",
+      "note": "Kun illustrativt — faktiske marginer avhenger av leverandørens vilkår, kundefrafall, fornyelsesrate og supportkostnader."
+    },
+    "guideSection": {
+      "eyebrow": "Oppsettguide",
+      "h2": "Fire steg for å komme i gang"
+    },
+    "checklistSection": {
+      "eyebrow": "Sjekkliste",
+      "h2": "Bekreft disse seks tingene før du lanserer"
+    },
+    "checklist": [
+      "Bekreft leverandørens distribusjonsrettigheter for mållandet ditt",
+      "Test panelets kompatibilitet med enheter og apper før lansering",
+      "Skriv dine egne retningslinjer for refusjon og fornyelse",
+      "Sett forventninger til support-responstid for kundene dine",
+      "Hold oversikt over kredittbruken slik at du ikke går tom midt i en fornyelsessyklus",
+      "Før en logg over hver kundeaktivering for din egen bokføring"
+    ],
+    "regionSection": {
+      "eyebrow": "Etter region",
+      "h2": "Regionspesifikke notater for forhandlere"
+    },
+    "regionTabs": [
+      {
+        "key": "uk",
+        "label": "🇬🇧 Storbritannia"
+      },
+      {
+        "key": "us",
+        "label": "🇺🇸 USA"
+      },
+      {
+        "key": "au",
+        "label": "🇦🇺 Australia"
+      },
+      {
+        "key": "eu",
+        "label": "🇪🇺 Europa"
+      },
+      {
+        "key": "other",
+        "label": "🌐 Internasjonalt"
+      }
+    ],
+    "regionContent": {
+      "uk": {
+        "title": "For forhandlere i Storbritannia",
+        "body": "Sjekk kundesupporttider i Storbritannia, håndtering av betalinger i GBP, enhetskompatibilitet og om leverandøren har rettigheter til innholdet som tilbys i Storbritannia. Spør hvordan moms og forbrukerens rett til kansellering og refusjon gjelder for virksomheten din. Ikke anta at en tjeneste som er godkjent andre steder, automatisk er lisensiert for distribusjon i Storbritannia."
+      },
+      "us": {
+        "title": "For forhandlere i USA",
+        "body": "Sjekk rettighetene til å distribuere innhold i USA, ansvar for betaling og omsetningsavgift, dekning for kundesupport og enhetskompatibilitet. Bekreft leverandørens responstider på tvers av amerikanske tidssoner, og sett dine egne vilkår for refusjon og fornyelse skriftlig."
+      },
+      "au": {
+        "title": "For forhandlere i Australia",
+        "body": "Sjekk om tjenesten er lisensiert for australisk publikum, om kundene kan få support i lokale tider, og hvordan GST og forbrukerbeskyttelse gjelder. Spør om hvilke apper og enheter som støttes før du markedsfører en pakke."
+      },
+      "eu": {
+        "title": "For forhandlere i Europa",
+        "body": "Rettigheter og forbrukerforpliktelser varierer mellom land. Sjekk lisensterritorier, support på lokalt språk, momshåndtering, forbrukerregler, betalingsmetoder og krav til databeskyttelse. Ikke behandle alle EU-land som étt enkelt lisensmarked."
+      },
+      "other": {
+        "title": "For internasjonale forhandlere",
+        "body": "Begynn med det spesifikke landet der du skal tilby tjenesten. Bekreft distribusjonsrettigheter, lokale forbrukerregler, tilgang til betalingsmetoder, supporttider og enhetskompatibilitet. Et tilbud i flere land kan kreve separate rettigheter og retningslinjer per territorium."
+      }
+    },
+    "faqSection": {
+      "eyebrow": "Ofte stilte spørsmål",
+      "h2": "Ofte stilte spørsmål"
+    },
+    "faqs": [
+      {
+        "q": "Hva er forskjellen mellom et IPTV-abonnement og et IPTV-forhandlerpanel?",
+        "a": "Et abonnement er vanligvis en konto beregnet for sluttbrukeren som skal se på innhold. Et forhandlerpanel er et administrasjonspanel som brukes av en virksomhet til å opprette, overvåke og administrere mange kundeabonnementer, avhengig av leverandørens egne tillatelser og vilkår."
+      },
+      {
+        "q": "Hvor mye koster et IPTV-forhandlerpanel?",
+        "a": "Kostnaden avhenger av leverandøren, panelet, pakkestørrelsen og hvilke funksjoner som er inkludert. IPTV Reseller annonserer for øyeblikket eksempelpakker på 120 kreditter for 120 $, 200 kreditter for 180 $ og 500 kreditter for 350 $ på kontaktsiden sin, der større volum vanligvis senker kostnaden per kreditt."
+      },
+      {
+        "q": "Er det lovlig å videreselge IPTV-tjenester?",
+        "a": "IPTV-teknologien i seg selv har mange legitime bruksområder. Lovligheten til et spesifikt tilbud avhenger av innholdsrettigheter, distribusjonsrettigheter, hvor du befinner deg, og hvordan virksomheten faktisk drives — denne siden utgjør ikke juridisk rådgivning."
+      },
+      {
+        "q": "Hvor mange kunder kan en kredittpakke forsyne?",
+        "a": "Det avhenger av hvor mange måneders tilgang hver kundeaktivering bruker, og hvordan leverandøren din teller kreditter per aktivering — sjekk de spesifikke vilkårene for pakken din før du planlegger kapasiteten din."
+      },
+      {
+        "q": "Kan jeg ha underforhandlere under min egen konto?",
+        "a": "Mange paneler støtter et underforhandlernivå slik at betrodde partnere kan administrere sine egne kunder under kontoen din — bekreft at dette er aktivert før du lover det til en partner."
+      },
+      {
+        "q": "Hvilke enheter og apper støttes vanligvis?",
+        "a": "Kompatibiliteten varierer mellom panel og leverandør. Sjekk kompatibiliteten med de spesifikke appene og enhetene som målkundene dine faktisk bruker, før du markedsfører en pakke til dem."
+      },
+      {
+        "q": "Hvordan fungerer fornyelser vanligvis?",
+        "a": "Håndteringen av fornyelser varierer mellom leverandør og panel — noen tilbyr automatiske påminnelser, andre overlater oppfølgingen av fornyelser til forhandleren. Bestem og dokumenter din egen fornyelsesprosess, uansett hva panelet tilbyr."
+      },
+      {
+        "q": "Hvilken support kan jeg forvente som forhandler?",
+        "a": "Supportkanaler og responstider varierer mellom leverandører. WhatsApp og saksbehandling i panelet har en tendens til å være raskere enn support kun via e-post for tidskritiske spørsmål."
+      },
+      {
+        "q": "Hvordan sammenligner jeg engrospriser på kreditter mellom leverandører?",
+        "a": "Sammenlign den faktiske kostnaden per kreditt for pakkestørrelsen du faktisk planlegger å kjøpe, ikke bare den annonserte pakkeprisen, og vei inn supportkvalitet og panelfunksjoner sammen med prisen."
+      }
+    ],
+    "ctaSection": {
+      "eyebrow": "Klar til å komme i gang?",
+      "h2": "Få gjeldende kredittpriser på WhatsApp",
+      "p": "Ta direkte kontakt med teamet for gjeldende pakkepriser, paneltilgang og hjelp med oppsettet.",
+      "whatsapp": "Chat på WhatsApp",
+      "contact": "Se kontaktsiden",
+      "note": "Vanligvis svar innen samme arbeidsdag"
+    },
+    "relatedSection": {
+      "eyebrow": "Fortsett å utforske",
+      "h2": "Relaterte sider"
+    },
+    "relatedLinks": [
+      {
+        "href": "/contact",
+        "eyebrow": "Kom i gang",
+        "title": "Kontakt og priser",
+        "desc": "Se gjeldende priser på kredittpakker og ta kontakt via WhatsApp."
+      },
+      {
+        "href": "/about",
+        "eyebrow": "Selskap",
+        "title": "Om IPTV Reseller",
+        "desc": "Les mer om hvordan tjenesten er posisjonert for forhandlere."
+      },
+      {
+        "href": "/disclaimer",
+        "eyebrow": "Juridisk",
+        "title": "Ansvarsfraskrivelse",
+        "desc": "Les nettstedets ansvarsfraskrivelse før du tar forretningsbeslutninger."
+      },
+      {
+        "href": "/editorial-guidelines",
+        "eyebrow": "Redaksjonelt",
+        "title": "Redaksjonelle retningslinjer",
+        "desc": "Slik researches og gjennomgås innholdet på dette nettstedet."
+      },
+      {
+        "href": "/guides",
+        "eyebrow": "Guider",
+        "title": "Flere forhandlerguider",
+        "desc": "Utforsk flere guider om paneler, kreditter og oppsett."
+      },
+      {
+        "href": "/sitemap",
+        "eyebrow": "Utforsk",
+        "title": "Fullstendig nettstedskart",
+        "desc": "Se alle sidene som er tilgjengelige på nettstedet."
+      }
+    ],
+    "waText": "Hei! Jeg er interessert i IPTV-forhandlerens kredittpakker — kan du dele gjeldende priser?",
+    "guideSteps": [
+      {
+        "title": "1. Bestem målmarkedet ditt",
+        "body": "Velg først landet eller regionen du skal betjene — Storbritannia, USA, Australia eller et annet sted — og sjekk hvilke innholdsrettigheter og forbrukerregler som gjelder der før du annonserer noe som helst."
+      },
+      {
+        "title": "2. Velg en kredittpakke",
+        "body": "Tilpass pakkestørrelsen til forventet kundevolum de første 1–2 månedene, i stedet for å kjøpe den største pakken med en gang."
+      },
+      {
+        "title": "3. Sett opp panelet og merkevaren din",
+        "body": "Konfigurer forhandlerpanelet ditt, prisnivåer og eventuell underforhandlertilgang før den første kunden din registrerer seg."
+      },
+      {
+        "title": "4. Sett support- og fornyelsesvilkår skriftlig",
+        "body": "Bestem din egen refusjonsfrist, fornyelsespåminnelser og supporttider på forhånd slik at kundene vet hva de kan forvente."
+      }
+    ]
   }
 }

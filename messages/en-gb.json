@@ -107,5 +107,413 @@
     "a1": "Yes, absolutely. We support IPTV resellers across the United Kingdom with low-latency local servers, GBP payment options, and geo-targeted streaming channels suited for UK audiences.",
     "q2": "How do IPTV reseller credits work in the UK?",
     "a2": "Reseller credits act as currency in your dashboard. 1 credit provides 1 month of subscription for 1 user. You purchase credits wholesale in GBP and set your own retail prices, keeping 100% of the markup profit."
+  },
+  "homepage2026": {
+    "home": "Home",
+    "guidesCrumb": "Guides",
+    "pageCrumb": "IPTV Reseller 2026",
+    "meta": {
+      "title": "IPTV Reseller 2026: Panels, Credits & Wholesale Guide | IPTV Reseller",
+      "description": "Compare IPTV reseller panels, wholesale credits, setup steps and costs for 2026. A practical buying guide for new and growing resellers."
+    },
+    "hero": {
+      "chipBold": "2026 Guide",
+      "chipRest": " · Panels, Credits & Wholesale",
+      "h1Prefix": "The IPTV Reseller ",
+      "h1Accent": "Playbook",
+      "h1Suffix": " for 2026",
+      "lead": "Compare IPTV reseller panels, wholesale credit packages, setup steps and real costs before you commit to a supplier. Built for new and growing resellers who want a clear, practical starting point.",
+      "alt": "This guide covers panel types, credit pricing, a margin calculator, a setup checklist and region-specific notes for the UK, US, Australia, Europe and beyond.",
+      "ctaPrimary": "Chat on WhatsApp",
+      "ctaSecondary": "See Pricing",
+      "micro": [
+        "No fixed minimum order",
+        "Sub-reseller tiers supported",
+        "WhatsApp support"
+      ]
+    },
+    "dashboard": {
+      "title": "Reseller Dashboard",
+      "sample": "SAMPLE DATA",
+      "statLabels": [
+        "Active Customers",
+        "Credits Left",
+        "This Month"
+      ],
+      "recentActivations": "Recent Activations",
+      "tableHeaders": [
+        "Customer",
+        "Plan",
+        "Status",
+        "Days"
+      ],
+      "statusActive": "Active",
+      "controls": [
+        "+ New Activation",
+        "Top Up Credits",
+        "Export Report"
+      ],
+      "ribbonTitle": "Illustrative panel view",
+      "ribbonSub": "not real customer data"
+    },
+    "metrics": [
+      {
+        "value": "120-500",
+        "label": "Credits per bundle"
+      },
+      {
+        "value": "WhatsApp",
+        "label": "Primary support channel"
+      },
+      {
+        "value": "5 regions",
+        "label": "Covered in this guide"
+      },
+      {
+        "value": "6 panels",
+        "label": "Types compared below"
+      }
+    ],
+    "overview": {
+      "eyebrow": "Overview",
+      "h2": "How IPTV reselling actually works",
+      "p1": "An IPTV reseller buys wholesale credits from a supplier and uses a reseller panel to activate and manage individual customer subscriptions. Instead of selling one account at a time, resellers work through a dashboard that tracks credit balances, customer status and renewals.",
+      "p2": "The business model works best when a reseller treats it like any other service business: pick a market, understand the costs, document your own policies, and keep customers informed about what they're buying and how support works.",
+      "quote": "The reseller model shifts the management overhead onto you — which is the trade-off for better margins than buying single subscriptions at retail price."
+    },
+    "flowSteps": [
+      {
+        "title": "Buy wholesale credits",
+        "body": "Purchase a credit bundle from a supplier at a wholesale rate."
+      },
+      {
+        "title": "Activate customer accounts",
+        "body": "Use the panel to create and configure individual customer subscriptions."
+      },
+      {
+        "title": "Manage renewals and support",
+        "body": "Track expiry dates, handle renewals and respond to customer issues."
+      },
+      {
+        "title": "Reinvest in more credits",
+        "body": "Top up your credit balance as your customer base grows."
+      }
+    ],
+    "panelsSection": {
+      "eyebrow": "Panel types",
+      "h2": "Six reseller panel types to know",
+      "lead": "Most reseller dashboards combine several of these functions — here's what each one covers.",
+      "note": "Feature availability varies by supplier and panel version — confirm which of these a specific panel actually includes before you buy."
+    },
+    "panels": [
+      {
+        "icon": "📺",
+        "title": "Live TV Channel Panel",
+        "desc": "Manage live channel bouquets and lineups for customer accounts from a single dashboard.",
+        "tag": "Most common"
+      },
+      {
+        "icon": "🎬",
+        "title": "VOD & Series Panel",
+        "desc": "Organize on-demand movies and series libraries alongside live channel access.",
+        "tag": "Content library"
+      },
+      {
+        "icon": "👥",
+        "title": "Sub-Reseller Panel",
+        "desc": "Let trusted sub-resellers create and manage their own customer accounts under your umbrella.",
+        "tag": "Multi-tier"
+      },
+      {
+        "icon": "💳",
+        "title": "Credit & Billing Panel",
+        "desc": "Track credit balances, top-ups and customer activations in one ledger.",
+        "tag": "Finance"
+      },
+      {
+        "icon": "📱",
+        "title": "Device & App Panel",
+        "desc": "See which apps and devices customers use, and manage supported players.",
+        "tag": "Compatibility"
+      },
+      {
+        "icon": "🎫",
+        "title": "Support & Ticketing Panel",
+        "desc": "Log customer issues and track resolution so renewals don't slip through the cracks.",
+        "tag": "Retention"
+      }
+    ],
+    "creditsSection": {
+      "eyebrow": "Credits & wholesale",
+      "h2": "How wholesale credit pricing typically compares",
+      "lead": "General patterns across the market — actual pricing and terms vary by supplier, so confirm current numbers before buying."
+    },
+    "comparisonHeaders": [
+      "Factor",
+      "Small suppliers",
+      "Mid-size suppliers",
+      "Large / slow suppliers"
+    ],
+    "comparisonRows": [
+      [
+        "Minimum order",
+        "No fixed minimum",
+        "Varies by supplier",
+        "Often 50+ credits"
+      ],
+      [
+        "Typical unit cost",
+        "$0.70–$1.00 / credit",
+        "$0.90–$1.30 / credit",
+        "$1.00–$1.60 / credit"
+      ],
+      [
+        "Support channel",
+        "WhatsApp + panel tickets",
+        "Varies",
+        "Email only (slower)"
+      ],
+      [
+        "Reseller dashboard",
+        "Included",
+        "Sometimes extra",
+        "Rarely included"
+      ],
+      [
+        "Sub-reseller tiers",
+        "Supported",
+        "Varies",
+        "Rarely supported"
+      ]
+    ],
+    "pricingSection": {
+      "eyebrow": "Pricing",
+      "h2": "Sample wholesale credit bundles",
+      "lead": "Example bundles currently advertised on the contact page — confirm live pricing before ordering."
+    },
+    "pricing": [
+      {
+        "tier": "Starter",
+        "credits": "120 Credits",
+        "cost": "$120",
+        "desc": "A starting bundle for testing the market with a small customer base.",
+        "features": [
+          "~$1.00 per credit",
+          "Reseller dashboard access",
+          "WhatsApp support"
+        ],
+        "cta": "Ask About This Bundle"
+      },
+      {
+        "popular": "Most Popular",
+        "tier": "Growth",
+        "credits": "200 Credits",
+        "cost": "$180",
+        "desc": "A balanced bundle for resellers actively growing their customer base.",
+        "features": [
+          "$0.90 per credit",
+          "Reseller dashboard access",
+          "Sub-reseller tier available",
+          "WhatsApp support"
+        ],
+        "cta": "Ask About This Bundle"
+      },
+      {
+        "tier": "Scale",
+        "credits": "500 Credits",
+        "cost": "$350",
+        "desc": "A larger bundle for established resellers with higher monthly volume.",
+        "features": [
+          "$0.70 per credit",
+          "Reseller dashboard access",
+          "Sub-reseller tier available",
+          "Priority WhatsApp support"
+        ],
+        "cta": "Ask About This Bundle"
+      }
+    ],
+    "calculator": {
+      "packLabel": "Credit bundle",
+      "retailLabel": "Your retail price per customer ($)",
+      "costPerCredit": "Cost per credit",
+      "estMargin": "Est. profit margin",
+      "estRevenue": "Est. revenue at full bundle",
+      "note": "Illustrative only — actual margins depend on your supplier terms, churn, renewal rate and support costs."
+    },
+    "guideSection": {
+      "eyebrow": "Setup guide",
+      "h2": "Four steps to get started"
+    },
+    "checklistSection": {
+      "eyebrow": "Checklist",
+      "h2": "Before you launch, confirm these six things"
+    },
+    "checklist": [
+      "Confirm the supplier's distribution rights for your target country",
+      "Test the panel's device and app compatibility before launch",
+      "Write your own refund and renewal policy",
+      "Set support response-time expectations for customers",
+      "Track credit usage so you don't run out mid-renewal cycle",
+      "Keep a record of every customer activation for your own accounting"
+    ],
+    "regionSection": {
+      "eyebrow": "By region",
+      "h2": "Region-specific notes for resellers"
+    },
+    "regionTabs": [
+      {
+        "key": "uk",
+        "label": "🇬🇧 UK"
+      },
+      {
+        "key": "us",
+        "label": "🇺🇸 USA"
+      },
+      {
+        "key": "au",
+        "label": "🇦🇺 Australia"
+      },
+      {
+        "key": "eu",
+        "label": "🇪🇺 Europe"
+      },
+      {
+        "key": "other",
+        "label": "🌐 International"
+      }
+    ],
+    "regionContent": {
+      "uk": {
+        "title": "For UK reseller businesses",
+        "body": "Check UK customer support hours, GBP payment handling, device compatibility and whether the supplier has rights to the content offered in the UK. Ask how VAT and consumer cancellation or refund requirements apply to your business. Avoid assuming a service approved elsewhere is automatically licensed for UK distribution."
+      },
+      "us": {
+        "title": "For US reseller businesses",
+        "body": "Verify rights to distribute content in the United States, payment and sales-tax responsibilities, customer support coverage and device compatibility. Confirm supplier response times across US time zones and put your own refund and renewal terms in writing."
+      },
+      "au": {
+        "title": "For Australian reseller businesses",
+        "body": "Check whether the service is authorized for Australian audiences, whether customers can get support during local hours, and how GST and consumer protections apply. Ask about compatible apps and supported devices before advertising a package."
+      },
+      "eu": {
+        "title": "For European reseller businesses",
+        "body": "Rights and consumer obligations vary by country. Check licensing territories, local language support, VAT handling, consumer rules, payment methods and data privacy requirements. Do not treat all EU countries as one licensing market."
+      },
+      "other": {
+        "title": "For international reseller businesses",
+        "body": "Start with the specific country where you will offer the service. Confirm distribution authorization, local consumer rules, payment access, support hours and device compatibility. A multi-country offering may need separate rights and policies by territory."
+      }
+    },
+    "faqSection": {
+      "eyebrow": "FAQ",
+      "h2": "Frequently asked questions"
+    },
+    "faqs": [
+      {
+        "q": "What is the difference between an IPTV subscription and an IPTV reseller panel?",
+        "a": "A subscription is usually an end-user account for watching content. A reseller panel is a management dashboard used by a business to create, monitor and administer many customer subscriptions, subject to the provider's own permissions and terms."
+      },
+      {
+        "q": "How much does an IPTV reseller panel cost?",
+        "a": "Costs depend on the supplier, the panel, the package size and which features are included. IPTV Reseller currently advertises sample bundles of 120 credits for $120, 200 credits for $180 and 500 credits for $350 on its contact page, with larger volumes typically lowering the per-credit cost."
+      },
+      {
+        "q": "Are IPTV reselling services legal?",
+        "a": "IPTV technology itself has many legitimate uses. The legality of a specific offering depends on content licensing, distribution rights, your location and how the business is actually operated — this page does not constitute legal advice."
+      },
+      {
+        "q": "How many customers can one credit package support?",
+        "a": "That depends on how many months of access each customer activation uses and how your supplier counts credits per activation — check the specific terms of your package before planning capacity."
+      },
+      {
+        "q": "Can I run sub-resellers under my own account?",
+        "a": "Many panels support a sub-reseller tier so trusted partners can manage their own customers under your account — confirm this is enabled before promising it to a partner."
+      },
+      {
+        "q": "What devices and apps are typically supported?",
+        "a": "Support varies by panel and supplier. Check compatibility with the specific apps and devices your target customers actually use before you advertise a package to them."
+      },
+      {
+        "q": "How do renewals usually work?",
+        "a": "Renewal handling varies by supplier and panel — some offer automated reminders, others leave renewal tracking to the reseller. Decide and document your own renewal process regardless of what the panel provides."
+      },
+      {
+        "q": "What support can I expect as a reseller?",
+        "a": "Support channels and response times vary between suppliers. WhatsApp and in-panel ticketing tend to be faster than email-only support for time-sensitive issues."
+      },
+      {
+        "q": "How do I compare wholesale credit pricing between suppliers?",
+        "a": "Compare the effective cost per credit at the package size you actually plan to buy, not just the headline bundle price, and factor in support quality and dashboard features alongside price."
+      }
+    ],
+    "ctaSection": {
+      "eyebrow": "Ready to start?",
+      "h2": "Get current credit pricing on WhatsApp",
+      "p": "Message the team directly for up-to-date bundle pricing, panel access and setup help.",
+      "whatsapp": "Chat on WhatsApp",
+      "contact": "View Contact Page",
+      "note": "Typical response within the same business day"
+    },
+    "relatedSection": {
+      "eyebrow": "Keep exploring",
+      "h2": "Related pages"
+    },
+    "relatedLinks": [
+      {
+        "href": "/contact",
+        "eyebrow": "Get Started",
+        "title": "Contact & Pricing",
+        "desc": "See current credit bundle pricing and reach out via WhatsApp."
+      },
+      {
+        "href": "/about",
+        "eyebrow": "Company",
+        "title": "About IPTV Reseller",
+        "desc": "Learn more about how the service is positioned for resellers."
+      },
+      {
+        "href": "/disclaimer",
+        "eyebrow": "Legal",
+        "title": "Disclaimer",
+        "desc": "Read the site's disclaimer before making business decisions."
+      },
+      {
+        "href": "/editorial-guidelines",
+        "eyebrow": "Editorial",
+        "title": "Editorial Guidelines",
+        "desc": "How content on this site is researched and reviewed."
+      },
+      {
+        "href": "/guides",
+        "eyebrow": "Guides",
+        "title": "More Reseller Guides",
+        "desc": "Browse other guides covering panels, credits and setup."
+      },
+      {
+        "href": "/sitemap",
+        "eyebrow": "Browse",
+        "title": "Full Sitemap",
+        "desc": "See every page available on the site."
+      }
+    ],
+    "waText": "Hi! I'm interested in IPTV reseller credit packages — can you share current pricing?",
+    "guideSteps": [
+      {
+        "title": "1. Decide your target market",
+        "body": "Pick the country or region you will serve first — UK, US, Australia or elsewhere — and check what content rights and consumer rules apply there before advertising anything."
+      },
+      {
+        "title": "2. Choose a credit package",
+        "body": "Match the package size to your expected customer volume for the first 1–2 months rather than buying the largest bundle up front."
+      },
+      {
+        "title": "3. Set up your panel and branding",
+        "body": "Configure your reseller dashboard, pricing tiers and any sub-reseller access before your first customer signs up."
+      },
+      {
+        "title": "4. Put support and renewal terms in writing",
+        "body": "Decide your own refund window, renewal reminders and support hours up front so customers know what to expect."
+      }
+    ]
   }
 }

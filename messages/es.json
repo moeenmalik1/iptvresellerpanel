@@ -107,5 +107,413 @@
     "a1": "Sí, absolutamente. Brindamos soporte completo a revendedores de IPTV en España con servidores europeos de baja latencia, opciones de pago en euros y contenido de canales optimizado para la audiencia española.",
     "q2": "¿Cómo funcionan los créditos de revendedor de IPTV en España?",
     "a2": "Los créditos actúan como saldo en su panel de control. 1 crédito proporciona 1 mes de suscripción para 1 usuario. Compra los créditos al por mayor en euros y establece sus propios precios de reventa, conservando el 100% del margen de beneficio."
+  },
+  "homepage2026": {
+    "home": "Inicio",
+    "guidesCrumb": "Guías",
+    "pageCrumb": "Revendedor IPTV 2026",
+    "meta": {
+      "title": "Revendedor IPTV 2026: Guía de paneles, créditos y mayoreo | IPTV Reseller",
+      "description": "Compara paneles de revendedor IPTV, créditos al por mayor, pasos de configuración y costos para 2026. Una guía práctica de compra para revendedores nuevos y en crecimiento."
+    },
+    "hero": {
+      "chipBold": "Guía 2026",
+      "chipRest": " · Paneles, créditos y mayoreo",
+      "h1Prefix": "El ",
+      "h1Accent": "Manual",
+      "h1Suffix": " del Revendedor IPTV 2026",
+      "lead": "Compara paneles de revendedor IPTV, paquetes de créditos al por mayor, pasos de configuración y costos reales antes de comprometerte con un proveedor. Pensada para revendedores nuevos y en crecimiento que buscan un punto de partida claro y práctico.",
+      "alt": "Esta guía cubre los tipos de panel, los precios de los créditos, una calculadora de margen, una lista de verificación de configuración y notas específicas por región para el Reino Unido, EE. UU., Australia, Europa y más.",
+      "ctaPrimary": "Chatear por WhatsApp",
+      "ctaSecondary": "Ver precios",
+      "micro": [
+        "Sin pedido mínimo fijo",
+        "Niveles de sub-revendedor disponibles",
+        "Soporte por WhatsApp"
+      ]
+    },
+    "dashboard": {
+      "title": "Panel de Revendedor",
+      "sample": "DATOS DE EJEMPLO",
+      "statLabels": [
+        "Clientes activos",
+        "Créditos restantes",
+        "Este mes"
+      ],
+      "recentActivations": "Activaciones recientes",
+      "tableHeaders": [
+        "Cliente",
+        "Plan",
+        "Estado",
+        "Días"
+      ],
+      "statusActive": "Activo",
+      "controls": [
+        "+ Nueva activación",
+        "Recargar créditos",
+        "Exportar informe"
+      ],
+      "ribbonTitle": "Vista ilustrativa del panel",
+      "ribbonSub": "no son datos reales de clientes"
+    },
+    "metrics": [
+      {
+        "value": "120-500",
+        "label": "Créditos por paquete"
+      },
+      {
+        "value": "WhatsApp",
+        "label": "Canal de soporte principal"
+      },
+      {
+        "value": "5 regiones",
+        "label": "Cubiertas en esta guía"
+      },
+      {
+        "value": "6 paneles",
+        "label": "Tipos comparados abajo"
+      }
+    ],
+    "overview": {
+      "eyebrow": "Resumen",
+      "h2": "Cómo funciona realmente la reventa de IPTV",
+      "p1": "Un revendedor de IPTV compra créditos al por mayor a un proveedor y usa un panel de revendedor para activar y gestionar las suscripciones individuales de los clientes. En lugar de vender una cuenta a la vez, los revendedores trabajan a través de un panel que controla los saldos de crédito, el estado de los clientes y las renovaciones.",
+      "p2": "El modelo de negocio funciona mejor cuando el revendedor lo trata como cualquier otro negocio de servicios: elige un mercado, entiende los costos, documenta tus propias políticas y mantén informados a los clientes sobre lo que compran y cómo funciona el soporte.",
+      "quote": "El modelo de reventa traslada la carga de gestión a ti, lo cual es la contrapartida de obtener mejores márgenes que comprando suscripciones individuales al precio de venta al público."
+    },
+    "flowSteps": [
+      {
+        "title": "Compra créditos al por mayor",
+        "body": "Adquiere un paquete de créditos de un proveedor a una tarifa de mayoreo."
+      },
+      {
+        "title": "Activa las cuentas de los clientes",
+        "body": "Usa el panel para crear y configurar las suscripciones de cada cliente."
+      },
+      {
+        "title": "Gestiona renovaciones y soporte",
+        "body": "Controla las fechas de vencimiento, gestiona las renovaciones y atiende las incidencias de los clientes."
+      },
+      {
+        "title": "Reinvierte en más créditos",
+        "body": "Recarga tu saldo de créditos a medida que crece tu base de clientes."
+      }
+    ],
+    "panelsSection": {
+      "eyebrow": "Tipos de panel",
+      "h2": "Seis tipos de panel de revendedor que debes conocer",
+      "lead": "La mayoría de los paneles de revendedor combinan varias de estas funciones: esto es lo que cubre cada una.",
+      "note": "La disponibilidad de funciones varía según el proveedor y la versión del panel — confirma cuáles incluye realmente un panel concreto antes de comprar."
+    },
+    "panels": [
+      {
+        "icon": "📺",
+        "title": "Panel de Canales en Vivo",
+        "desc": "Gestiona las listas y paquetes de canales en vivo de las cuentas de clientes desde un único panel.",
+        "tag": "Más común"
+      },
+      {
+        "icon": "🎬",
+        "title": "Panel de VOD y Series",
+        "desc": "Organiza las bibliotecas de películas y series bajo demanda junto con el acceso a canales en vivo.",
+        "tag": "Biblioteca de contenido"
+      },
+      {
+        "icon": "👥",
+        "title": "Panel de Sub-Revendedor",
+        "desc": "Permite que sub-revendedores de confianza creen y gestionen sus propias cuentas de clientes bajo tu marca.",
+        "tag": "Multinivel"
+      },
+      {
+        "icon": "💳",
+        "title": "Panel de Créditos y Facturación",
+        "desc": "Controla los saldos de crédito, las recargas y las activaciones de clientes en un solo registro.",
+        "tag": "Finanzas"
+      },
+      {
+        "icon": "📱",
+        "title": "Panel de Dispositivos y Apps",
+        "desc": "Consulta qué apps y dispositivos usan los clientes y gestiona los reproductores compatibles.",
+        "tag": "Compatibilidad"
+      },
+      {
+        "icon": "🎫",
+        "title": "Panel de Soporte e Incidencias",
+        "desc": "Registra las incidencias de los clientes y haz seguimiento de su resolución para que las renovaciones no se escapen.",
+        "tag": "Retención"
+      }
+    ],
+    "creditsSection": {
+      "eyebrow": "Créditos y mayoreo",
+      "h2": "Cómo se comparan normalmente los precios de créditos al por mayor",
+      "lead": "Patrones generales del mercado: los precios y condiciones reales varían según el proveedor, así que confirma las cifras actuales antes de comprar."
+    },
+    "comparisonHeaders": [
+      "Factor",
+      "Proveedores pequeños",
+      "Proveedores medianos",
+      "Proveedores grandes / lentos"
+    ],
+    "comparisonRows": [
+      [
+        "Pedido mínimo",
+        "Sin mínimo fijo",
+        "Varía según el proveedor",
+        "A menudo 50+ créditos"
+      ],
+      [
+        "Costo típico por unidad",
+        "$0.70–$1.00 / crédito",
+        "$0.90–$1.30 / crédito",
+        "$1.00–$1.60 / crédito"
+      ],
+      [
+        "Canal de soporte",
+        "WhatsApp + tickets del panel",
+        "Varía",
+        "Solo correo electrónico (más lento)"
+      ],
+      [
+        "Panel de revendedor",
+        "Incluido",
+        "A veces con costo extra",
+        "Rara vez incluido"
+      ],
+      [
+        "Niveles de sub-revendedor",
+        "Disponibles",
+        "Varía",
+        "Rara vez disponibles"
+      ]
+    ],
+    "pricingSection": {
+      "eyebrow": "Precios",
+      "h2": "Ejemplos de paquetes de créditos al por mayor",
+      "lead": "Paquetes de ejemplo publicados actualmente en la página de contacto — confirma los precios vigentes antes de pedir."
+    },
+    "pricing": [
+      {
+        "tier": "Inicial",
+        "credits": "120 créditos",
+        "cost": "$120",
+        "desc": "Un paquete inicial para probar el mercado con una base de clientes pequeña.",
+        "features": [
+          "~$1.00 por crédito",
+          "Acceso al panel de revendedor",
+          "Soporte por WhatsApp"
+        ],
+        "cta": "Preguntar por este paquete"
+      },
+      {
+        "popular": "Más popular",
+        "tier": "Crecimiento",
+        "credits": "200 créditos",
+        "cost": "$180",
+        "desc": "Un paquete equilibrado para revendedores que están haciendo crecer activamente su base de clientes.",
+        "features": [
+          "$0.90 por crédito",
+          "Acceso al panel de revendedor",
+          "Nivel de sub-revendedor disponible",
+          "Soporte por WhatsApp"
+        ],
+        "cta": "Preguntar por este paquete"
+      },
+      {
+        "tier": "Escala",
+        "credits": "500 créditos",
+        "cost": "$350",
+        "desc": "Un paquete más grande para revendedores establecidos con mayor volumen mensual.",
+        "features": [
+          "$0.70 por crédito",
+          "Acceso al panel de revendedor",
+          "Nivel de sub-revendedor disponible",
+          "Soporte prioritario por WhatsApp"
+        ],
+        "cta": "Preguntar por este paquete"
+      }
+    ],
+    "calculator": {
+      "packLabel": "Paquete de créditos",
+      "retailLabel": "Tu precio de venta por cliente ($)",
+      "costPerCredit": "Costo por crédito",
+      "estMargin": "Margen de beneficio estimado",
+      "estRevenue": "Ingresos estimados con el paquete completo",
+      "note": "Solo ilustrativo — los márgenes reales dependen de las condiciones de tu proveedor, la cancelación de clientes, la tasa de renovación y los costos de soporte."
+    },
+    "guideSection": {
+      "eyebrow": "Guía de configuración",
+      "h2": "Cuatro pasos para empezar"
+    },
+    "checklistSection": {
+      "eyebrow": "Lista de verificación",
+      "h2": "Antes de lanzarte, confirma estas seis cosas"
+    },
+    "checklist": [
+      "Confirma los derechos de distribución del proveedor para tu país objetivo",
+      "Prueba la compatibilidad del panel con dispositivos y apps antes del lanzamiento",
+      "Redacta tu propia política de reembolsos y renovaciones",
+      "Define las expectativas de tiempo de respuesta de soporte para los clientes",
+      "Controla el uso de créditos para no quedarte sin ellos a mitad del ciclo de renovación",
+      "Lleva un registro de cada activación de cliente para tu propia contabilidad"
+    ],
+    "regionSection": {
+      "eyebrow": "Por región",
+      "h2": "Notas específicas por región para revendedores"
+    },
+    "regionTabs": [
+      {
+        "key": "uk",
+        "label": "🇬🇧 Reino Unido"
+      },
+      {
+        "key": "us",
+        "label": "🇺🇸 EE. UU."
+      },
+      {
+        "key": "au",
+        "label": "🇦🇺 Australia"
+      },
+      {
+        "key": "eu",
+        "label": "🇪🇺 Europa"
+      },
+      {
+        "key": "other",
+        "label": "🌐 Internacional"
+      }
+    ],
+    "regionContent": {
+      "uk": {
+        "title": "Para negocios revendedores en el Reino Unido",
+        "body": "Revisa los horarios de soporte al cliente en el Reino Unido, el manejo de pagos en GBP, la compatibilidad de dispositivos y si el proveedor tiene derechos sobre el contenido ofrecido en el Reino Unido. Pregunta cómo se aplican el IVA y los requisitos de cancelación o reembolso al consumidor en tu negocio. Evita asumir que un servicio aprobado en otro lugar está automáticamente autorizado para distribuirse en el Reino Unido."
+      },
+      "us": {
+        "title": "Para negocios revendedores en Estados Unidos",
+        "body": "Verifica los derechos para distribuir contenido en Estados Unidos, las responsabilidades de pago e impuestos sobre ventas, la cobertura de soporte al cliente y la compatibilidad de dispositivos. Confirma los tiempos de respuesta del proveedor en las distintas zonas horarias de EE. UU. y deja por escrito tus propias condiciones de reembolso y renovación."
+      },
+      "au": {
+        "title": "Para negocios revendedores en Australia",
+        "body": "Revisa si el servicio está autorizado para el público australiano, si los clientes pueden recibir soporte en horario local, y cómo se aplican el GST y las protecciones al consumidor. Pregunta por las apps compatibles y los dispositivos admitidos antes de anunciar un paquete."
+      },
+      "eu": {
+        "title": "Para negocios revendedores en Europa",
+        "body": "Los derechos y las obligaciones con el consumidor varían según el país. Revisa los territorios de licencia, el soporte en el idioma local, el manejo del IVA, las normas de protección al consumidor, los métodos de pago y los requisitos de privacidad de datos. No trates a todos los países de la UE como un único mercado de licencias."
+      },
+      "other": {
+        "title": "Para negocios revendedores internacionales",
+        "body": "Empieza por el país concreto donde vas a ofrecer el servicio. Confirma la autorización de distribución, las normas locales de protección al consumidor, el acceso a medios de pago, los horarios de soporte y la compatibilidad de dispositivos. Una oferta en varios países puede requerir derechos y políticas separados por territorio."
+      }
+    },
+    "faqSection": {
+      "eyebrow": "Preguntas frecuentes",
+      "h2": "Preguntas frecuentes"
+    },
+    "faqs": [
+      {
+        "q": "¿Cuál es la diferencia entre una suscripción IPTV y un panel de revendedor IPTV?",
+        "a": "Una suscripción suele ser una cuenta para el usuario final que quiere ver contenido. Un panel de revendedor es un panel de gestión que usa un negocio para crear, monitorear y administrar muchas suscripciones de clientes, sujeto a los permisos y condiciones propios del proveedor."
+      },
+      {
+        "q": "¿Cuánto cuesta un panel de revendedor IPTV?",
+        "a": "El costo depende del proveedor, el panel, el tamaño del paquete y las funciones incluidas. IPTV Reseller anuncia actualmente paquetes de ejemplo de 120 créditos por $120, 200 créditos por $180 y 500 créditos por $350 en su página de contacto, y los volúmenes mayores suelen reducir el costo por crédito."
+      },
+      {
+        "q": "¿Es legal revender servicios de IPTV?",
+        "a": "La tecnología IPTV en sí tiene muchos usos legítimos. La legalidad de una oferta concreta depende de los derechos de contenido, los derechos de distribución, tu ubicación y cómo se opera realmente el negocio — esta página no constituye asesoría legal."
+      },
+      {
+        "q": "¿Cuántos clientes puede soportar un paquete de créditos?",
+        "a": "Depende de cuántos meses de acceso use cada activación de cliente y de cómo cuente los créditos tu proveedor por activación — revisa los términos específicos de tu paquete antes de planear tu capacidad."
+      },
+      {
+        "q": "¿Puedo tener sub-revendedores bajo mi propia cuenta?",
+        "a": "Muchos paneles ofrecen un nivel de sub-revendedor para que socios de confianza puedan gestionar sus propios clientes bajo tu cuenta — confirma que esta función esté habilitada antes de prometersela a un socio."
+      },
+      {
+        "q": "¿Qué dispositivos y apps suelen ser compatibles?",
+        "a": "La compatibilidad varía según el panel y el proveedor. Verifica la compatibilidad con las apps y dispositivos concretos que usan tus clientes objetivo antes de anunciarles un paquete."
+      },
+      {
+        "q": "¿Cómo funcionan normalmente las renovaciones?",
+        "a": "La gestión de renovaciones varía según el proveedor y el panel — algunos ofrecen recordatorios automáticos, otros dejan el seguimiento de renovaciones al revendedor. Decide y documenta tu propio proceso de renovación, sin importar lo que ofrezca el panel."
+      },
+      {
+        "q": "¿Qué soporte puedo esperar como revendedor?",
+        "a": "Los canales de soporte y los tiempos de respuesta varían entre proveedores. WhatsApp y los tickets dentro del panel suelen ser más rápidos que el soporte únicamente por correo electrónico para asuntos urgentes."
+      },
+      {
+        "q": "¿Cómo comparo los precios de créditos al por mayor entre proveedores?",
+        "a": "Compara el costo efectivo por crédito en el tamaño de paquete que realmente planeas comprar, no solo el precio anunciado del paquete, y ten en cuenta también la calidad del soporte y las funciones del panel junto al precio."
+      }
+    ],
+    "ctaSection": {
+      "eyebrow": "¿Listo para empezar?",
+      "h2": "Obtén precios actuales de créditos por WhatsApp",
+      "p": "Escribe directamente al equipo para conocer los precios actuales de los paquetes, el acceso al panel y ayuda con la configuración.",
+      "whatsapp": "Chatear por WhatsApp",
+      "contact": "Ver página de contacto",
+      "note": "Respuesta habitual dentro del mismo día hábil"
+    },
+    "relatedSection": {
+      "eyebrow": "Sigue explorando",
+      "h2": "Páginas relacionadas"
+    },
+    "relatedLinks": [
+      {
+        "href": "/contact",
+        "eyebrow": "Empezar",
+        "title": "Contacto y precios",
+        "desc": "Consulta los precios actuales de los paquetes de créditos y contáctanos por WhatsApp."
+      },
+      {
+        "href": "/about",
+        "eyebrow": "Empresa",
+        "title": "Sobre IPTV Reseller",
+        "desc": "Conoce más sobre cómo se posiciona el servicio para revendedores."
+      },
+      {
+        "href": "/disclaimer",
+        "eyebrow": "Legal",
+        "title": "Aviso legal",
+        "desc": "Lee el aviso legal del sitio antes de tomar decisiones de negocio."
+      },
+      {
+        "href": "/editorial-guidelines",
+        "eyebrow": "Editorial",
+        "title": "Normas editoriales",
+        "desc": "Cómo se investiga y revisa el contenido de este sitio."
+      },
+      {
+        "href": "/guides",
+        "eyebrow": "Guías",
+        "title": "Más guías para revendedores",
+        "desc": "Explora otras guías sobre paneles, créditos y configuración."
+      },
+      {
+        "href": "/sitemap",
+        "eyebrow": "Explorar",
+        "title": "Mapa del sitio completo",
+        "desc": "Consulta todas las páginas disponibles en el sitio."
+      }
+    ],
+    "waText": "¡Hola! Me interesan los paquetes de créditos de revendedor IPTV — ¿puedes compartirme los precios actuales?",
+    "guideSteps": [
+      {
+        "title": "1. Decide tu mercado objetivo",
+        "body": "Elige primero el país o la región que vas a atender — Reino Unido, EE. UU., Australia u otro lugar — y comprueba qué derechos de contenido y normas de consumo se aplican allí antes de anunciar nada."
+      },
+      {
+        "title": "2. Elige un paquete de créditos",
+        "body": "Ajusta el tamaño del paquete al volumen de clientes que esperas para los primeros 1-2 meses, en lugar de comprar el paquete más grande de entrada."
+      },
+      {
+        "title": "3. Configura tu panel y tu marca",
+        "body": "Configura tu panel de revendedor, los niveles de precios y cualquier acceso de sub-revendedor antes de que se registre tu primer cliente."
+      },
+      {
+        "title": "4. Pon por escrito las condiciones de soporte y renovación",
+        "body": "Decide de antemano tu propio plazo de reembolso, los recordatorios de renovación y el horario de soporte para que los clientes sepan qué esperar."
+      }
+    ]
   }
 }
