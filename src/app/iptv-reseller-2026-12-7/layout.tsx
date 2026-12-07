@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import "../globals.css";
 import { Inter, Outfit } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
