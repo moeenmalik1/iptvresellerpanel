@@ -496,6 +496,24 @@
         "desc": "Veja todas as páginas disponíveis no site."
       }
     ],
-    "waText": "Olá! Estou interessado(a) nos pacotes de crédito de revenda IPTV — você pode me informar os preços atuais?"
+    "waText": "Olá! Estou interessado(a) nos pacotes de crédito de revenda IPTV — você pode me informar os preços atuais?",
+    "guideSteps": [
+      {
+        "title": "1. Decida o seu mercado-alvo",
+        "body": "Escolha primeiro o país ou região que vai atender — Reino Unido, EUA, Austrália ou outro lugar — e verifique quais direitos de conteúdo e regras de consumo se aplicam lá antes de anunciar qualquer coisa."
+      },
+      {
+        "title": "2. Escolha um pacote de créditos",
+        "body": "Ajuste o tamanho do pacote ao volume de clientes esperado para os primeiros 1-2 meses, em vez de comprar o pacote maior desde o início."
+      },
+      {
+        "title": "3. Configure o seu painel e a sua marca",
+        "body": "Configure o seu painel de revenda, os níveis de preços e qualquer acesso de sub-revenda antes de o seu primeiro cliente se inscrever."
+      },
+      {
+        "title": "4. Coloque por escrito os termos de suporte e renovação",
+        "body": "Defina com antecedência o seu próprio prazo de reembolso, lembretes de renovação e horários de suporte para que os clientes saibam o que esperar."
+      }
+    ]
   }
 }

@@ -496,6 +496,24 @@
         "desc": "Consultez toutes les pages disponibles sur le site."
       }
     ],
-    "waText": "Bonjour ! Je suis intéressé(e) par les forfaits de crédits revendeur IPTV — pouvez-vous me communiquer les tarifs actuels ?"
+    "waText": "Bonjour ! Je suis intéressé(e) par les forfaits de crédits revendeur IPTV — pouvez-vous me communiquer les tarifs actuels ?",
+    "guideSteps": [
+      {
+        "title": "1. Décidez votre marché cible",
+        "body": "Choisissez d'abord le pays ou la région que vous allez servir — Royaume-Uni, États-Unis, Australie ou ailleurs — et vérifiez quels droits de contenu et règles de consommation s'y appliquent avant de faire la moindre annonce."
+      },
+      {
+        "title": "2. Choisissez un pack de crédits",
+        "body": "Adaptez la taille du pack au volume de clients attendu pour les 1 à 2 premiers mois, plutôt que d'acheter d'emblée le plus gros pack."
+      },
+      {
+        "title": "3. Configurez votre panel et votre image de marque",
+        "body": "Configurez votre panel revendeur, vos niveaux de prix et un éventuel accès sous-revendeur avant l'inscription de votre premier client."
+      },
+      {
+        "title": "4. Mettez par écrit les conditions de support et de renouvellement",
+        "body": "Définissez à l'avance votre propre délai de remboursement, vos rappels de renouvellement et vos horaires de support afin que les clients sachent à quoi s'attendre."
+      }
+    ]
   }
 }

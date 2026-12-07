@@ -496,6 +496,24 @@
         "desc": "See every page available on the site."
       }
     ],
-    "waText": "Hi! I'm interested in IPTV reseller credit packages — can you share current pricing?"
+    "waText": "Hi! I'm interested in IPTV reseller credit packages — can you share current pricing?",
+    "guideSteps": [
+      {
+        "title": "1. Decide your target market",
+        "body": "Pick the country or region you will serve first — UK, US, Australia or elsewhere — and check what content rights and consumer rules apply there before advertising anything."
+      },
+      {
+        "title": "2. Choose a credit package",
+        "body": "Match the package size to your expected customer volume for the first 1–2 months rather than buying the largest bundle up front."
+      },
+      {
+        "title": "3. Set up your panel and branding",
+        "body": "Configure your reseller dashboard, pricing tiers and any sub-reseller access before your first customer signs up."
+      },
+      {
+        "title": "4. Put support and renewal terms in writing",
+        "body": "Decide your own refund window, renewal reminders and support hours up front so customers know what to expect."
+      }
+    ]
   }
 }

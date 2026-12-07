@@ -496,6 +496,24 @@
         "desc": "Se alla sidor som finns tillgängliga på webbplatsen."
       }
     ],
-    "waText": "Hej! Jag är intresserad av IPTV-återförsäljarens kreditpaket — kan du dela aktuella priser?"
+    "waText": "Hej! Jag är intresserad av IPTV-återförsäljarens kreditpaket — kan du dela aktuella priser?",
+    "guideSteps": [
+      {
+        "title": "1. Bestäm din målmarknad",
+        "body": "Välj först landet eller regionen du ska betjäna — Storbritannien, USA, Australien eller någon annanstans — och kontrollera vilka innehållsrättigheter och konsumentregler som gäller där innan du annonserar något."
+      },
+      {
+        "title": "2. Välj ett kreditpaket",
+        "body": "Anpassa paketstorleken efter den kundvolym du förväntar dig de första 1–2 månaderna, i stället för att köpa det största paketet direkt."
+      },
+      {
+        "title": "3. Sätt upp ditt panel och din varumärkesprofil",
+        "body": "Konfigurera ditt återförsäljarpanel, dina prisnivåer och eventuell sub-återförsäljaråtkomst innan din första kund registrerar sig."
+      },
+      {
+        "title": "4. Sätt support- och förnyelsevillkor skriftligt",
+        "body": "Bestäm din egen återbetalningsperiod, dina förnyelsepåminnelser och supporttider i förväg så att kunderna vet vad de kan förvänta sig."
+      }
+    ]
   }
 }

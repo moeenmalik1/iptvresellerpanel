@@ -496,6 +496,24 @@
         "desc": "Se alle sidene som er tilgjengelige på nettstedet."
       }
     ],
-    "waText": "Hei! Jeg er interessert i IPTV-forhandlerens kredittpakker — kan du dele gjeldende priser?"
+    "waText": "Hei! Jeg er interessert i IPTV-forhandlerens kredittpakker — kan du dele gjeldende priser?",
+    "guideSteps": [
+      {
+        "title": "1. Bestem målmarkedet ditt",
+        "body": "Velg først landet eller regionen du skal betjene — Storbritannia, USA, Australia eller et annet sted — og sjekk hvilke innholdsrettigheter og forbrukerregler som gjelder der før du annonserer noe som helst."
+      },
+      {
+        "title": "2. Velg en kredittpakke",
+        "body": "Tilpass pakkestørrelsen til forventet kundevolum de første 1–2 månedene, i stedet for å kjøpe den største pakken med en gang."
+      },
+      {
+        "title": "3. Sett opp panelet og merkevaren din",
+        "body": "Konfigurer forhandlerpanelet ditt, prisnivåer og eventuell underforhandlertilgang før den første kunden din registrerer seg."
+      },
+      {
+        "title": "4. Sett support- og fornyelsesvilkår skriftlig",
+        "body": "Bestem din egen refusjonsfrist, fornyelsespåminnelser og supporttider på forhånd slik at kundene vet hva de kan forvente."
+      }
+    ]
   }
 }
