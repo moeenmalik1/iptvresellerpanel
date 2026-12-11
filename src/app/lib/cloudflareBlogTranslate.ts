@@ -228,14 +228,13 @@ async function translateWithLinksPreserved(text: string, locale: BlogLocale): Pr
     segments.push({ isLink: false, value: text.slice(lastIndex) });
   }
 
-  const parts: string[] = [];
-  for (const segment of segments) {
-    if (segment.isLink || segment.value.trim().length === 0) {
-      parts.push(segment.value);
-    } else {
-      parts.push(await infer(segment.value, locale));
-    }
-  }
+  const parts = await Promise.all(
+    segments.map((segment) =>
+      segment.isLink || segment.value.trim().length === 0
+        ? segment.value
+        : infer(segment.value, locale)
+    )
+  );
   return parts.join("");
 }
 
@@ -267,25 +266,22 @@ async function translateMarkdown(content: string, locale: BlogLocale): Promise<s
     }
     if (chunk) chunks.push(chunk);
 
-    for (const section of chunks) {
-      if (!section.trim()) {
-        output.push(section);
-        continue;
-      }
+    const translatedChunks = await Promise.all(
+      chunks.map(async (section) => {
+        if (!section.trim()) return section;
 
-      const leading = section.match(/^\s*/)?.[0] ?? "";
-      const trailing = section.match(/\s*$/)?.[0] ?? "";
-      const core = section.slice(leading.length, section.length - trailing.length);
+        const leading = section.match(/^\s*/)?.[0] ?? "";
+        const trailing = section.match(/\s*$/)?.[0] ?? "";
+        const core = section.slice(leading.length, section.length - trailing.length);
 
-      if (!core) {
-        output.push(section);
-        continue;
-      }
+        if (!core) return section;
 
-      const result = await translateWithLinksPreserved(core, locale);
-      validateMarkdown(core, result);
-      output.push(leading + result + trailing);
-    }
+        const result = await translateWithLinksPreserved(core, locale);
+        validateMarkdown(core, result);
+        return leading + result + trailing;
+      })
+    );
+    output.push(...translatedChunks);
   };
 
   for (const line of lines) {
