@@ -203,6 +203,42 @@ function protectMarkdownLinks(text: string): { safeText: string; restore: (trans
 }
 
 /** Translate bounded paragraphs to limit output truncation on free-tier models. */
+const MARKDOWN_LINK_DESTINATION = /!?\[[^\]]*\]\((?:https?:\/\/[^\s)]+)(?:\s+"[^"]*")?\)/g;
+
+/**
+ * Markdown link/image syntax is spliced back in untouched instead of being
+ * translated, so the destination URL can never be lost or mangled by the
+ * model. This is stronger than protectMarkdownLinks(), which relied on the
+ * model faithfully echoing back an opaque placeholder token verbatim -
+ * something it does not reliably do for longer real-world paragraphs.
+ */
+async function translateWithLinksPreserved(text: string, locale: BlogLocale): Promise<string> {
+  const regex = new RegExp(MARKDOWN_LINK_DESTINATION.source, "g");
+  const segments: Array<{ isLink: boolean; value: string }> = [];
+  let lastIndex = 0;
+  let match: RegExpExecArray | null;
+  while ((match = regex.exec(text))) {
+    if (match.index > lastIndex) {
+      segments.push({ isLink: false, value: text.slice(lastIndex, match.index) });
+    }
+    segments.push({ isLink: true, value: match[0] });
+    lastIndex = match.index + match[0].length;
+  }
+  if (lastIndex < text.length) {
+    segments.push({ isLink: false, value: text.slice(lastIndex) });
+  }
+
+  const parts: string[] = [];
+  for (const segment of segments) {
+    if (segment.isLink || segment.value.trim().length === 0) {
+      parts.push(segment.value);
+    } else {
+      parts.push(await infer(segment.value, locale));
+    }
+  }
+  return parts.join("");
+}
+
 async function translateMarkdown(content: string, locale: BlogLocale): Promise<string> {
   const lines = content.match(/[^\n]*\n|[^\n]+$/g) ?? [];
   const output: string[] = [];
@@ -246,9 +282,7 @@ async function translateMarkdown(content: string, locale: BlogLocale): Promise<s
         continue;
       }
 
-      const { safeText, restore } = protectMarkdownLinks(core);
-      const rawResult = await infer(safeText, locale);
-      const result = restore(rawResult);
+      const result = await translateWithLinksPreserved(core, locale);
       validateMarkdown(core, result);
       output.push(leading + result + trailing);
     }
@@ -277,9 +311,7 @@ async function translateMarkdown(content: string, locale: BlogLocale): Promise<s
 
     if (heading) {
       await flushBody();
-      const headingProtected = protectMarkdownLinks(heading[3]);
-      const rawTranslatedHeading = await infer(headingProtected.safeText, locale);
-      const translatedHeading = headingProtected.restore(rawTranslatedHeading);
+      const translatedHeading = await translateWithLinksPreserved(heading[3], locale);
       validateMarkdown(heading[3], translatedHeading);
       output.push(
         heading[1] + heading[2] + translatedHeading + heading[4]
