@@ -24,12 +24,13 @@ export interface PanelData {
 }
 
 export const ALL_PANELS: PanelData[] = [
+
   {
     name: "B1G",
     slug: "b1g-iptv-reseller-panel",
-    tagline: "B1G IPTV Reseller Panel — Credits, Dashboard & Features",
-    description: "Explore the B1G IPTV reseller panel, its credit-based account management model, dashboard options and connection formats. Compare available features and contact IPTV Reseller to confirm current package terms and compatibility.",
-    longDescription: "The B1G IPTV reseller dashboard is intended for businesses evaluating customer-account management, subscription activation and wholesale credit purchasing. Review supported devices, M3U or Xtream Codes connection options, available streaming resolutions, trial eligibility and supplier support before ordering. Performance depends on the service, device, network and provider conditions.",
+    tagline: "B1G IPTV Reseller Panel — The All-Round Starting Point for New and Growing Resellers",
+    description: "B1G is the panel most IPTV Reseller customers start with: a straightforward credit system, a dashboard that doesn't need a manual, and channel/VOD coverage broad enough to serve most households without needing a second supplier.",
+    longDescription: "B1G works well as a reseller's primary panel because it isn't built around one narrow use case — it covers general entertainment, a wide channel spread and standard VOD, so a reseller selling to a mixed customer base (families, students, shared households) doesn't need to explain trade-offs before every sale. New resellers typically start here because the credit system, renewal flow and customer-account tools are simple enough to learn in one sitting, and the panel scales up cleanly once order volume grows — at which point many resellers add a second, more specialised panel (such as a sports-heavy or premium-tier option) alongside B1G rather than replacing it.",
     quality: "4K Ultra HD",
     qualityBadge: "4K Streaming",
     support: "24/7",
@@ -38,14 +39,13 @@ export const ALL_PANELS: PanelData[] = [
     accentColor: "#8b5cf6",
     badge: "",
     features: [
-      "Ask about Xtream Codes and M3U connection options",
-      "Confirm supported streaming resolutions and network requirements",
-      "Check reseller credit activation times and usage rules",
-      "Verify MAG box, Smart TV and app compatibility",
-      "Explore dashboard subscription management features",
-      "Ask about wholesale credit bundles and current pricing",
-      "Confirm supported devices and concurrent connection limits",
-      "Contact the team to confirm reseller support availability",
+      "General-purpose channel and VOD coverage suited to mixed customer bases",
+      "Credit and renewal workflow designed to be learnt in one sitting",
+      "Works as a standalone panel or as the \"default\" alongside a specialised second supplier",
+      "Customer account creation, renewal and expiry tracking in one dashboard",
+      "Supports Xtream Codes, M3U and MAG-style connections — confirm current device list",
+      "Starting point many resellers keep even after adding other panels",
+
     ],
     specs: [
       { label: "Streaming Quality", value: "Confirm available resolutions" },
@@ -56,19 +56,36 @@ export const ALL_PANELS: PanelData[] = [
       { label: "Server Uptime", value: "Request current uptime information" },
     ],
     faqs: [
-      { q: "What is the B1G IPTV reseller panel?", a: "B1G is an IPTV reseller panel option for businesses comparing credit-based subscription management and reseller dashboards. Confirm the exact dashboard tools, connection formats and available streaming quality with the supplier." },
-      { q: "How can I buy B1G IPTV reseller credits?", a: "Contact IPTV Reseller to request current B1G credit packages, pricing, payment information and activation terms. Credit quantities and activation times should be confirmed before purchase." },
-      { q: "Which devices and connection formats can B1G support?", a: "Ask the supplier which Smart TVs, MAG boxes, apps, M3U playlists and Xtream Codes connection types are supported for the current B1G package. Compatibility can vary by device and plan." },
-      { q: "Is a B1G IPTV reseller panel trial available?", a: "Trial access may depend on the current supplier offer and eligibility. Contact IPTV Reseller to ask whether a B1G demonstration or trial is available before ordering credits." },
+      {
+        q: "Is B1G a good first panel for a new IPTV reseller?",
+        a: "Most new resellers start with a general-purpose panel like B1G because the dashboard and credit system are simple to learn, and the content spread suits a mixed customer base rather than one niche. Ask the provider for a walkthrough before your first bulk order."
+      },
+      {
+        q: "Can I run B1G alongside a different, more specialised panel?",
+        a: "Yes — many resellers keep B1G as their default panel and add a second, more specialised one (for example a sports-focused or premium-tier panel) for customers with specific needs. Confirm whether your provider offers any multi-panel bundling on credits."
+      },
+      {
+        q: "What should I check before buying B1G reseller credits in bulk?",
+        a: "Confirm the credit-to-subscription conversion rate, minimum order size, renewal pricing and whether unused credits expire. Ask for the current device/connection-type list so you can set expectations with customers before selling."
+      },
+      {
+        q: "Does B1G support Smart TVs, Firestick and MAG boxes?",
+        a: "Device support depends on the current service package, so get an up-to-date compatibility list from the provider — particularly for MAG boxes and older Smart TV app stores, which change independently of the panel itself."
+      },
+      {
+        q: "How do I handle customer renewals on B1G without manual tracking?",
+        a: "The dashboard should show per-customer expiry dates so you can batch-renew before accounts lapse. Ask whether automated expiry alerts or bulk-renewal tools are available, since manual tracking becomes impractical past a handful of customers."
+      },
+
     ],
     relatedSlugs: ["strong-4k-reseller-panel-credits", "lion-ott-iptv-reseller-panel", "mega-ott-iptv-reseller-panel", "nexon-reseller-panel-credits"],
   },
   {
     name: "Strong 4K",
     slug: "strong-4k-reseller-panel-credits",
-    tagline: "Strong 4K IPTV Reseller Panel — Credits, Dashboard & Features",
-    description: "Explore the Strong 4K IPTV reseller panel, including reseller credits, dashboard management, device compatibility and account setup. Compare available options and confirm current service terms before ordering.",
-    longDescription: "The Strong 4K IPTV reseller panel is an option for businesses researching IPTV subscription management and wholesale reseller credits. Before selecting a package, review how the dashboard handles customer accounts, credit allocation, renewals and account administration. Ask the provider which connection formats, streaming resolutions and devices are supported by the specific service being offered. Availability of 4K or 8K content, trial accounts, activation times and technical assistance can depend on the package and provider. Compare total credit costs, renewal conditions, minimum purchase requirements and customer support arrangements before committing to a reseller plan. Also confirm that the content and distribution rights associated with any IPTV service meet the legal requirements of your target market.",
+    tagline: "Strong 4K Reseller Panel — A Lower-Commitment Entry Point for Testing the Reseller Market",
+    description: "Strong 4K is positioned for resellers who want to test demand before committing to a large credit order — smaller starter packages, a simple dashboard, and 4K streaming without the premium-tier price tag.",
+    longDescription: "Strong 4K suits someone who isn't yet sure how many customers they can realistically sign up — rather than locking into a large wholesale commitment on day one, it's worth asking the provider about smaller starter credit packages here specifically, since not every panel offers them. Because the margin per customer on entry-tier packages is thinner than on premium panels, resellers usually treat Strong 4K as a volume play: competitive customer pricing, a straightforward sign-up flow, and a dashboard simple enough that a one-person reseller operation can manage renewals without dedicated support staff.",
     quality: "Resolution varies by service",
     qualityBadge: "4K Options",
     support: "Confirm availability",
@@ -77,14 +94,13 @@ export const ALL_PANELS: PanelData[] = [
     accentColor: "#8b5cf6",
     badge: "Panel Guide",
     features: [
-      "Explore Strong 4K reseller panel options",
-      "Review customer account and subscription management",
-      "Compare wholesale IPTV reseller credit packages",
-      "Ask about Xtream Codes, M3U and MAG compatibility",
-      "Check dashboard reporting and account controls",
-      "Confirm trial account availability and conditions",
-      "Review activation, renewals and support terms",
-      "Verify streaming resolutions and service reliability",
+      "Smaller starter credit packages — ask specifically, not every panel offers this",
+      "4K streaming tier without premium-panel pricing",
+      "Suited to volume-based reselling with thinner per-customer margin",
+      "Simple dashboard manageable by a one-person reseller operation",
+      "Good panel for testing demand in a new customer segment or region",
+      "Upgrade path to a higher tier once order volume justifies it",
+
     ],
     specs: [
       { label: "Streaming Quality", value: "Confirm available resolutions" },
@@ -96,30 +112,35 @@ export const ALL_PANELS: PanelData[] = [
     ],
     faqs: [
       {
-        q: "What is the Strong 4K IPTV reseller panel?",
-        a: "Strong 4K is an IPTV reseller panel option for businesses exploring customer subscription management and reseller credits. Review the available dashboard features, account permissions and service terms with the provider before purchasing."
+        q: "Can I buy a small starter package to test Strong 4K before committing?",
+        a: "Ask the provider directly — smaller starter packages aren't offered on every panel, but entry-tier panels like this one are more likely to have them than premium-tier panels. Confirm the minimum order and whether starter pricing differs from bulk pricing."
       },
       {
-        q: "How can I get started with Strong 4K IPTV reseller credits?",
-        a: "Contact the provider to request current Strong 4K reseller credit packages, minimum purchase requirements, dashboard access details and activation terms. Compare the full costs and renewal conditions before placing an order."
+        q: "Is Strong 4K profitable at lower customer volumes?",
+        a: "Margin per customer on entry-tier credits tends to be thinner than on premium panels, so profitability usually depends on volume. Work out your break-even customer count using the current credit cost before committing to a package size."
       },
       {
-        q: "Does Strong 4K support 4K or 8K streaming and different devices?",
-        a: "Supported resolutions, content availability and device compatibility depend on the specific service and package. Ask for an up-to-date compatibility list and verify whether Xtream Codes, M3U or MAG connections are available."
+        q: "What happens if I outgrow Strong 4K's starter tier?",
+        a: "Most providers let resellers step up to a larger package or a different panel tier once volume increases — ask whether existing customer accounts can be migrated or whether you'd need to re-onboard them."
       },
       {
-        q: "How much profit can a Strong 4K IPTV reseller make?",
-        a: "There is no guaranteed profit margin. Potential earnings depend on wholesale credit costs, retail prices, customer demand, renewals, refunds, operating expenses and applicable legal requirements. Calculate your costs before choosing a package."
+        q: "Does Strong 4K actually deliver 4K, or is that a package option?",
+        a: "Confirm which specific package tier includes 4K streaming versus standard HD — naming conventions vary between providers and 4K availability can depend on the customer's own device and connection."
       },
+      {
+        q: "How simple is the Strong 4K dashboard for someone new to reselling?",
+        a: "It's designed to be usable without dedicated support staff — account creation, renewal and basic reporting in one place. Ask for a demo login before buying if you want to see the workflow firsthand."
+      },
+
     ],
     relatedSlugs: ["strong-8k-iptv-reseller-panel", "b1g-iptv-reseller-panel", "ultra-8k-ott-iptv-reseller-panel", "nexon-reseller-panel-credits"],
   },
   {
     name: "Strong 8K",
     slug: "strong-8k-iptv-reseller-panel",
-    tagline: "Strong 8K IPTV Reseller Panel — Credits, Dashboard & Setup",
-    description: "Explore the Strong 8K IPTV reseller panel, wholesale credit options, subscription management and connection compatibility. Review dashboard tools, package terms and available resolutions before ordering.",
-    longDescription: "The Strong 8K IPTV reseller panel is an option for businesses comparing IPTV reseller dashboards, customer subscription tools and wholesale credit packages. Before purchasing credits, ask the provider about dashboard access, user management, renewals, connection limits and activation procedures. The Strong 8K name does not by itself guarantee that every channel or stream is available in 8K resolution. Actual video quality depends on available content, the provider, network conditions and compatible hardware. Verify whether Xtream Codes, M3U, MAG or other connection methods are supported by the package you are considering. Compare credit pricing, minimum order quantities, support availability, refund conditions and any additional account fees. If you are comparing Strong 8K with Strong 4K, request current specifications for both instead of assuming one has better performance. Check content licensing and distribution rights for your intended market before offering subscriptions to customers.",
+    tagline: "Strong 8K Reseller Panel — For Resellers Whose Customers Notice Picture Quality",
+    description: "Strong 8K sits a step above the standard 4K tier for customers watching on large screens or projectors where compression artefacts are easier to spot — worth the higher credit cost only if your customer base actually cares.",
+    longDescription: "The jump from 4K to an 8K-labelled tier matters most to a specific kind of customer: large-screen or projector setups, home-theatre enthusiasts, and anyone who has already complained about picture quality on a lower tier elsewhere. Before buying in, it's worth asking the provider exactly what the 8K label refers to — source resolution, bitrate, or encoding — since the terminology isn't standardised across IPTV panels the way it is in broadcast. For resellers with a customer base that doesn't distinguish between HD and 4K in practice, the lower-cost standard tier panels will usually be the better margin choice; Strong 8K earns its keep with customers who do notice and will pay for it.",
     quality: "Confirm available resolutions",
     qualityBadge: "8K Options",
     support: "Confirm availability",
@@ -128,14 +149,13 @@ export const ALL_PANELS: PanelData[] = [
     accentColor: "#a855f7",
     badge: "Panel Guide",
     features: [
-      "Explore Strong 8K reseller credit options",
-      "Review dashboard and customer account management",
-      "Compare wholesale credit pricing and package terms",
-      "Verify Xtream Codes, M3U and MAG compatibility",
-      "Check available streaming resolutions and devices",
-      "Review connection limits and renewal conditions",
-      "Confirm activation times and support availability",
-      "Compare Strong 8K and Strong 4K specifications",
+      "Positioned above standard 4K for large-screen and projector setups",
+      "Worth confirming exactly what the \"8K\" label covers before buying",
+      "Best margin fit for customers who already notice compression artefacts",
+      "Higher per-credit cost — calculate against your actual customer base first",
+      "Good upsell option for existing customers complaining about picture quality",
+      "Pairs well as a premium add-on alongside a general-purpose panel like B1G",
+
     ],
     specs: [
       { label: "Streaming Quality", value: "Confirm available resolutions" },
@@ -147,30 +167,35 @@ export const ALL_PANELS: PanelData[] = [
     ],
     faqs: [
       {
-        q: "What is the Strong 8K IPTV reseller panel?",
-        a: "Strong 8K is an IPTV reseller panel option for businesses exploring subscription management, customer account controls and wholesale credits. Confirm its current dashboard capabilities and package details with the provider before ordering."
+        q: "Is Strong 8K worth the extra cost over a standard 4K panel?",
+        a: "Only for customers who would actually notice the difference — large screens, projectors, or picture-quality-sensitive viewers. For a general customer base, a standard tier usually gives better margin for the same renewal revenue."
       },
       {
-        q: "How do I buy Strong 8K IPTV reseller credits?",
-        a: "Contact the provider to request current credit packages, minimum order quantities, payment terms, dashboard access details and activation procedures. Review the total cost and renewal conditions before purchasing."
+        q: "What does the \"8K\" labelling actually refer to on this panel?",
+        a: "Ask the provider directly — it could mean source resolution, encoding bitrate, or a marketing tier name. IPTV terminology isn't standardised the way broadcast specifications are, so confirm before making claims to your own customers."
       },
       {
-        q: "Does Strong 8K guarantee 8K streaming on all devices?",
-        a: "No universal 8K guarantee should be assumed from the product name. Actual resolution and playback depend on the available streams, service package, internet connection and compatible device. Request verified specifications and test compatibility where possible."
+        q: "Can I upsell existing customers from a lower tier to Strong 8K?",
+        a: "Yes, this is a common use case — offer it specifically to customers who've raised picture-quality complaints rather than marketing it to your whole customer base, since the margin only works if the customer values the difference."
       },
       {
-        q: "What is the difference between Strong 8K and Strong 4K reseller panels?",
-        a: "They are separately listed reseller panel options. Differences in available resolutions, credit costs, dashboard features, supported devices and account limits must be verified using current provider specifications. Compare both packages before choosing."
+        q: "Does Strong 8K need a faster internet connection than standard 4K?",
+        a: "Higher-bitrate streams generally need more stable bandwidth — confirm the provider's recommended minimum connection speed and set expectations with customers whose connections may struggle."
       },
+      {
+        q: "How many reseller credits does a Strong 8K subscription use compared to standard tiers?",
+        a: "Credit consumption per subscription is usually higher on premium tiers — get the exact conversion rate from the provider and factor it into your pricing before offering it to customers."
+      },
+
     ],
     relatedSlugs: ["strong-4k-reseller-panel-credits", "ultra-8k-ott-iptv-reseller-panel", "b1g-iptv-reseller-panel", "infinity-premium-iptv-reseller-panel"],
   },
   {
     name: "4K OTT",
     slug: "4k-ott-iptv-reseller-panel",
-    tagline: "4K OTT IPTV Reseller Panel — Credits, Setup & Features",
-    description: "Explore the 4K OTT IPTV reseller panel, including wholesale credit packages, dashboard tools, subscription management and device compatibility. Review available features and terms before ordering.",
-    longDescription: "The 4K OTT IPTV reseller panel is an option for businesses comparing IPTV reseller credit systems and customer subscription management tools. When reviewing this panel, check how reseller accounts are created, how credits are allocated and how subscriptions are activated, renewed or managed. Ask the provider for a current demonstration of the dashboard and its account controls. The 4K OTT product name does not guarantee that every available stream supports 4K resolution. Confirm the actual content quality, connection formats and supported devices for your chosen package. If you plan to use Xtream Codes, M3U, MAG devices or Smart TVs, verify compatibility before ordering. Compare wholesale credit costs, minimum purchases, activation procedures, trial availability and support arrangements. Businesses should also verify that any IPTV content they distribute is appropriately licensed for their intended market.",
+    tagline: "4K OTT Reseller Panel — Mainstream Mid-Tier Option With Broad Channel and VOD Coverage",
+    description: "4K OTT sits in the middle of the lineup: wider content coverage than the entry-tier panels, without the premium-tier price point — a reasonable default for resellers who want one solid mid-market option.",
+    longDescription: "4K OTT is built for resellers who don't want to specialise around one customer type — it isn't the cheapest entry point, and it isn't positioned as the premium flagship either, which makes it a sensible panel to lead with when you're quoting a new customer and don't yet know their specific viewing habits. Because it sits in the middle of the lineup, it's also the panel most resellers compare other options against: before adding a sports-focused panel like Lion OTT, or a premium one like Magnum Golden, it's worth benchmarking the content overlap against 4K OTT to avoid paying for duplicate coverage across two panels.",
     quality: "Confirm available resolutions",
     qualityBadge: "4K Options",
     support: "Confirm availability",
@@ -179,14 +204,13 @@ export const ALL_PANELS: PanelData[] = [
     accentColor: "#3b82f6",
     badge: "",
     features: [
-      "Explore 4K OTT IPTV reseller credit packages",
-      "Review dashboard and customer account controls",
-      "Compare subscription activation and renewal options",
-      "Verify Xtream Codes and M3U connection support",
-      "Check MAG box and Smart TV compatibility",
-      "Confirm customer trial availability and conditions",
-      "Review device limits and simultaneous connections",
-      "Check support hours and service reliability details",
+      "Mid-market positioning — broader coverage than entry tier, lower cost than premium tier",
+      "Useful baseline panel to benchmark content overlap before adding a specialised second panel",
+      "Suits new customers whose viewing habits aren't yet known",
+      "Standard credit and renewal dashboard, no specialist training needed",
+      "Reasonable default quote for a reseller's general customer base",
+      "Confirm current channel count and VOD catalogue size directly — these change over time",
+
     ],
     specs: [
       { label: "Streaming Quality", value: "Confirm available resolutions" },
@@ -198,30 +222,35 @@ export const ALL_PANELS: PanelData[] = [
     ],
     faqs: [
       {
-        q: "What is the 4K OTT IPTV reseller panel?",
-        a: "4K OTT is an IPTV reseller panel option for businesses researching wholesale credits, subscription administration and customer account management. Ask the provider to confirm the current dashboard features and service conditions."
+        q: "How does 4K OTT compare to entry-tier panels like Strong 4K?",
+        a: "4K OTT generally sits above entry-tier panels in content breadth at a higher credit cost — ask the provider for a side-by-side channel and VOD comparison rather than assuming from the name alone."
       },
       {
-        q: "Is 4K OTT suitable for beginner IPTV resellers?",
-        a: "Beginners can consider 4K OTT when comparing reseller panel options. Before choosing it, check dashboard usability, minimum credit requirements, account setup instructions and the availability of technical guidance."
+        q: "Should I quote 4K OTT as my default option for new customers?",
+        a: "It's a reasonable default when you don't yet know a customer's specific viewing habits, since it isn't narrowly positioned around one use case. For known sports fans or quality-focused customers, a specialised panel may convert better."
       },
       {
-        q: "How do I get started with 4K OTT IPTV reseller credits?",
-        a: "Contact the provider for current credit packages, minimum order requirements, payment terms and activation procedures. Review subscription renewal rules and any additional fees before purchasing."
+        q: "Does 4K OTT overlap with premium panels like Magnum Golden OTT?",
+        a: "There's likely some channel overlap between mid-tier and premium panels — ask the provider for a comparison before running both, so you're not paying for duplicate coverage across two panels for the same customer."
       },
       {
-        q: "Does 4K OTT support 4K streaming and Smart TVs?",
-        a: "Available resolutions and supported devices depend on the specific service package. Ask for an updated compatibility list covering Smart TVs, MAG devices, Xtream Codes and M3U connections, and verify performance where possible."
+        q: "What devices does 4K OTT support?",
+        a: "Confirm the current Xtream Codes, M3U and MAG compatibility list directly with the provider, since device support can change independently of the panel's content tier."
       },
+      {
+        q: "How often does the 4K OTT channel and VOD catalogue get updated?",
+        a: "Catalogue freshness varies by provider and isn't always documented publicly — ask directly, especially if VOD content recency matters to your customer base."
+      },
+
     ],
     relatedSlugs: ["lion-ott-iptv-reseller-panel", "b1g-iptv-reseller-panel", "extra-ott-iptv-reseller-panel", "max-ott-iptv-reseller-panel"],
   },
   {
     name: "Lion OTT",
     slug: "lion-ott-iptv-reseller-panel",
-    tagline: "Lion OTT IPTV Reseller Panel — Beginner Setup & Credits",
-    description: "Explore the Lion OTT IPTV reseller panel for beginners. Compare wholesale IPTV reseller credits, dashboard features, customer subscription tools, pricing considerations and account setup requirements.",
-    longDescription: "The Lion OTT IPTV reseller panel is an option for beginners researching how to start an IPTV reseller business with a credit-based dashboard. If you want to buy Lion OTT reseller credits, begin by comparing available wholesale credit packages, minimum order requirements, payment terms and subscription renewal rules. Ask the provider to demonstrate how the IPTV reseller dashboard handles customer accounts, credit allocation, subscription creation and account expiry dates. New resellers should also check whether onboarding instructions, test accounts, sub-reseller tools or dashboard training are included in their selected package. For device compatibility, request current details about Xtream Codes, M3U playlists, MAG boxes and Smart TVs rather than assuming every connection type is supported. Confirm streaming resolutions, network performance, support channels, activation times and trial conditions before purchasing. To compare IPTV reseller panel pricing fairly, calculate the effective cost per customer subscription, potential renewal expenses and operating costs. There is no guaranteed profit or streaming performance. Before distributing IPTV subscriptions, verify content licensing and legal requirements in the countries where you plan to operate.",
+    tagline: "Lion OTT Reseller Panel — Built Around Live Sports and Event Calendars",
+    description: "Lion OTT is the panel to reach for when your customers follow football, cricket or boxing on a schedule — positioned around live sports and event coverage rather than general entertainment.",
+    longDescription: "Resellers whose customer base is built around sports fandoms — football leagues, cricket series, major boxing or combat-sports events — tend to get asked the same question repeatedly: \"will it have the match on?\" Lion OTT is positioned to answer that, with a channel lineup weighted toward live sports coverage rather than spreading evenly across general entertainment and VOD. Because sports-fan customers churn harder around season gaps and are more price-sensitive during off-season months, it's worth asking the provider about seasonal credit packages or renewal flexibility specifically for this panel, rather than assuming the same 12-month renewal pattern that works for general-entertainment panels like B1G.",
     quality: "Confirm available resolutions",
     qualityBadge: "4K Options",
     support: "Confirm availability",
@@ -230,14 +259,13 @@ export const ALL_PANELS: PanelData[] = [
     accentColor: "#22c55e",
     badge: "Beginner Guide",
     features: [
-      "Explore Lion OTT reseller panel features for beginners",
-      "Compare wholesale IPTV reseller credit packages",
-      "Review customer accounts and subscription management",
-      "Check dashboard setup and reseller login requirements",
-      "Verify Xtream Codes, M3U and MAG compatibility",
-      "Confirm Smart TV support and streaming resolutions",
-      "Ask about reseller trials and onboarding guidance",
-      "Review credit activation, renewals and support terms",
+      "Channel lineup weighted toward live sports and major events",
+      "Suited to customer bases organised around football, cricket, boxing and similar calendars",
+      "Ask about seasonal credit packages — sports demand isn't flat across the year",
+      "Pairs well with a general-entertainment panel like B1G for the rest of a household's viewing",
+      "Companion buyer guide available covering sports-reseller business considerations",
+      "Confirm current live-event coverage directly — sports rights change between seasons",
+
     ],
     specs: [
       { label: "Streaming Quality", value: "Confirm available resolutions" },
@@ -249,38 +277,35 @@ export const ALL_PANELS: PanelData[] = [
     ],
     faqs: [
       {
-        q: "What is the Lion OTT IPTV reseller panel?",
-        a: "Lion OTT is an IPTV reseller panel option for businesses comparing wholesale reseller credits, customer subscription management and dashboard tools. Confirm available functions and service terms with your provider."
+        q: "Is Lion OTT good for resellers targeting sports-fan customers specifically?",
+        a: "Yes, that's its intended positioning — a channel lineup weighted toward live sports and events rather than general entertainment. For a mixed customer base, pairing it with a general panel like B1G usually covers both needs."
       },
       {
-        q: "Is Lion OTT a good IPTV reseller panel for beginners?",
-        a: "Beginners can evaluate Lion OTT by checking dashboard usability, account setup instructions, minimum credit purchases, onboarding assistance and customer management tools. Request a demonstration before choosing a package."
+        q: "Does Lion OTT guarantee every football match or boxing event?",
+        a: "No panel can guarantee blanket sports-rights coverage — broadcasting rights change between seasons and regions. Ask the provider for their current live-sports coverage list before promising specific fixtures to customers."
       },
       {
-        q: "How can I buy Lion OTT IPTV reseller credits?",
-        a: "Contact the provider for current Lion OTT reseller credit pricing, wholesale packages, minimum order requirements and activation procedures. Compare renewal costs and other charges before buying credits."
+        q: "Should I offer seasonal credits for sports customers instead of annual renewals?",
+        a: "Worth asking the provider directly — sports-fan demand tends to spike around major tournaments and drop in the off-season, so seasonal or shorter-term credit packages can reduce churn compared to a rigid annual renewal."
       },
       {
-        q: "Does Lion OTT offer a free reseller panel trial?",
-        a: "Trial availability, duration and eligibility may vary between providers and packages. Ask whether a trial account or demonstration is available and confirm any restrictions before purchasing."
+        q: "How does Lion OTT compare to a general entertainment panel like B1G or 4K OTT?",
+        a: "Lion OTT trades some general VOD/entertainment breadth for a heavier sports lineup. If your customers want both, consider running Lion OTT alongside a general panel rather than relying on one for everything."
       },
       {
-        q: "Which devices and connection types work with Lion OTT?",
-        a: "Confirm compatibility for Xtream Codes, M3U playlists, MAG boxes, Smart TVs and other devices directly with the provider. Available resolutions and playback depend on the specific service package."
+        q: "Is there more detailed guidance on reselling Lion OTT specifically?",
+        a: "Yes — see the dedicated Lion OTT buyer guide on this site, which covers the reseller-business considerations (seasonality, customer expectations, dashboard specifics) in more depth than this product page alone."
       },
-      {
-        q: "How do Lion OTT reseller subscriptions and credits work?",
-        a: "Reseller credits may be used to create or renew customer subscriptions through a management dashboard. The exact credit-to-subscription conversion, account limits and expiry conditions must be confirmed before ordering."
-      },
+
     ],
     relatedSlugs: ["4k-ott-iptv-reseller-panel", "crystal-ott-iptv-reseller-panel", "b1g-iptv-reseller-panel", "dino-iptv-reseller-panel"],
   },
   {
     name: "Ultra 8K OTT",
     slug: "ultra-8k-ott-iptv-reseller-panel",
-    tagline: "Ultra 8K OTT IPTV Reseller Panel — Credits & Features",
-    description: "Explore the Ultra 8K OTT IPTV reseller panel, wholesale IPTV credits, reseller dashboard features, bulk subscription management and device compatibility. Compare package terms before ordering.",
-    longDescription: "The Ultra 8K OTT IPTV reseller panel is an option for businesses comparing reseller credit packages, customer subscription management and dashboard tools. If you are researching Ultra 8K OTT reseller credits, review the available wholesale credit pricing, minimum purchase requirements, activation terms and account renewal conditions. Ask the provider how its IPTV reseller dashboard handles credit allocation, customer accounts, subscription creation, expiration dates and bulk subscription management. For businesses serving multiple customers, it is important to understand account limits, connection restrictions, renewal workflows and available reporting features before purchasing. The Ultra 8K OTT product name does not guarantee that every channel or stream is available in 8K resolution. Confirm supported streaming resolutions, compatible devices and network requirements for the specific service package. Ask whether Xtream Codes, M3U playlists, MAG devices and Smart TVs are supported. When comparing Ultra 8K OTT with Strong 8K, evaluate verified credit costs, dashboard functionality, service reliability and customer support arrangements instead of assuming one panel provides superior performance. Review refund conditions, trial availability and any additional fees. Before reselling subscriptions, confirm that content distribution is appropriately licensed in your target markets.",
+    tagline: "Ultra 8K OTT Reseller Panel — Top-of-Range Option for Enthusiast and Home-Theatre Customers",
+    description: "Ultra 8K OTT sits at the top of the lineup — the panel to offer home-theatre enthusiasts and quality-focused customers who've already outgrown standard and mid-tier streaming, at a price point to match.",
+    longDescription: "At the top of the lineup, Ultra 8K OTT is a narrower-margin, narrower-audience panel than B1G or 4K OTT — it isn't meant to be quoted to every customer, it's meant to be quoted to the specific minority who've already asked about picture quality, own large-screen or projector setups, or have complained about a lower tier elsewhere. Because premium-tier credits typically cost more per subscription, the maths only works if you're selling to customers willing to pay a premium renewal price; reselling it at entry-tier pricing erodes margin fast. Worth running the numbers against your actual customer base before committing to a large Ultra 8K credit order.",
     quality: "Confirm available resolutions",
     qualityBadge: "8K Options",
     support: "Confirm availability",
@@ -289,14 +314,13 @@ export const ALL_PANELS: PanelData[] = [
     accentColor: "#f59e0b",
     badge: "Panel Guide",
     features: [
-      "Explore Ultra 8K OTT reseller panel features",
-      "Compare wholesale IPTV reseller credit packages",
-      "Review bulk subscription and account management",
-      "Check reseller dashboard and credit allocation tools",
-      "Verify Xtream Codes, M3U and MAG compatibility",
-      "Confirm available 8K options and supported devices",
-      "Review account limits, renewals and activation terms",
-      "Compare support, reliability and package conditions",
+      "Top-of-range positioning — highest available streaming tier in the lineup",
+      "Narrower target audience than general panels; price accordingly",
+      "Best offered selectively to enthusiast and quality-focused customers, not the whole customer base",
+      "Higher per-credit cost — run the margin numbers before a large order",
+      "Strong upsell candidate for customers already asking about picture quality",
+      "Confirm minimum bandwidth recommendations before promising a smooth experience",
+
     ],
     specs: [
       { label: "Streaming Quality", value: "Confirm available resolutions" },
@@ -308,38 +332,35 @@ export const ALL_PANELS: PanelData[] = [
     ],
     faqs: [
       {
-        q: "What is the Ultra 8K OTT IPTV reseller panel?",
-        a: "Ultra 8K OTT is an IPTV reseller panel option for businesses exploring wholesale credits, customer subscription tools and account management. Request current dashboard specifications and service terms before ordering."
+        q: "Who is Ultra 8K OTT actually meant for?",
+        a: "Enthusiast and home-theatre customers who already care about picture quality — not a general customer base. It's usually better offered as a selective upsell than marketed broadly, since the margin only works at premium renewal pricing."
       },
       {
-        q: "How can I buy Ultra 8K OTT IPTV reseller credits?",
-        a: "Contact the provider for available wholesale credit packages, minimum order requirements, payment conditions and activation procedures. Compare costs, renewals and account limits before buying."
+        q: "Is Ultra 8K OTT worth the higher credit cost for a small reseller?",
+        a: "Depends on whether enough of your customers would pay the premium renewal price to cover the higher credit cost. Calculate your break-even before ordering a large batch of premium credits."
       },
       {
-        q: "Does Ultra 8K OTT guarantee 8K streaming?",
-        a: "The product name alone does not guarantee 8K playback. Actual resolution depends on the available content, service package, compatible device and network conditions. Ask for verified specifications."
+        q: "What's the real difference between Ultra 8K OTT and Strong 8K?",
+        a: "Ask the provider for a direct comparison — naming conventions between \"strong\" and \"ultra\" tiers aren't standardised industry-wide, so don't assume the gap based on the name alone."
       },
       {
-        q: "Does Ultra 8K OTT support Xtream Codes, M3U and MAG?",
-        a: "Connection compatibility should be verified for the specific package. Ask the provider for an updated list covering Xtream Codes, M3U, MAG devices and Smart TVs before making a purchase."
+        q: "Does Ultra 8K OTT need a specific internet speed to work properly?",
+        a: "Higher-tier streams generally need more stable, higher-bandwidth connections. Get the provider's recommended minimum speed and check it against your customer's actual connection before selling, to avoid buffering complaints."
       },
       {
-        q: "How does Ultra 8K OTT compare with Strong 8K?",
-        a: "Both are separately listed IPTV reseller panel options. Compare current wholesale credit prices, dashboard features, supported resolutions, device compatibility, account limits and support terms before deciding."
+        q: "Can I offer a trial of Ultra 8K OTT before a customer commits to premium pricing?",
+        a: "Ask the provider whether trial access is available for premium tiers specifically — trial policies often differ between entry-tier and premium-tier panels."
       },
-      {
-        q: "Is Ultra 8K OTT suitable for bulk IPTV subscription management?",
-        a: "Businesses considering bulk subscriptions should verify credit allocation tools, customer account limits, renewal workflows and reporting features. Request a dashboard demonstration to confirm the required functionality."
-      },
+
     ],
     relatedSlugs: ["strong-8k-iptv-reseller-panel", "strong-4k-reseller-panel-credits", "infinity-premium-iptv-reseller-panel", "nexon-reseller-panel-credits"],
   },
   {
     name: "Dino IPTV",
     slug: "dino-iptv-reseller-panel",
-    tagline: "Dino IPTV Reseller Panel — Wholesale Credits & Setup",
-    description: "Explore the Dino IPTV reseller panel, wholesale IPTV credits, reseller dashboard features, subscription management and account setup. Compare pricing, compatibility and package terms before ordering.",
-    longDescription: "The Dino IPTV reseller panel is an option for businesses researching wholesale IPTV reseller credits and subscription management tools. If you want to buy Dino IPTV reseller credits, start by checking current credit packages, minimum purchase requirements and the effective cost per customer subscription. Ask the provider to demonstrate the Dino IPTV reseller dashboard, including credit allocation, customer account creation, subscription renewals and account expiry management. Compare available tools for managing multiple customers and check whether the panel offers relevant reporting or account controls. Before purchasing, verify supported connection formats such as Xtream Codes, M3U playlists and MAG devices, along with Smart TV compatibility and simultaneous connection limits. The Dino IPTV product name does not guarantee 4K playback, uninterrupted streaming or a particular server uptime. Request current service specifications, available resolutions and reliability information. Confirm reseller login procedures, activation times, refund conditions, trial availability and technical support channels. When comparing Dino IPTV reseller panel pricing with other IPTV reseller options, consider both wholesale credit costs and ongoing operating expenses. Ensure that any IPTV content distributed to customers is appropriately licensed for the intended markets.",
+    tagline: "Dino IPTV Reseller Panel — Positioned Around Reliability for Multi-Device Households",
+    description: "Dino IPTV is pitched at resellers whose priority is fewer support tickets — a panel built around connection stability and broad device compatibility rather than chasing the newest streaming-quality label.",
+    longDescription: "A meaningful share of reseller support time goes to the same handful of complaints: a device that won't reconnect after a router reboot, a customer who can't remember how to re-enter their MAG code, a stream that drops mid-match. Dino IPTV is positioned around minimising exactly that — broad compatibility across Xtream Codes, M3U and MAG-style setups, and a dashboard built so a reseller can diagnose a customer's connection issue without escalating to the provider every time. For a reseller juggling a growing customer base without dedicated support staff, the panel that generates fewer tickets is often worth more than the one with the flashiest quality badge.",
     quality: "Confirm available resolutions",
     qualityBadge: "4K Options",
     support: "Confirm availability",
@@ -348,14 +369,13 @@ export const ALL_PANELS: PanelData[] = [
     accentColor: "#06b6d4",
     badge: "",
     features: [
-      "Explore Dino IPTV reseller panel features",
-      "Compare wholesale Dino IPTV reseller credits",
-      "Review customer subscription management tools",
-      "Check reseller dashboard and credit allocation",
-      "Verify Xtream Codes and M3U compatibility",
-      "Confirm MAG box, Smart TV and device support",
-      "Review subscription renewals and account limits",
-      "Check credit activation and technical support terms",
+      "Positioned around connection stability over flashy quality labels",
+      "Broad device compatibility — Xtream Codes, M3U and MAG-style setups",
+      "Dashboard built for self-service diagnosis, reducing provider escalations",
+      "Good fit for multi-device households (several TVs, boxes, phones on one account)",
+      "Lower support-ticket volume frees up time for growing the customer base",
+      "Confirm current reconnection and failover behaviour directly with the provider",
+
     ],
     specs: [
       { label: "Streaming Quality", value: "Confirm available resolutions" },
@@ -367,38 +387,35 @@ export const ALL_PANELS: PanelData[] = [
     ],
     faqs: [
       {
-        q: "What is the Dino IPTV reseller panel?",
-        a: "Dino IPTV is an IPTV reseller panel option for businesses comparing wholesale credits, customer account management and subscription tools. Confirm current dashboard capabilities and service conditions before purchasing."
+        q: "Why would I choose Dino IPTV over a higher-quality-rated panel?",
+        a: "If your priority is fewer support tickets rather than the absolute highest streaming tier, reliability and broad device compatibility matter more day-to-day than a marginal quality upgrade. Weigh this against your specific customer base's expectations."
       },
       {
-        q: "How can I buy Dino IPTV reseller credits?",
-        a: "Contact the provider to request current Dino IPTV reseller credit packages, minimum order requirements, payment terms and activation procedures. Compare wholesale credit costs and renewal conditions before ordering."
+        q: "Does Dino IPTV handle multiple devices on one customer account well?",
+        a: "Ask the provider about simultaneous-connection limits and how reconnection is handled when a device drops and rejoins — this matters more for multi-device households than for single-TV customers."
       },
       {
-        q: "What features should I check in the Dino IPTV reseller dashboard?",
-        a: "Review credit allocation, subscription creation, customer account management, renewal controls, expiry dates and available reporting tools. Ask for a dashboard demonstration to verify these features."
+        q: "What should I check for MAG box compatibility specifically?",
+        a: "MAG box app ecosystems change independently of the panel, so get an up-to-date compatibility list and firmware notes from the provider before promising support to a customer using an older box."
       },
       {
-        q: "Does Dino IPTV support Xtream Codes, M3U and MAG devices?",
-        a: "Compatibility depends on the specific service package. Request an updated list of supported connection methods, MAG devices, Smart TVs and other compatible hardware before purchasing."
+        q: "Can I reduce my own support load by using Dino IPTV's dashboard?",
+        a: "That's the panel's stated positioning — ask for a dashboard demo focused on connection diagnostics specifically, so you can judge whether it genuinely reduces your escalation volume versus what you're using now."
       },
       {
-        q: "How much does the Dino IPTV reseller panel cost?",
-        a: "Dino IPTV reseller panel pricing can depend on wholesale credit quantities, package terms and the provider. Request a current quotation and calculate the effective cost per customer subscription, including any additional fees."
+        q: "Is Dino IPTV a good secondary panel if my main supplier has outages?",
+        a: "Running a second panel for redundancy is a reasonable strategy — confirm server independence (separate infrastructure, not just a different brand on the same backend) before relying on it as a genuine failover."
       },
-      {
-        q: "Does Dino IPTV guarantee 4K streaming and 99.9% uptime?",
-        a: "Do not assume guaranteed streaming resolution or uptime without verified provider specifications. Actual playback quality depends on available content, devices and network conditions. Ask for current reliability information."
-      },
+
     ],
     relatedSlugs: ["lion-ott-iptv-reseller-panel", "b1g-iptv-reseller-panel", "trex-ott-iptv-reseller-panel", "zen-4k-iptv-reseller-panel"],
   },
   {
     name: "T-Rex OTT",
     slug: "trex-ott-iptv-reseller-panel",
-    tagline: "T-Rex OTT IPTV Reseller Panel — Wholesale Credits & Setup",
-    description: "Explore the T-Rex OTT IPTV reseller panel, wholesale reseller credits, dashboard tools, bulk subscription management and account setup. Compare credit pricing, features and service terms before ordering.",
-    longDescription: "The T-Rex OTT IPTV reseller panel is an option for businesses comparing wholesale IPTV credits, reseller dashboard tools and subscription management systems. If you want to buy T-Rex OTT reseller credits, begin by reviewing the current wholesale credit packages, minimum order quantities, payment terms and subscription renewal costs. Ask the provider for a demonstration of the T-Rex OTT reseller dashboard to understand customer account creation, credit allocation, subscription activation and expiry management. Businesses planning to manage multiple customers should also check bulk subscription tools, reporting features, account limits and any available sub-reseller permissions. Before choosing a package, confirm supported connection methods such as Xtream Codes, M3U playlists and MAG devices, along with Smart TV compatibility and simultaneous connection limits. The product name does not guarantee 4K playback, uninterrupted streams or a specific server uptime. Request current streaming specifications, reliability information and device requirements. When comparing T-Rex OTT IPTV reseller panel pricing with other wholesale IPTV credit packages, calculate the total cost per subscription, renewal charges and operational expenses. Confirm trial availability, reseller login procedures, activation times, refund conditions and technical support arrangements before purchasing. Businesses must also verify content licensing and distribution rights for the markets they intend to serve.",
+    tagline: "T-Rex OTT Reseller Panel — Built for Bulk Credit Orders and Larger Reseller Operations",
+    description: "T-Rex OTT is aimed at resellers who've outgrown small-batch credit purchases — bulk order tiers, sub-reseller account structures, and a dashboard built to manage a larger customer book without manual spreadsheets.",
+    longDescription: "Once a reseller passes a few dozen active customers, the admin overhead of managing renewals, credit balances and sub-accounts by hand stops scaling. T-Rex OTT is built around that growth point: larger bulk-credit packages with better per-unit pricing, and dashboard tools aimed at operations managing many customers or multiple sub-reseller accounts rather than a single person's handful of clients. It isn't the panel to start with on day one — the bulk pricing tiers only make sense once order volume justifies them — but it's worth moving to once a smaller panel's starter packages start feeling limiting.",
     quality: "Confirm available resolutions",
     qualityBadge: "4K Options",
     support: "Confirm availability",
@@ -407,14 +424,13 @@ export const ALL_PANELS: PanelData[] = [
     accentColor: "#ef4444",
     badge: "",
     features: [
-      "Explore T-Rex OTT reseller panel features",
-      "Compare wholesale IPTV reseller credit packages",
-      "Review customer account and subscription management",
-      "Check reseller dashboard and credit allocation tools",
-      "Verify Xtream Codes, M3U and MAG compatibility",
-      "Ask about bulk subscription creation and renewals",
-      "Confirm streaming quality and device requirements",
-      "Review credit activation, support and account terms",
+      "Bulk credit order tiers with better per-unit pricing at volume",
+      "Dashboard tools aimed at managing a larger customer book or sub-reseller accounts",
+      "Natural upgrade path once a starter panel's packages feel limiting",
+      "Reporting built for tracking renewals across many customers at once",
+      "Ask about sub-reseller account structures if you're building a downstream network",
+      "Confirm minimum bulk order size before committing — tiers vary by provider",
+
     ],
     specs: [
       { label: "Streaming Quality", value: "Confirm available resolutions" },
@@ -426,38 +442,35 @@ export const ALL_PANELS: PanelData[] = [
     ],
     faqs: [
       {
-        q: "What is the T-Rex OTT IPTV reseller panel?",
-        a: "T-Rex OTT is an IPTV reseller panel option for businesses comparing wholesale credits, customer subscriptions and reseller dashboard features. Review current provider specifications and service terms before purchasing."
+        q: "At what point should I move from a starter panel to T-Rex OTT?",
+        a: "Once managing renewals and credit balances by hand starts becoming impractical — typically once you're past a few dozen active customers or running multiple sub-reseller accounts. Ask the provider for their bulk-tier pricing breakpoints."
       },
       {
-        q: "How can I buy T-Rex OTT IPTV reseller credits?",
-        a: "Contact the provider for current T-Rex OTT wholesale credit packages, minimum order requirements, payment terms and activation procedures. Compare costs and renewal rules before buying."
+        q: "Does T-Rex OTT support sub-reseller accounts?",
+        a: "Ask the provider directly about sub-reseller or white-label account structures — this varies significantly between panels and matters if you're building a downstream reseller network rather than selling directly to end customers."
       },
       {
-        q: "Is T-Rex OTT suitable for bulk IPTV resellers?",
-        a: "Businesses managing multiple subscriptions can evaluate T-Rex OTT by checking bulk account creation, credit allocation, renewal workflows, customer limits and reporting tools. Verify these capabilities through a dashboard demonstration."
+        q: "How much cheaper are bulk credits on T-Rex OTT compared to standard packages?",
+        a: "Per-unit savings at bulk tiers vary by provider and order size — request the current bulk pricing table and calculate your break-even against your expected customer volume before committing."
       },
       {
-        q: "What features should I check in the T-Rex OTT reseller dashboard?",
-        a: "Check customer account management, subscription activation, expiry dates, credit balances, renewals and available administrative controls. Confirm whether sub-reseller accounts and reporting tools are included."
+        q: "Can T-Rex OTT's dashboard handle renewals for a large customer book automatically?",
+        a: "Ask specifically about bulk-renewal and expiry-alert tools — for larger operations, manual per-customer renewal tracking becomes the main bottleneck, so this is worth testing before buying in bulk."
       },
       {
-        q: "How much does the T-Rex OTT reseller panel cost?",
-        a: "T-Rex OTT reseller panel pricing depends on the provider, credit quantity and package terms. Request a current wholesale quotation and calculate the effective cost per subscription, including renewal and additional fees."
+        q: "Is there a minimum order size for T-Rex OTT's bulk tier?",
+        a: "Yes, bulk tiers typically carry minimum order requirements — confirm the current threshold and payment terms with the provider before assuming your order qualifies."
       },
-      {
-        q: "Does T-Rex OTT support 4K streaming and different devices?",
-        a: "Available streaming resolutions and device compatibility depend on the service package. Verify Xtream Codes, M3U, MAG, Smart TV and connection-limit requirements before ordering. Do not assume guaranteed uptime or buffer-free playback."
-      },
+
     ],
     relatedSlugs: ["dino-iptv-reseller-panel", "mega-ott-iptv-reseller-panel", "extra-ott-iptv-reseller-panel", "b1g-iptv-reseller-panel"],
   },
   {
     name: "Mega OTT",
     slug: "mega-ott-iptv-reseller-panel",
-    tagline: "Mega OTT IPTV Reseller Panel — Bulk Credits & Pricing",
-    description: "Explore the Mega OTT IPTV reseller panel for wholesale and bulk credit buyers. Compare IPTV reseller credits, dashboard features, subscription management, pricing considerations and setup requirements.",
-    longDescription: "The Mega OTT IPTV reseller panel is an option for businesses comparing wholesale IPTV reseller credits and bulk subscription management tools. If you want to buy Mega OTT reseller credits, request current credit packages, minimum order quantities, payment terms and renewal conditions before purchasing. When evaluating Mega OTT reseller panel pricing, compare the cost per credit, the number of credits required for each subscription and any additional account fees. Ask the provider to demonstrate the IPTV reseller dashboard and explain how it handles credit allocation, customer account creation, subscription activation, expiration dates and renewals. Wholesale resellers planning to manage multiple customer accounts should check whether bulk user creation, account imports, reporting tools and sub-reseller access are available in their chosen package. Confirm any customer limits and simultaneous connection restrictions before committing to a larger credit order. Streaming quality and compatibility also require verification. Ask which resolutions, devices and connection methods, including Xtream Codes, M3U playlists and MAG boxes, are supported by the specific service package. Do not assume guaranteed 4K streaming, buffer-free playback or a fixed uptime percentage. Review support arrangements, activation times, trial availability and refund policies. Compare Mega OTT with other wholesale IPTV reseller panel options using verified specifications and total operating costs. Businesses must confirm appropriate content licensing and distribution rights for their target markets before reselling IPTV subscriptions.",
+    tagline: "Mega OTT Reseller Panel — One Subscription Covering Channels and a Large VOD Library",
+    description: "Mega OTT is positioned as a single-subscription answer for customers who want live channels and a deep on-demand library without juggling separate services — a broad bundle rather than a specialised one.",
+    longDescription: "Some customers don't want to think about which panel covers sport, which covers movies, and which covers kids' content — they want one subscription that covers most of it. Mega OTT is built around that bundled positioning: a wide channel spread paired with a large VOD catalogue, sold as a single combined package rather than requiring the customer (or the reseller) to stitch together coverage from multiple specialised panels. The trade-off is that bundled panels are rarely best-in-class at any one thing — a dedicated sports panel will usually beat Mega OTT on live-sports depth, and a premium panel will usually beat it on streaming quality — so it's best positioned to customers who value simplicity over specialisation.",
     quality: "Confirm available resolutions",
     qualityBadge: "4K Options",
     support: "Confirm availability",
@@ -466,14 +479,13 @@ export const ALL_PANELS: PanelData[] = [
     accentColor: "#3b82f6",
     badge: "",
     features: [
-      "Explore Mega OTT wholesale IPTV reseller credits",
-      "Compare bulk credit packages and cost per credit",
-      "Review IPTV reseller dashboard and account controls",
-      "Check bulk subscription creation and renewal tools",
-      "Ask about customer limits and sub-reseller access",
-      "Verify Xtream Codes, M3U and MAG compatibility",
-      "Review available reporting and credit allocation tools",
-      "Confirm activation, streaming quality and support terms",
+      "Combined channel + VOD bundle sold as a single subscription",
+      "Positioned for customers who want simplicity over specialised coverage",
+      "Large on-demand library alongside live channel access",
+      "Not best-in-class at any one thing — be upfront with customers who want a specialist panel",
+      "Good fit for households with mixed viewing habits under one account",
+      "Confirm current VOD catalogue size and update frequency directly with the provider",
+
     ],
     specs: [
       { label: "Streaming Quality", value: "Confirm available resolutions" },
@@ -485,38 +497,35 @@ export const ALL_PANELS: PanelData[] = [
     ],
     faqs: [
       {
-        q: "What is the Mega OTT IPTV reseller panel?",
-        a: "Mega OTT is an IPTV reseller panel option for businesses researching wholesale reseller credits, customer subscriptions and dashboard management tools. Request current package specifications before purchasing."
+        q: "Is Mega OTT better than buying a specialised panel for sports or movies separately?",
+        a: "Depends on the customer — Mega OTT trades some specialisation for simplicity. A dedicated sports or premium panel will usually beat it in that specific category, but Mega OTT avoids the customer needing two subscriptions."
       },
       {
-        q: "How can I buy Mega OTT wholesale IPTV reseller credits?",
-        a: "Contact the provider for available Mega OTT credit packages, minimum wholesale orders, payment conditions and activation procedures. Compare total costs and subscription renewal requirements before buying."
+        q: "How large is the Mega OTT VOD library compared to other panels?",
+        a: "Catalogue size and update frequency vary by provider and change over time — ask for current figures rather than relying on marketing claims, especially if VOD depth is a key selling point for your customers."
       },
       {
-        q: "How much does the Mega OTT IPTV reseller panel cost?",
-        a: "Mega OTT reseller panel pricing depends on the provider and selected credit package. Ask for a current quotation, then calculate the cost per credit and per customer subscription, including any renewal fees."
+        q: "Can I position Mega OTT as a simpler alternative to running two separate panels?",
+        a: "Yes, that's a reasonable pitch for customers with mixed viewing habits who don't want to manage two subscriptions — just be upfront that it won't match a specialist panel's depth in any single category."
       },
       {
-        q: "Is Mega OTT suitable for bulk IPTV subscription management?",
-        a: "Wholesale resellers should verify bulk account creation, credit allocation, subscription renewals, customer limits and available reporting features. A dashboard demonstration can help confirm whether the selected package meets their requirements."
+        q: "What device types does Mega OTT support for VOD content specifically?",
+        a: "VOD playback support can differ from live-channel support on some setups — confirm device compatibility for both separately with the provider, particularly for older MAG boxes."
       },
       {
-        q: "Does Mega OTT support Xtream Codes, M3U and MAG devices?",
-        a: "Compatibility depends on the specific service package. Request a current list of supported connection formats, devices and simultaneous connection limits before placing a wholesale credit order."
+        q: "Does Mega OTT have a smaller starter package, or only full bundles?",
+        a: "Ask the provider directly — bundled panels sometimes only sell at a fixed package size rather than offering a scaled-down starter tier the way entry panels like Strong 4K do."
       },
-      {
-        q: "Is Mega OTT the cheapest wholesale IPTV reseller panel?",
-        a: "No lowest-price claim can be made without verified, comparable quotations. Compare Mega OTT with other reseller panels using credit quantities, subscription duration, renewal fees, support terms and total operating costs."
-      },
+
     ],
     relatedSlugs: ["extra-ott-iptv-reseller-panel", "max-ott-iptv-reseller-panel", "trex-ott-iptv-reseller-panel", "nexon-reseller-panel-credits"],
   },
   {
     name: "Extra OTT",
     slug: "extra-ott-iptv-reseller-panel",
-    tagline: "Extra OTT IPTV Reseller Panel — Credits & Dashboard",
-    description: "Explore the Extra OTT IPTV reseller panel, wholesale IPTV credits, reseller dashboard features, customer management, subscription renewals and pricing considerations before ordering.",
-    longDescription: "The Extra OTT IPTV reseller panel is an option for businesses comparing IPTV reseller dashboard features, wholesale credit packages and customer subscription management tools. If you are researching Extra OTT reseller credits, request current credit pricing, minimum order requirements, subscription durations and renewal terms from the provider. Ask for a demonstration of the Extra OTT reseller dashboard to review account creation, credit allocation, customer subscription activation and expiry management. Businesses that manage multiple subscriptions should check which reporting tools, account controls, customer analytics and sub-reseller permissions are actually available. If trial subscriptions are important to your business, confirm whether trial account creation is supported and whether additional credits or restrictions apply. Before purchasing, verify compatibility with Xtream Codes, M3U playlists, MAG devices and Smart TVs. Streaming resolution, simultaneous connections and playback reliability may depend on the provider, package, device and network. Do not assume that the Extra OTT product name guarantees 4K playback, buffer-free streaming or a fixed server uptime. When comparing Extra OTT IPTV reseller panel pricing with other options, calculate the effective cost per customer subscription, wholesale credit expenses, renewals and any additional fees. Confirm activation procedures, refund conditions, support availability and account management limits before ordering. Resellers should also ensure that content distribution is appropriately licensed for their intended markets.",
+    tagline: "Extra OTT Reseller Panel — A Second Supplier for Redundancy and Overflow Capacity",
+    description: "Extra OTT is designed to be a reseller's second panel — separate infrastructure to fall back on when a primary supplier has an outage, or extra capacity when demand outgrows a single panel's packages.",
+    longDescription: "Running a reseller business on a single IPTV panel means a single point of failure — if that provider has server trouble or a billing dispute freezes your account, every customer notices at once. Extra OTT is positioned as the panel resellers add specifically for redundancy: genuinely separate infrastructure from a primary supplier, so an outage on one doesn't take down both. It also works as overflow capacity — if a primary panel's bulk tier runs out mid-month or a specific content gap needs filling, Extra OTT can plug it without renegotiating a larger contract on the main panel. Before relying on it as a true backup, confirm with the provider that it genuinely runs on independent infrastructure rather than being a rebranded tier of the same backend.",
     quality: "Confirm available resolutions",
     qualityBadge: "4K Options",
     support: "Confirm availability",
@@ -525,14 +534,13 @@ export const ALL_PANELS: PanelData[] = [
     accentColor: "#06b6d4",
     badge: "",
     features: [
-      "Explore Extra OTT IPTV reseller dashboard features",
-      "Compare wholesale Extra OTT reseller credit packages",
-      "Review customer accounts and subscription management",
-      "Check credit allocation, renewals and expiry controls",
-      "Ask about customer analytics and reporting tools",
-      "Verify Xtream Codes, M3U and MAG compatibility",
-      "Confirm trial accounts and simultaneous connections",
-      "Review activation, pricing and technical support terms",
+      "Positioned as a second, independent panel for redundancy",
+      "Confirm genuinely separate infrastructure before relying on it as a real failover",
+      "Useful for overflow capacity when a primary panel's tier runs short mid-cycle",
+      "Reduces single-point-of-failure risk across a reseller's whole customer book",
+      "Can plug specific content gaps without renegotiating a primary supplier contract",
+      "Lower priority to lead with on a first sale — better suited as a second panel",
+
     ],
     specs: [
       { label: "Streaming Quality", value: "Confirm available resolutions" },
@@ -544,38 +552,35 @@ export const ALL_PANELS: PanelData[] = [
     ],
     faqs: [
       {
-        q: "What is the Extra OTT IPTV reseller panel?",
-        a: "Extra OTT is an IPTV reseller panel option for businesses comparing wholesale credits, customer subscriptions and dashboard management tools. Request current provider specifications before choosing a package."
+        q: "Should I run Extra OTT as my only panel, or alongside another one?",
+        a: "It's positioned as a second, redundancy-focused panel rather than a primary offering — most resellers pair it with a general panel like B1G and use Extra OTT as backup or overflow capacity."
       },
       {
-        q: "How can I buy Extra OTT IPTV reseller credits?",
-        a: "Contact the provider for current Extra OTT wholesale credit packages, minimum order quantities, payment terms and activation procedures. Review credit costs, renewal rules and account restrictions before purchasing."
+        q: "How do I confirm Extra OTT is genuinely independent infrastructure, not a rebrand?",
+        a: "Ask the provider directly about server and backend independence. A panel only works as a real failover if an outage on your primary supplier doesn't also affect this one — shared backend infrastructure defeats the purpose."
       },
       {
-        q: "What features should I check in the Extra OTT reseller dashboard?",
-        a: "Review account creation, credit allocation, subscription renewals, customer expiry management, reporting features and administrative controls. Ask for a demonstration to verify which tools are included."
+        q: "Is it worth paying for a backup panel if my primary supplier is usually reliable?",
+        a: "Depends on your risk tolerance and customer book size — for a larger customer base, even an occasional outage affecting every customer at once can be costly in support time and churn, which a backup panel mitigates."
       },
       {
-        q: "How much does the Extra OTT IPTV reseller panel cost?",
-        a: "Extra OTT reseller panel pricing depends on the provider, wholesale credit quantities and package conditions. Request a current quotation and compare the total cost per customer subscription, including renewal and additional fees."
+        q: "Can I use Extra OTT just for overflow when my main panel's credits run low mid-month?",
+        a: "Yes, this is a common use case — confirm the provider's terms on short-notice top-up orders so you can use it reactively rather than needing to forecast demand perfectly in advance."
       },
       {
-        q: "Does Extra OTT support Xtream Codes, M3U and MAG devices?",
-        a: "Device and connection compatibility depend on the selected service package. Confirm Xtream Codes, M3U, MAG, Smart TV and simultaneous connection requirements directly with the provider."
+        q: "Does Extra OTT have its own customer dashboard, or does it integrate with my main panel?",
+        a: "Ask the provider — most reseller panels run separate dashboards, so factor in the extra admin overhead of managing two systems when deciding whether a backup panel is worth it for your operation."
       },
-      {
-        q: "Does Extra OTT offer trial accounts and customer analytics?",
-        a: "Trial generation, customer analytics and reporting tools may vary by dashboard and package. Ask the provider to demonstrate the available features and explain any trial restrictions or additional costs."
-      },
+
     ],
     relatedSlugs: ["max-ott-iptv-reseller-panel", "mega-ott-iptv-reseller-panel", "4k-ott-iptv-reseller-panel", "trex-ott-iptv-reseller-panel"],
   },
   {
     name: "Max OTT",
     slug: "max-ott-iptv-reseller-panel",
-    tagline: "Max OTT IPTV Reseller Panel — Credits & Management",
-    description: "Explore Max OTT IPTV reseller panel credits, wholesale packages, advanced dashboard tools, bulk credit management, subscription expiry tracking and pricing before ordering.",
-    longDescription: "The Max OTT IPTV reseller panel is an option for IPTV businesses comparing wholesale reseller credits, subscription management tools and account administration workflows. For resellers building a growing customer base, the most important considerations are how the dashboard handles account creation, credit allocation, subscription expiry dates, renewals and customer access. Before buying Max OTT reseller credits, ask the provider for current wholesale IPTV credit packages, subscription durations, minimum order requirements and any additional account charges. Compare the effective cost per active customer rather than relying only on the advertised credit price. Ask for a Max OTT reseller dashboard demonstration to review the available bulk credit management tools, customer reporting options and subscription expiry tracking features. Businesses managing multiple customers should confirm whether batch actions, renewal reminders, user-level permissions and sub-reseller access are supported. If trial subscriptions are part of your sales process, verify eligibility, trial duration and any associated credit charges. Check supported connection methods, including Xtream Codes, M3U playlists and MAG devices, as well as Smart TV compatibility and simultaneous connection rules. Streaming resolution, channel availability and reliability can vary by package and service conditions, so request current specifications instead of assuming guaranteed 4K streaming or fixed uptime. Compare Max OTT IPTV reseller panel pricing, credit terms, technical support and renewal procedures with alternative panels before committing to a wholesale order. Resellers should confirm that they have appropriate rights to distribute the content offered in their intended markets.",
+    tagline: "Max OTT Reseller Panel — Built Around Multiple Simultaneous Connections per Account",
+    description: "Max OTT is positioned for customers who need several devices streaming from one account at the same time — shared households, families with multiple TVs, or small offices — rather than a single-screen setup.",
+    longDescription: "A single-connection account is fine for one person watching one screen, but it breaks down fast for a shared household: one family member watching live sport in the lounge while another streams a VOD title in a bedroom will hit a connection limit on most standard-tier panels. Max OTT is built around that specific problem — higher simultaneous-connection allowances per credit, aimed at resellers whose customer base includes families, shared flats or small offices rather than single-occupant households. It's worth confirming the exact connection-limit figure with the provider rather than assuming “max” means unlimited — there's almost always a cap, just a higher one than standard tiers.",
     quality: "Confirm available resolutions",
     qualityBadge: "4K Options",
     support: "Confirm availability",
@@ -584,14 +589,13 @@ export const ALL_PANELS: PanelData[] = [
     accentColor: "#ec4899",
     badge: "",
     features: [
-      "Explore Max OTT IPTV reseller credit packages",
-      "Review dashboard controls for customer subscriptions",
-      "Check bulk credit allocation and account management",
-      "Evaluate subscription expiry tracking and renewals",
-      "Ask about customer reporting and reseller analytics",
-      "Verify trial accounts and sub-reseller permissions",
-      "Confirm Xtream Codes, M3U and MAG compatibility",
-      "Compare wholesale pricing, activation and support terms",
+      "Higher simultaneous-connection allowance than standard-tier panels",
+      "Positioned for shared households, families and small offices",
+      "Confirm the actual connection-limit figure — \"max\" is relative, not unlimited",
+      "Good upsell for customers who've complained about hitting a connection cap elsewhere",
+      "Still worth checking per-device compatibility across the household's actual hardware",
+      "Pairs with a general content panel for households that also want broad coverage",
+
     ],
     specs: [
       { label: "Streaming Quality", value: "Confirm available resolutions" },
@@ -603,38 +607,35 @@ export const ALL_PANELS: PanelData[] = [
     ],
     faqs: [
       {
-        q: "What is the Max OTT IPTV reseller panel?",
-        a: "Max OTT is an IPTV reseller panel option for businesses evaluating wholesale credits, customer account management and subscription administration. Check the current dashboard capabilities and package terms with the provider."
+        q: "How many simultaneous connections does Max OTT actually allow?",
+        a: "Get the exact figure from the provider — \"max\" is a relative marketing term, not a literal unlimited allowance. Confirm it against your customer's actual household size before promising a specific number."
       },
       {
-        q: "How do I buy Max OTT reseller credits?",
-        a: "Request the available Max OTT reseller credit packages, wholesale pricing, minimum purchase quantities and activation terms from the provider. Compare subscription durations and renewal fees before placing an order."
+        q: "Is Max OTT a good upsell for customers who've hit a connection limit on a standard panel?",
+        a: "Yes — that's a strong, specific use case. Customers who've already experienced a connection cap elsewhere are a much easier sell than customers who've never noticed the limitation."
       },
       {
-        q: "How much does the Max OTT IPTV reseller panel cost?",
-        a: "Max OTT reseller panel pricing depends on the wholesale package and provider terms. Ask for a current quotation and calculate the total cost per customer subscription, including renewal charges and any additional fees."
+        q: "Does Max OTT cost more per credit than a standard-connection panel?",
+        a: "Typically higher simultaneous-connection allowances come at a higher per-credit cost — confirm current pricing and weigh it against what a shared-household customer would pay for two separate standard accounts instead."
       },
       {
-        q: "Can Max OTT help manage subscription expiry dates?",
-        a: "Ask the provider to demonstrate subscription expiry tracking, account status views, renewal controls and any reminder functionality. The available tools may differ according to the dashboard and package."
+        q: "Can different devices in the same household use different connections on Max OTT simultaneously?",
+        a: "Ask the provider about cross-device simultaneous streaming specifically — some panels cap total connections regardless of device type, others have per-device-type rules."
       },
       {
-        q: "Is Max OTT suitable for managing multiple IPTV customers?",
-        a: "Resellers should check account limits, bulk credit allocation, customer reporting, dashboard permissions and any sub-reseller controls. Suitability depends on the verified capabilities of the selected package."
+        q: "Is Max OTT suitable for a small office rather than just a household?",
+        a: "It can be, depending on the connection-limit tier and whether the provider's terms permit commercial/office use — confirm usage terms directly rather than assuming residential and small-office use are treated the same."
       },
-      {
-        q: "What is the difference between Max OTT and Extra OTT?",
-        a: "Both panels can be compared for wholesale credits and reseller management needs. Review their current dashboard demonstrations, available subscription tools, connection compatibility, support terms and total pricing instead of assuming one has more features."
-      },
+
     ],
     relatedSlugs: ["extra-ott-iptv-reseller-panel", "mega-ott-iptv-reseller-panel", "nexon-reseller-panel-credits", "strong-4k-reseller-panel-credits"],
   },
   {
     name: "Zen 4K",
     slug: "zen-4k-iptv-reseller-panel",
-    tagline: "Zen 4K IPTV Reseller Panel — Credits & Easy Setup",
-    description: "Explore the Zen 4K IPTV reseller panel for straightforward account management. Compare reseller credits, dashboard features, setup requirements, device compatibility and pricing before buying.",
-    longDescription: "The Zen 4K IPTV reseller panel is an option for businesses looking for a straightforward way to manage IPTV reseller credits and customer subscriptions. Resellers who prefer a simpler dashboard should evaluate how easily they can create customer accounts, allocate credits, check subscription status and manage renewals. Before buying Zen 4K reseller credits, request current wholesale credit packages, minimum purchase requirements, subscription durations and renewal costs. Ask for a dashboard demonstration so you can review the actual navigation, account controls and available reseller tools rather than relying on interface descriptions alone. New IPTV resellers should also clarify how account setup works, whether onboarding instructions are included and what support channels are available when assistance is needed. For day-to-day operations, check whether the dashboard provides customer search, subscription expiry dates, credit balances and account management permissions. If you intend to offer trial subscriptions, confirm whether trials are supported and what restrictions or credit charges apply. Device compatibility must also be verified for your intended customer base. Ask about Xtream Codes, M3U playlists, MAG devices and Smart TV support, together with simultaneous connection limits. Although the Zen 4K name highlights 4K, available streaming resolutions and playback performance depend on the specific service package, device and network. Avoid assuming guaranteed 4K availability, buffer-free playback or a fixed uptime percentage. When comparing Zen 4K IPTV reseller panel pricing with other options, consider the effective cost per subscription, activation procedures, renewal terms, available documentation and provider support. Only distribute subscriptions for content that is appropriately licensed in your target markets.",
+    tagline: "Zen 4K Reseller Panel — A Low-Maintenance Panel for Resellers Who Want Minimal Admin",
+    description: "Zen 4K is pitched at resellers who want to spend less time in the dashboard — simplified account management, fewer configuration options to get wrong, and 4K streaming without a steep learning curve.",
+    longDescription: "Not every reseller wants to become an expert in reseller-panel administration — some just want to sell a subscription, renew it when it's due, and move on with their day. Zen 4K is positioned around that: a deliberately simplified dashboard with fewer configuration screens than panels aimed at larger operations, which reduces the chance of a reseller misconfiguring a customer account but also means less granular control for anyone who eventually wants deeper reporting or sub-reseller structures. It's a sensible panel for a side-income reseller managing a modest customer list, and less suited to someone planning to scale into a larger operation — at which point a panel like T-Rex OTT, built for volume, becomes the better fit.",
     quality: "Confirm available resolutions",
     qualityBadge: "4K Options",
     support: "Confirm availability",
@@ -643,14 +644,13 @@ export const ALL_PANELS: PanelData[] = [
     accentColor: "#06b6d4",
     badge: "",
     features: [
-      "Explore Zen 4K IPTV reseller dashboard features",
-      "Compare Zen 4K reseller credits and wholesale packages",
-      "Review straightforward customer account creation",
-      "Check credit balances and subscription management",
-      "Evaluate account expiry dates and renewal controls",
-      "Ask about beginner onboarding and trial account options",
-      "Verify Xtream Codes, M3U, MAG and Smart TV support",
-      "Confirm activation procedures and technical support terms",
+      "Simplified dashboard with fewer configuration screens to get wrong",
+      "Suited to side-income resellers managing a modest, stable customer list",
+      "4K streaming tier without the admin complexity of larger-operation panels",
+      "Lower learning curve — less time spent in the dashboard day-to-day",
+      "Less suited to resellers planning to scale into bulk/sub-reseller operations",
+      "Consider T-Rex OTT instead if your customer book is growing quickly",
+
     ],
     specs: [
       { label: "Streaming Quality", value: "Confirm available resolutions" },
@@ -662,38 +662,35 @@ export const ALL_PANELS: PanelData[] = [
     ],
     faqs: [
       {
-        q: "What is the Zen 4K IPTV reseller panel?",
-        a: "Zen 4K is an IPTV reseller panel option for businesses evaluating customer subscription management and wholesale reseller credits. Check the current dashboard capabilities and service terms with the provider."
+        q: "Is Zen 4K a good fit for someone reselling IPTV as a side income?",
+        a: "Yes — it's positioned for exactly that: a simplified dashboard and fewer configuration options suit someone managing a modest, stable customer list rather than scaling into a full-time operation."
       },
       {
-        q: "Is Zen 4K suitable for beginner IPTV resellers?",
-        a: "Beginners may prefer a straightforward reseller dashboard, but ease of use should be verified through a demonstration. Ask about account setup, credit allocation, customer management and onboarding documentation."
+        q: "Will Zen 4K's simplicity limit me if I want to grow my customer base later?",
+        a: "Possibly — the trade-off for simplicity is less granular control and fewer bulk/sub-reseller tools. If you expect significant growth, it's worth comparing against a volume-oriented panel like T-Rex OTT before committing."
       },
       {
-        q: "How can I buy Zen 4K IPTV reseller credits?",
-        a: "Request current Zen 4K reseller credit packages, wholesale pricing, minimum order quantities and payment terms from the provider. Confirm credit activation and subscription renewal conditions before purchasing."
+        q: "Does Zen 4K still include proper renewal and expiry tracking despite being simplified?",
+        a: "Core account and renewal tracking should still be present — simplification here generally means fewer advanced configuration screens, not missing basic functionality. Confirm with a dashboard demo before buying."
       },
       {
-        q: "How much does the Zen 4K reseller panel cost?",
-        a: "Zen 4K reseller panel pricing depends on the selected credit package and provider terms. Compare the total cost per customer subscription, renewal charges and any additional account fees using a current quotation."
+        q: "How does Zen 4K's streaming quality compare to other 4K-tier panels?",
+        a: "Ask the provider for a direct comparison — the \"Zen\" positioning is about dashboard simplicity specifically, not necessarily a different underlying streaming tier from other 4K panels in the lineup."
       },
       {
-        q: "Does Zen 4K support Xtream Codes, M3U and MAG devices?",
-        a: "Supported connection methods and devices depend on the service package. Ask the provider to confirm Xtream Codes, M3U playlists, MAG boxes, Smart TVs and simultaneous connection limits."
+        q: "Can I migrate from Zen 4K to a more advanced panel later without losing customers?",
+        a: "Ask the provider about account migration support — this varies, and planning for it in advance avoids having to re-onboard every customer manually if you outgrow the simplified tier."
       },
-      {
-        q: "What should I check before setting up Zen 4K?",
-        a: "Review dashboard access, available credit packages, account creation steps, supported devices, subscription expiry controls, trial availability and technical support arrangements. Confirm that the underlying content is licensed for resale."
-      },
+
     ],
     relatedSlugs: ["lion-ott-iptv-reseller-panel", "dino-iptv-reseller-panel", "crystal-ott-iptv-reseller-panel", "4k-ott-iptv-reseller-panel"],
   },
   {
     name: "Nexon",
     slug: "nexon-reseller-panel-credits",
-    tagline: "Nexon IPTV Reseller Panel — Credits & Bulk Management",
-    description: "Compare Nexon wholesale reseller credits and evaluate the dashboard for your subscriber volume. Ask for a demo of bulk renewals, expiry tracking and account search before ordering.",
-    longDescription: "The Nexon IPTV reseller panel is an option for businesses comparing wholesale IPTV reseller credits, customer account administration and subscription management workflows. For an established IPTV reseller business, choosing a dashboard requires evaluating account capacity, administrative controls, credit allocation and recurring subscription operations. Before buying Nexon reseller credits, request the provider's current wholesale packages, minimum order quantities, credit conversion rules and renewal conditions. Ask for a demonstration of the Nexon reseller dashboard to understand how customer accounts are created, edited, renewed and deactivated. If your business manages a growing subscriber base, verify whether bulk account actions, subscription expiry tracking, customer search, reporting and role-based permissions are included in the selected package. Do not assume that automation, analytics or sub-reseller functionality is available without confirmation. Review the credit balance system and determine whether unused credits expire or carry additional charges. If you operate across the UK, USA, Canada, Australia or Europe, confirm regional service availability, support procedures and relevant content distribution permissions before making commitments. Device compatibility should also be checked individually, including Xtream Codes, M3U playlists, MAG devices and supported Smart TV applications. Streaming quality, connection limits and service availability may depend on the specific package, network and underlying provider. Request current technical specifications rather than relying on guaranteed 4K playback or fixed uptime claims. Finally, compare Nexon IPTV reseller panel pricing against the total operational cost of managing customer subscriptions, including activation, renewals, customer assistance and any additional administrative fees. Businesses should distribute only content for which they hold appropriate rights.",
+    tagline: "Nexon Reseller Panel — Built Around Clearer Dashboard Reporting and Usage Visibility",
+    description: "Nexon is for resellers who want to actually see what's happening in their business — clearer per-customer usage reporting and renewal visibility than a bare-bones credit dashboard typically offers.",
+    longDescription: "A lot of reseller-panel dashboards tell you a customer's expiry date and not much else. Nexon is positioned around giving resellers more visibility into their own operation — renewal patterns, credit consumption trends, and per-customer activity, aimed at resellers who want to make decisions (when to reorder credits, which customers are at risk of churning) based on actual data rather than guesswork. It won't matter much to a reseller with five customers tracked in their head, but it starts paying off once the customer book is large enough that patterns aren't obvious from memory alone.",
     quality: "Confirm available resolutions",
     qualityBadge: "4K Options",
     support: "Confirm availability",
@@ -702,14 +699,13 @@ export const ALL_PANELS: PanelData[] = [
     accentColor: "#8b5cf6",
     badge: "",
     features: [
-      "Explore Nexon IPTV reseller dashboard capabilities",
-      "Compare Nexon reseller credits and wholesale packages",
-      "Review bulk customer account management workflows",
-      "Check credit allocation and subscription renewal controls",
-      "Evaluate subscriber expiry tracking and reporting tools",
-      "Ask about automation and sub-reseller permissions",
-      "Verify Xtream Codes, M3U, MAG and device compatibility",
-      "Confirm account limits, support hours and activation terms",
+      "Reporting-focused dashboard beyond basic expiry-date tracking",
+      "Aimed at resellers who want usage/renewal data to inform reorder decisions",
+      "More useful at larger customer-book sizes than for a handful of accounts",
+      "Ask for a reporting-screen demo specifically before comparing against other panels",
+      "Can help flag at-risk-of-churn customers before they lapse",
+      "Confirm which reports are included by default versus available as an add-on",
+
     ],
     specs: [
       { label: "Streaming Quality", value: "Confirm available resolutions" },
@@ -721,38 +717,35 @@ export const ALL_PANELS: PanelData[] = [
     ],
     faqs: [
       {
-        q: "What is the Nexon IPTV reseller panel?",
-        a: "Nexon is an IPTV reseller panel option for businesses evaluating wholesale credits, customer subscription administration and reseller dashboard tools. Request a current feature demonstration and package specifications before purchasing."
+        q: "What makes Nexon's dashboard different from a standard reseller panel?",
+        a: "It's positioned around deeper reporting — renewal trends, credit consumption and per-customer activity — rather than just showing expiry dates. Ask for a demo of the reporting screens specifically to judge the difference firsthand."
       },
       {
-        q: "How can I buy Nexon IPTV reseller credits?",
-        a: "Contact the provider for current Nexon reseller credit packages, wholesale prices, minimum order quantities, payment terms and activation procedures. Confirm how credits are used for subscription creation and renewals."
+        q: "Is Nexon worth it for a reseller with a small customer base?",
+        a: "Probably marginal value at low volume — reporting tools pay off once your customer book is large enough that patterns (renewal timing, churn risk) aren't obvious from memory. For a handful of customers, a simpler panel may suffice."
       },
       {
-        q: "How much does the Nexon IPTV reseller panel cost?",
-        a: "Nexon reseller panel pricing depends on the provider's wholesale packages, credit quantities and account conditions. Compare the effective cost per customer subscription, renewal charges and any additional dashboard fees using a verified quotation."
+        q: "Can Nexon's reporting help me reduce customer churn?",
+        a: "Visibility into renewal patterns can help you flag at-risk customers before they lapse, but the reporting itself doesn't prevent churn — you still need a process (reminders, win-back offers) to act on what it shows you."
       },
       {
-        q: "Is Nexon suitable for managing large IPTV subscriber bases?",
-        a: "Suitability depends on confirmed customer limits, bulk account tools, administrative permissions, reporting capabilities and support arrangements. Ask for a dashboard demonstration and written capacity information before committing to a large credit order."
+        q: "Are all of Nexon's reporting features included by default?",
+        a: "Confirm with the provider — some panels gate advanced reporting behind a higher tier or add-on rather than including everything in the base credit package."
       },
       {
-        q: "Does the Nexon reseller dashboard support automated renewals and analytics?",
-        a: "Automation, subscriber analytics and renewal features may vary by dashboard version and service package. Verify available reporting tools, expiry tracking, renewal procedures and any additional costs directly with the provider."
+        q: "Does Nexon still support standard Xtream Codes, M3U and MAG connections?",
+        a: "Yes, reporting depth is generally additional to, not a replacement for, standard connection support — confirm the current compatibility list directly with the provider regardless."
       },
-      {
-        q: "Can Nexon IPTV reseller accounts be used in the UK, USA and Canada?",
-        a: "Regional availability depends on the provider, service package and relevant distribution rights. Confirm supported territories, connection formats, customer support and content licensing before offering subscriptions in the UK, USA, Canada or other markets."
-      },
+
     ],
     relatedSlugs: ["strong-4k-reseller-panel-credits", "max-ott-iptv-reseller-panel", "mega-ott-iptv-reseller-panel", "infinity-premium-iptv-reseller-panel"],
   },
   {
     name: "Infinity Premium",
     slug: "infinity-premium-iptv-reseller-panel",
-    tagline: "Infinity Premium IPTV Reseller Panel — Credits & Wholesale Management",
-    description: "Explore Infinity Premium IPTV reseller panel options — wholesale credits, subscription management, dashboard access, and pricing.",
-    longDescription: "The Infinity Premium IPTV reseller panel is an option for streaming businesses researching wholesale reseller credits, customer account management and subscription administration. Before choosing Infinity Premium reseller packages, compare credit quantities, minimum order requirements, activation procedures and renewal conditions. Ask the provider to demonstrate the reseller dashboard so you can evaluate customer creation, subscription expiry tracking, credit allocation and available administrative controls. Growing IPTV reseller businesses should check account limits, bulk management capabilities and whether additional users or sub-reseller permissions are supported. Dashboard reporting, automation and trial-account functionality should be verified for the selected package rather than assumed. When comparing Infinity Premium IPTV reseller panel pricing, calculate the effective cost per subscription and include possible renewal charges, support costs and transaction fees. Review how credits are consumed for different subscription durations and confirm whether unused credits expire. If you plan to serve customers in the UK, USA, Canada, Australia or Europe, verify regional availability, supported connection methods and applicable content distribution rights. Compatibility with Xtream Codes, M3U, MAG devices, Smart TVs and streaming applications should be confirmed individually. Advertised resolution, simultaneous connection limits and streaming performance may depend on the underlying service, network conditions and subscription package. Request current technical specifications rather than assuming uninterrupted 4K playback, fixed uptime or instant account activation. Also confirm customer support channels, operating hours, refund policies and escalation procedures. Before purchasing wholesale Infinity Premium reseller credits, compare the provider's written commercial terms with other available IPTV reseller panels. A suitable solution should offer transparent operating conditions, practical dashboard management and a clear pathway for administering lawfully distributed subscriptions.",
+    tagline: "Infinity Premium Reseller Panel — Positioned Around On-Demand Library Depth",
+    description: "Infinity Premium leans on its on-demand library rather than live channels as the main selling point — aimed at resellers whose customers care more about having something to watch than a specific live broadcast.",
+    longDescription: "Live channels matter for sports and news, but a meaningful share of IPTV customers mostly want a large back-catalogue of films and box sets to browse — closer to a streaming-service habit than a traditional TV habit. Infinity Premium is positioned around that on-demand depth, which makes it a reasonable pitch for customers who've mentioned wanting “more to choose from” rather than a specific channel. The trade-off: a deep VOD library needs regular refreshing to stay competitive against mainstream streaming apps, so it's worth asking the provider how frequently the catalogue is updated before leaning on library size as your main sales pitch.",
     quality: "Confirm available resolutions",
     qualityBadge: "Resolution Options",
     support: "Confirm availability",
@@ -761,14 +754,13 @@ export const ALL_PANELS: PanelData[] = [
     accentColor: "#f59e0b",
     badge: "",
     features: [
-      "Explore Infinity Premium reseller dashboard options",
-      "Compare wholesale reseller credits and package terms",
-      "Review customer account and subscription management",
-      "Check bulk credit allocation and renewal procedures",
-      "Evaluate subscriber expiry tracking and reporting tools",
-      "Ask about trial accounts and sub-reseller permissions",
-      "Verify Xtream Codes, M3U and MAG compatibility",
-      "Confirm support hours, account limits and activation terms",
+      "On-demand/VOD library positioned as the primary selling point over live channels",
+      "Good fit for customers who want browsing depth rather than a specific live channel",
+      "Confirm catalogue update frequency — a stale library undercuts the main pitch",
+      "Complements a live-channel-focused panel like Lion OTT for a full household offer",
+      "Ask for current title counts and genre breadth before quoting a customer",
+      "Device compatibility for VOD playback can differ from live-channel support — check separately",
+
     ],
     specs: [
       { label: "Streaming Quality", value: "Confirm available resolutions" },
@@ -780,38 +772,35 @@ export const ALL_PANELS: PanelData[] = [
     ],
     faqs: [
       {
-        q: "What is the Infinity Premium IPTV reseller panel?",
-        a: "Infinity Premium is an IPTV reseller panel option for businesses comparing wholesale credits, customer account administration and subscription management. Review the current dashboard and package details to understand which tools are included."
+        q: "Is Infinity Premium better for movie/box-set viewers than live-TV viewers?",
+        a: "Yes, that's its intended positioning — it leans on VOD library depth as the main selling point. For customers who primarily want live channels and sport, a panel like Lion OTT or a general panel is a better fit."
       },
       {
-        q: "How much does the Infinity Premium IPTV reseller panel cost?",
-        a: "Pricing depends on the provider's current wholesale credit packages, minimum order conditions and subscription terms. Request a quotation and compare the effective cost per subscription, renewal charges and additional fees."
+        q: "How often is the Infinity Premium VOD catalogue updated?",
+        a: "Ask the provider directly and get specifics rather than a vague answer — catalogue freshness is the main thing that keeps a VOD-focused panel competitive against mainstream streaming apps, so it's worth verifying before quoting customers on library size."
       },
       {
-        q: "How can I buy Infinity Premium reseller credits?",
-        a: "Contact the provider to confirm available wholesale packages, credit quantities, payment terms and activation requirements. Verify the credit conversion rules and subscription renewal process before placing an order."
+        q: "Can I pair Infinity Premium with a live-channel-focused panel for one customer?",
+        a: "Yes, this is a common combination — a VOD-heavy panel alongside a live-channel-heavy one covers both viewing habits for a household, though it does mean managing two separate subscriptions/credits."
       },
       {
-        q: "Does Infinity Premium support bulk subscription management?",
-        a: "Bulk management capabilities depend on the dashboard version and selected service package. Ask for a demonstration of account creation, credit allocation, subscription renewals and administrative permissions."
+        q: "Does Infinity Premium's VOD content work the same across Smart TV, Firestick and MAG?",
+        a: "VOD playback compatibility can differ from live-channel compatibility on the same device — confirm both separately with the provider rather than assuming one implies the other."
       },
       {
-        q: "Does Infinity Premium support Smart TVs and IPTV applications?",
-        a: "Device and application compatibility must be confirmed with the provider. Ask about supported connection formats, Smart TV applications, Android TV devices, MAG boxes and simultaneous connection limitations."
+        q: "What genres or content types does Infinity Premium focus on?",
+        a: "Ask the provider for a current breakdown — library composition (films vs box sets vs documentaries, regional content mix) varies and matters if you're selling to a customer base with specific tastes."
       },
-      {
-        q: "Is Infinity Premium suitable for IPTV resellers in the UK, USA and Canada?",
-        a: "Suitability depends on regional service availability, account requirements, support arrangements and appropriate content distribution rights. Confirm these conditions before offering subscriptions in your target market."
-      },
+
     ],
     relatedSlugs: ["nexon-reseller-panel-credits", "strong-4k-reseller-panel-credits", "ultra-8k-ott-iptv-reseller-panel", "max-ott-iptv-reseller-panel"],
   },
   {
     name: "GTV",
     slug: "gtv-reseller-panel-credits",
-    tagline: "GTV IPTV Reseller Panel — Wholesale Credits & Dashboard",
-    description: "Compare GTV reseller credit packages and estimate the cost of activating or renewing customer subscriptions. Request a wholesale quote for your expected monthly volume.",
-    longDescription: "The GTV credit schedule shown below lists one credit for one month and 12 credits for 12 months, with 120 credits required for panel access. Use your quoted per-credit rate to estimate the cost of each subscription term. Before ordering, confirm whether renewals use the same credit schedule and whether unused credits expire.",
+    tagline: "GTV Reseller Panel — Positioned Around International and Multi-Region Channel Coverage",
+    description: "GTV leans toward broad international channel coverage — a reasonable fit for resellers serving diaspora communities or customers who want channels from more than one country on a single account.",
+    longDescription: "A customer who grew up watching channels from one country and now lives in another is a common IPTV reseller use case, and it's one that general-entertainment panels don't always serve well if their channel lineup is weighted toward a single region. GTV is positioned around wider international and multi-region coverage, making it a sensible option for resellers whose customer base includes diaspora communities or households wanting channels from more than one country on a single subscription. Regional channel availability shifts over time as broadcast rights change, so it's worth getting a current, region-specific channel list from the provider before promising a customer a particular country's lineup.",
     quality: "4K Ultra HD",
     qualityBadge: "4K Streaming",
     support: "Fast",
@@ -820,14 +809,13 @@ export const ALL_PANELS: PanelData[] = [
     accentColor: "#22c55e",
     badge: "",
     features: [
-      "Explore GTV IPTV reseller credit packages",
-      "Compare wholesale pricing and subscription costs",
-      "Review customer account management features",
-      "Check subscription renewal and expiry tracking",
-      "Evaluate Xtream Codes and M3U compatibility",
-      "Confirm MAG box and Smart TV support",
-      "Review reseller dashboard and credit controls",
-      "Confirm activation procedures and support hours",
+      "Channel lineup weighted toward international and multi-region coverage",
+      "Good fit for diaspora communities or multi-country households",
+      "Get a current, region-specific channel list before promising a particular country's lineup",
+      "Regional availability changes as broadcast rights shift — confirm before each sale",
+      "Can complement a general or sports panel rather than replace it entirely",
+      "Ask whether regional packages are sold separately or as one combined bundle",
+
     ],
     specs: [
       { label: "Streaming Quality", value: "Verify available 4K options" },
@@ -839,38 +827,35 @@ export const ALL_PANELS: PanelData[] = [
     ],
     faqs: [
       {
-        q: "What is the GTV IPTV reseller panel?",
-        a: "The GTV IPTV reseller panel is an option for businesses researching wholesale IPTV credits, customer subscription management and reseller dashboard tools. Confirm the features and account conditions included in the selected package."
+        q: "Is GTV a good fit for customers wanting channels from their home country abroad?",
+        a: "Yes, that's its core positioning — broader international and multi-region channel coverage than a domestically-weighted general panel. Confirm the specific countries/regions covered before quoting a customer."
       },
       {
-        q: "How much does the GTV IPTV reseller panel cost?",
-        a: "GTV reseller pricing depends on the available wholesale package, credit quantity and provider terms. Request a current quotation and compare the effective cost per subscription, including renewal and support expenses."
+        q: "Does GTV sell regional channel packages separately, or as one bundle?",
+        a: "Ask the provider directly — this varies, and it affects pricing if a customer only wants coverage for one or two specific countries rather than the full international spread."
       },
       {
-        q: "How do GTV IPTV reseller credits work?",
-        a: "The displayed GTV package lists one credit for one month, twelve credits for twelve months and a 120-credit panel requirement. Confirm the applicable package terms and credit allocation rules before ordering."
+        q: "How current is GTV's regional channel list?",
+        a: "Broadcast rights and regional availability change over time, so request an up-to-date, region-specific list before promising a customer a particular country's channels — don't rely on older marketing material."
       },
       {
-        q: "Is GTV suitable for beginner IPTV resellers?",
-        a: "GTV may be worth evaluating for beginners who need clear credit pricing and manageable subscription administration. Review the dashboard demonstration, minimum purchase requirements and customer support arrangements."
+        q: "Can I combine GTV with a general entertainment panel for a mixed-household customer?",
+        a: "Yes, this is a reasonable combination for households wanting both international channels and general domestic content — just factor in managing two subscriptions for that customer."
       },
       {
-        q: "Does GTV support Xtream Codes, M3U and Smart TVs?",
-        a: "The available connection methods and compatible devices should be confirmed for the selected service package. Ask about Xtream Codes, M3U playlists, MAG devices, Smart TV applications and simultaneous connection limits."
+        q: "What device types does GTV support for international channel streaming?",
+        a: "Confirm Xtream Codes, M3U and MAG compatibility directly with the provider — some older MAG firmware has had issues with certain international channel encodings, so it's worth checking for that customer's specific hardware."
       },
-      {
-        q: "Can I use the GTV reseller panel in the UK, USA and Europe?",
-        a: "Regional suitability depends on service availability, account conditions, supported devices and appropriate content distribution rights. Verify these details before offering customer subscriptions in your target country."
-      },
+
     ],
     relatedSlugs: ["opplex-reseller-panel-credits", "geo-iptv-reseller-panel-credits", "lion-ott-iptv-reseller-panel", "4k-ott-iptv-reseller-panel"],
   },
   {
     name: "Crystal OTT",
     slug: "crystal-ott-iptv-reseller-panel",
-    tagline: "Crystal OTT IPTV Reseller Panel — Wholesale Credits & Dashboard",
-    description: "Crystal OTT is a professional-grade IPTV reseller panel with crystal-clear streaming quality and a polished reseller dashboard. Ideal for growing IPTV businesses that need professional tools and reliable performance.",
-    longDescription: "Crystal OTT delivers professional streaming quality with a refined, full-featured reseller management interface. The panel's emphasis on clarity — both in streaming quality and dashboard UX — makes it a favourite for IPTV resellers who manage mid-to-large subscriber bases and need precise control over their subscription operations.",
+    tagline: "Crystal OTT Reseller Panel — Positioned Around Streaming Clarity and Reduced Buffering",
+    description: "Crystal OTT leads with picture clarity and stream stability as its selling point — aimed at resellers whose customers have specifically complained about buffering or compression elsewhere.",
+    longDescription: "“Clarity” is a vague word until it's tied to a specific customer complaint — and the most common one in IPTV reselling is buffering or visible compression during busy viewing periods (weekend evenings, big live events). Crystal OTT is positioned around addressing that directly, which makes it a strong, specific pitch to customers who've already had a bad experience elsewhere rather than a blind upsell to a satisfied customer. As with any quality claim in this space, it's worth asking the provider what's actually different about their encoding or server setup rather than taking the name at face value, and setting the right bandwidth expectations with the customer before they sign up.",
     quality: "Full HD / 4K",
     qualityBadge: "HD & 4K",
     support: "Confirm availability",
@@ -879,14 +864,13 @@ export const ALL_PANELS: PanelData[] = [
     accentColor: "#06b6d4",
     badge: "",
     features: [
-      "Explore Crystal OTT reseller credit packages",
-      "Review wholesale pricing and subscription costs",
-      "Evaluate reseller dashboard management features",
-      "Check customer account and renewal controls",
-      "Review credit allocation and expiry tracking",
-      "Verify Xtream Codes and M3U connection options",
-      "Confirm MAG and Smart TV device compatibility",
-      "Check activation procedures and support hours",
+      "Positioned around reducing buffering and visible compression specifically",
+      "Strong, specific pitch for customers who've already complained about quality elsewhere",
+      "Ask the provider what's technically different — encoding, server location, bandwidth handling",
+      "Set clear minimum-connection-speed expectations with the customer before selling",
+      "Best targeted at dissatisfied switchers rather than marketed to a whole customer base",
+      "Confirm performance during peak viewing times, not just off-peak demo conditions",
+
     ],
     specs: [
       { label: "Streaming Quality", value: "Verify Full HD and 4K availability" },
@@ -898,38 +882,35 @@ export const ALL_PANELS: PanelData[] = [
     ],
     faqs: [
       {
-        q: "What is the Crystal OTT IPTV reseller panel?",
-        a: "Crystal OTT is an IPTV reseller panel option for businesses evaluating wholesale credits, customer account administration and subscription management. Confirm the dashboard features and package terms before purchasing."
+        q: "Is Crystal OTT actually better quality, or just marketed that way?",
+        a: "Ask the provider specifically what's different — encoding settings, server location, peak-time capacity — rather than taking the \"clarity\" name at face value. A demo during a busy viewing period is a better test than an off-peak one."
       },
       {
-        q: "How much does the Crystal OTT IPTV reseller panel cost?",
-        a: "Crystal OTT reseller pricing depends on wholesale credit packages, minimum order requirements and subscription terms. Request current pricing and calculate the effective cost per subscription before ordering."
+        q: "Who should I pitch Crystal OTT to specifically?",
+        a: "It's most effective as a targeted offer to customers who've already complained about buffering or picture quality elsewhere, rather than a blanket upsell to customers who are already satisfied with a standard panel."
       },
       {
-        q: "How do Crystal OTT reseller credits work?",
-        a: "Reseller credits are used by some platforms to activate or extend customer subscriptions. Confirm the Crystal OTT package's credit conversion rules, expiry conditions, renewal requirements and minimum purchase amount."
+        q: "Does Crystal OTT need a faster internet connection to actually deliver on its positioning?",
+        a: "Likely yes to some degree — get the provider's recommended minimum bandwidth and check it against the customer's actual connection before selling, since an unstable connection will undercut any quality advantage the panel offers."
       },
       {
-        q: "Does Crystal OTT support Xtream Codes, M3U and MAG devices?",
-        a: "Supported connection formats and devices depend on the selected service package. Confirm Xtream-compatible connections, M3U playlists, MAG devices, Smart TV apps and simultaneous connection limits with the provider."
+        q: "How does Crystal OTT perform during peak times like weekend evenings or big matches?",
+        a: "Ask the provider directly about peak-time server capacity — quality during a quiet Tuesday afternoon demo doesn't tell you much about Saturday-night performance, which is when most buffering complaints happen."
       },
       {
-        q: "Is Crystal OTT suitable for growing IPTV reseller businesses?",
-        a: "Crystal OTT may be worth evaluating for businesses that need customer administration and subscription renewal tools. Request a demonstration to check account limits, bulk management, reporting and available support."
+        q: "Should I switch an unhappy customer from another panel to Crystal OTT, or try troubleshooting first?",
+        a: "Worth ruling out local causes first — router, Wi-Fi congestion, device age — since switching panels won't fix a connection-side problem. If the issue persists across devices and times, a quality-focused panel like Crystal OTT is a reasonable next step."
       },
-      {
-        q: "Can Crystal OTT IPTV reseller accounts serve customers worldwide?",
-        a: "Regional suitability depends on provider availability, supported devices, commercial terms and appropriate content distribution rights. Verify these requirements before offering subscriptions in the UK, USA, Canada, Europe or Australia."
-      },
+
     ],
     relatedSlugs: ["nexon-reseller-panel-credits", "lion-ott-iptv-reseller-panel", "zen-4k-iptv-reseller-panel", "strong-4k-reseller-panel-credits"],
   },
   {
     name: "Star Share",
     slug: "starshare-iptv-reseller-panel",
-    tagline: "Star Share IPTV Reseller Panel — Flexible Shared Access for Smart Resellers",
-    description: "Star Share is a flexible IPTV reseller panel offering a shared-access model that gives resellers excellent value and a broad channel selection. A smart choice for resellers who want diverse content offerings at competitive credit pricing.",
-    longDescription: "Star Share provides IPTV resellers with flexible access options and a broad content library — making it easy to satisfy diverse customer needs. The shared-access model keeps credit costs competitive while maintaining reliable 4K streaming quality. The dashboard is clean and effective for managing subscriptions across a growing customer base.",
+    tagline: "Star Share Reseller Panel — Built With Sub-Reseller and White-Label Structures in Mind",
+    description: "Star Share is aimed at resellers who want to build their own downstream network — sub-reseller account tools and a structure designed for reselling the reselling, not just selling direct to customers.",
+    longDescription: "Some resellers want to stay small and sell directly to end customers; others want to build a layer of sub-resellers underneath them and earn from that structure instead. Star Share is positioned for the second group — account tools built around sub-reseller hierarchies, credit distribution down a chain, and (depending on the provider) white-label options so a sub-reseller's customers don't necessarily see the panel's original branding. This is a more involved business model than direct reselling, with its own risks (a sub-reseller's non-payment or customer disputes becoming your problem), so it's worth understanding the provider's sub-reseller terms thoroughly before building a network on top of it.",
     quality: "4K Ultra HD",
     qualityBadge: "4K Streaming",
     support: "24/7",
@@ -938,14 +919,13 @@ export const ALL_PANELS: PanelData[] = [
     accentColor: "#f59e0b",
     badge: "",
     features: [
-      "Evaluate Star Share shared-access package terms",
-      "Compare available wholesale reseller credit packages",
-      "Review channel availability and regional coverage",
-      "Check supported HD and 4K streaming options",
-      "Confirm Xtream Codes and M3U connection methods",
-      "Verify MAG box and Smart TV compatibility",
-      "Review subscription, renewal and trial controls",
-      "Confirm activation procedures and support availability",
+      "Sub-reseller account tools built for multi-level reselling structures",
+      "Ask about white-label options if sub-resellers need their own branding",
+      "More involved business model than direct-to-customer reselling — understand the terms first",
+      "Credit distribution tools for managing a reseller hierarchy",
+      "Higher potential scale, but also higher exposure to sub-reseller payment/dispute risk",
+      "Confirm exactly how revenue and credit allocation flows down the chain",
+
     ],
     specs: [
       { label: "Streaming Quality", value: "Confirm HD and 4K availability" },
@@ -957,38 +937,35 @@ export const ALL_PANELS: PanelData[] = [
     ],
     faqs: [
       {
-        q: "What is the Star Share IPTV reseller panel?",
-        a: "Star Share is an IPTV reseller panel option for businesses exploring subscription administration, wholesale reseller credits and shared-access package arrangements. Review the current package terms before purchasing."
+        q: "What does \"sub-reseller\" mean on the Star Share panel specifically?",
+        a: "It means the panel supports a hierarchy — you distribute credits to other resellers underneath you, who in turn sell to end customers, rather than everyone buying directly from the original provider. Confirm the exact structure and terms directly."
       },
       {
-        q: "How does the Star Share shared-access model work?",
-        a: "Shared-access arrangements may differ between providers. Ask whether sharing refers to account access, subscription connections or another package feature. Confirm user limits, simultaneous streams and account rules before offering subscriptions."
+        q: "Does Star Share offer white-label branding for sub-resellers?",
+        a: "Ask the provider directly — white-label availability (letting a sub-reseller present the panel as their own brand) varies and isn't guaranteed just because sub-reseller accounts exist."
       },
       {
-        q: "How much does the Star Share IPTV reseller panel cost?",
-        a: "Star Share reseller panel pricing depends on the available wholesale credit packages, minimum purchase requirements and subscription terms. Compare the effective cost per customer account and confirm renewal charges."
+        q: "What are the risks of building a sub-reseller network on Star Share?",
+        a: "A sub-reseller's non-payment, customer disputes, or policy violations can become your problem depending on how liability is structured in the provider's terms — read those terms carefully before recruiting sub-resellers."
       },
       {
-        q: "How do Star Share IPTV reseller credits work?",
-        a: "IPTV reseller credits are commonly used to activate or renew customer subscriptions. Confirm the Star Share package's credit conversion rates, validity periods, expiry conditions and minimum order quantity."
+        q: "Is Star Share worth it if I only plan to sell directly to end customers?",
+        a: "Probably not the main draw — its specific advantage is sub-reseller/hierarchy tooling. If you're not planning to build a downstream network, a simpler direct-reseller panel may suit you better."
       },
       {
-        q: "Which devices and connection formats support Star Share?",
-        a: "Check supported devices and connection methods with the provider. Ask about Xtream Codes-compatible applications, M3U playlists, MAG boxes, Smart TVs and any simultaneous connection restrictions."
+        q: "How does credit distribution work down a Star Share reseller chain?",
+        a: "Ask the provider for the specific mechanics — how credits are allocated to sub-resellers, whether there are volume discounts at each level, and how renewals are tracked across the hierarchy."
       },
-      {
-        q: "What should I check before buying Star Share reseller credits?",
-        a: "Review wholesale pricing, dashboard access, trial availability, customer account limits, activation times, support hours, regional restrictions and appropriate content distribution rights before placing an order."
-      },
+
     ],
     relatedSlugs: ["tiger-ott-iptv-reseller-panel", "geo-iptv-reseller-panel-credits", "gtv-reseller-panel-credits", "opplex-reseller-panel-credits"],
   },
   {
     name: "Tiger OTT",
     slug: "tiger-ott-iptv-reseller-panel",
-    tagline: "Tiger OTT IPTV Reseller Panel — Fast & Ferocious IPTV Performance",
-    description: "Tiger OTT is known for its fast, high-performance IPTV streaming and a powerful reseller panel built for speed. If you want an IPTV reseller panel that loads fast and streams without interruption, Tiger OTT delivers.",
-    longDescription: "Tiger OTT combines aggressive server performance with a streamlined reseller dashboard — built for speed from login to subscription creation. The credit system is optimized for fast turnaround, making Tiger OTT one of the quickest panels to set up and start selling from. Reliable 4K streaming and full device compatibility complete the package.",
+    tagline: "Tiger OTT Reseller Panel — Positioned Around Fast Activation and Same-Day Onboarding",
+    description: "Tiger OTT leads with activation speed — useful when a customer wants to start watching the same day they pay, rather than waiting on a manual setup process.",
+    longDescription: "Speed to first stream matters more than people expect in IPTV reselling — a customer who pays and then waits a day for activation is a customer who has time to have second thoughts, or to ask for a refund before ever using the service. Tiger OTT is positioned around minimising that gap, with an activation process built to be fast enough for same-day (ideally same-hour) onboarding. This matters most for impulse or walk-up sales — word-of-mouth referrals, social-media enquiries — where a slow setup process is the main thing standing between interest and a completed sale.",
     quality: "4K Ultra HD",
     qualityBadge: "4K Streaming",
     support: "Fast",
@@ -997,14 +974,13 @@ export const ALL_PANELS: PanelData[] = [
     accentColor: "#f59e0b",
     badge: "",
     features: [
-      "Evaluate Tiger OTT panel speed and responsiveness",
-      "Compare wholesale reseller credit packages",
-      "Review dashboard and subscriber management tools",
-      "Check account activation and renewal procedures",
-      "Confirm Xtream Codes and M3U setup options",
-      "Verify MAG box and Smart TV compatibility",
-      "Assess available HD and 4K streaming packages",
-      "Confirm support channels and activation timelines",
+      "Activation process positioned around same-day, low-delay onboarding",
+      "Reduces the window for a paying customer to have second thoughts before first use",
+      "Especially useful for impulse or walk-up sales (referrals, social enquiries)",
+      "Ask the provider for the actual average activation time, not just a marketing claim",
+      "Worth confirming activation speed holds up during high-demand periods",
+      "Pairs with any content tier — the positioning is about onboarding speed, not channel lineup",
+
     ],
     specs: [
       { label: "Streaming Quality", value: "Confirm HD and 4K options" },
@@ -1016,38 +992,35 @@ export const ALL_PANELS: PanelData[] = [
     ],
     faqs: [
       {
-        q: "What is the Tiger OTT IPTV reseller panel?",
-        a: "Tiger OTT is an IPTV reseller panel option for businesses evaluating wholesale credits, customer account management and subscription activation tools. Check the current dashboard functions and package conditions before purchasing."
+        q: "How fast is activation actually on Tiger OTT?",
+        a: "Ask the provider for their actual average activation time rather than relying on marketing language like \"instant\" — get a specific figure and, ideally, test it yourself with a trial order before promising a timeframe to customers."
       },
       {
-        q: "Is Tiger OTT a fast IPTV reseller panel?",
-        a: "Tiger OTT is positioned around streamlined reseller operations, but actual dashboard responsiveness and streaming performance should be tested. Request a demonstration and current performance information rather than relying on unverified speed guarantees."
+        q: "Does fast activation come at the cost of content breadth or quality?",
+        a: "Not necessarily — activation speed and content tier are generally separate aspects of a panel, but confirm with the provider that Tiger OTT's channel/VOD coverage meets your customer's expectations independently of the onboarding speed."
       },
       {
-        q: "How much does the Tiger OTT reseller panel cost?",
-        a: "Tiger OTT reseller pricing depends on wholesale credit packages, minimum order quantities and subscription periods. Confirm current prices and calculate the effective cost per customer subscription."
+        q: "Is Tiger OTT worth it if most of my sales aren't impulse purchases?",
+        a: "Fast activation is a bigger advantage for impulse/walk-up sales than for planned, pre-arranged sign-ups. If your customers mostly plan ahead, activation speed may matter less than content or pricing in your decision."
       },
       {
-        q: "How do Tiger OTT reseller credits and activations work?",
-        a: "Reseller credits are commonly used to create or renew subscriptions. Confirm the package's credit conversion, minimum purchase requirements, account validity and activation processing times before ordering."
+        q: "Does Tiger OTT's activation speed hold up during high-demand periods?",
+        a: "Ask the provider specifically — some fast-activation claims hold up under normal load but slow down during peak sign-up periods (e.g. around major sports tournaments), which is exactly when speed matters most."
       },
       {
-        q: "Which devices and connection methods work with Tiger OTT?",
-        a: "Ask the provider to confirm support for Xtream Codes-compatible applications, M3U playlists, MAG boxes and Smart TVs. Compatibility, available resolutions and connection limits depend on the selected package."
+        q: "Can I resell Tiger OTT alongside a slower-activation panel for different customer types?",
+        a: "Yes — some resellers use a fast-activation panel for walk-up/impulse sales and a different panel for planned sign-ups where setup time matters less. Worth testing both against your actual sales patterns."
       },
-      {
-        q: "What should I check before buying Tiger OTT reseller credits?",
-        a: "Review dashboard access, pricing, account limits, activation procedures, support availability, refund terms, regional coverage and appropriate content distribution rights before purchasing."
-      },
+
     ],
     relatedSlugs: ["starshare-iptv-reseller-panel", "trex-ott-iptv-reseller-panel", "dino-iptv-reseller-panel", "opplex-reseller-panel-credits"],
   },
   {
     name: "Opplex",
     slug: "opplex-reseller-panel-credits",
-    tagline: "Opplex IPTV Reseller Panel — Popular Budget-Friendly Panel for Resellers",
-    description: "Compare Opplex reseller credit packages, minimum order requirements and renewal terms. Request a current wholesale quote and ask for a dashboard walkthrough before choosing a package.",
-    longDescription: "Before buying Opplex reseller credits, ask for the per-credit price, the minimum order, and whether unused credits expire. Use the credit conversion shown below to estimate the cost of a customer subscription, then confirm the renewal terms in your quote. In the dashboard demo, check how to create an account, track expiry dates, and renew a subscription.",
+    tagline: "Opplex Reseller Panel — Positioned Around Flexible, Mix-and-Match Package Options",
+    description: "Opplex is built for resellers who don't want a one-size-fits-all bundle — more flexible package combinations, so different customers can get different content mixes without forcing everyone onto the same plan.",
+    longDescription: "Not every customer wants the same bundle — one wants sport and nothing else, another wants a large VOD library and barely watches live TV, a third wants international channels specifically. Opplex is positioned around giving resellers the flexibility to mix and match rather than selling a single fixed package to everyone. This flexibility is genuinely useful for a reseller with a varied customer base, but it also adds complexity: more package combinations means more for a reseller to explain clearly and more room for a customer to be confused about what they're actually paying for, so clear, written package descriptions matter more here than on a simpler fixed-bundle panel.",
     quality: "HD / 4K",
     qualityBadge: "HD & 4K",
     support: "24/7",
@@ -1056,14 +1029,13 @@ export const ALL_PANELS: PanelData[] = [
     accentColor: "#ec4899",
     badge: "Popular Choice",
     features: [
-      "Compare Opplex wholesale reseller credit packages",
-      "Review budget-friendly subscription pricing options",
-      "Evaluate customer account management tools",
-      "Check credit allocation and renewal procedures",
-      "Verify Xtream Codes and M3U connection support",
-      "Confirm MAG box and Smart TV compatibility",
-      "Review available HD and 4K streaming packages",
-      "Confirm activation timelines and support availability",
+      "Flexible, mix-and-match package combinations rather than one fixed bundle",
+      "Useful for resellers with a genuinely varied customer base",
+      "More complexity to manage — clear, written package descriptions matter more here",
+      "Ask the provider for the full current list of combinable package components",
+      "Good fit if customers have asked for \"just sport\" or \"just movies\" specifically before",
+      "Confirm pricing scales sensibly across combinations, not just the base package",
+
     ],
     specs: [
       { label: "Streaming Quality", value: "Confirm HD and 4K availability" },
@@ -1075,38 +1047,35 @@ export const ALL_PANELS: PanelData[] = [
     ],
     faqs: [
       {
-        q: "What is the Opplex IPTV reseller panel?",
-        a: "Opplex is an IPTV reseller panel option for businesses comparing wholesale credit packages, subscription administration and customer management features. Review the current dashboard and package terms before purchasing."
+        q: "How does Opplex's flexible packaging actually work?",
+        a: "Ask the provider for the full current list of combinable components — channel groups, VOD access, regional add-ons — and how pricing is calculated when a customer picks a non-standard mix."
       },
       {
-        q: "Is Opplex an affordable IPTV reseller panel?",
-        a: "Opplex is positioned as a budget-oriented IPTV reseller option. To assess affordability, compare current wholesale credit prices, minimum orders, renewal costs and the effective cost per customer subscription."
+        q: "Is Opplex more complicated to sell than a fixed-bundle panel?",
+        a: "Yes, somewhat — more options means more for you to explain clearly to the customer. Having a simple written breakdown of available combinations helps avoid confusion about what's included in a given price."
       },
       {
-        q: "How much does the Opplex reseller panel cost?",
-        a: "Opplex reseller pricing depends on the wholesale credit quantity, subscription duration and available commercial terms. Request a current quotation and confirm any minimum purchase requirements."
+        q: "Does Opplex's flexible pricing actually save customers money versus a fixed bundle?",
+        a: "Depends on the specific mix — calculate the actual cost of a customer's preferred combination against an equivalent fixed-bundle panel before claiming it's cheaper, rather than assuming flexibility automatically means savings."
       },
       {
-        q: "How do Opplex IPTV reseller credits work?",
-        a: "IPTV reseller credits are commonly used to activate or renew customer subscriptions. Confirm the Opplex package's credit conversion rules, minimum order quantity, expiry conditions and renewal requirements."
+        q: "Is Opplex a good fit if most of my customers just want a standard package anyway?",
+        a: "Possibly not the best use of its main advantage — if your customer base doesn't typically ask for non-standard combinations, a simpler fixed-bundle panel may be easier to sell and manage day-to-day."
       },
       {
-        q: "Which devices and connection methods work with Opplex?",
-        a: "Check the current package for Xtream Codes-compatible applications, M3U playlists, MAG devices and Smart TV support. Connection limits and available streaming resolutions should be confirmed before purchasing."
+        q: "Can I change a customer's package mix on Opplex after their initial sign-up?",
+        a: "Ask the provider about mid-subscription package changes specifically — some panels allow this flexibly, others treat it as a new sign-up, which affects how you handle a customer wanting to adjust their mix later."
       },
-      {
-        q: "Can I request an Opplex IPTV reseller panel trial?",
-        a: "Trial availability depends on current provider terms. Contact the reseller to ask whether a trial is available, what it includes and whether any activation or usage restrictions apply."
-      },
+
     ],
     relatedSlugs: ["gtv-reseller-panel-credits", "geo-iptv-reseller-panel-credits", "starshare-iptv-reseller-panel", "lion-ott-iptv-reseller-panel"],
   },
   {
     name: "GEO IPTV",
     slug: "geo-iptv-reseller-panel-credits",
-    tagline: "GEO IPTV Reseller Panel — Geo-Optimized Streaming for Global Resellers",
-    description: "GEO IPTV is a geographically optimized IPTV reseller panel designed for resellers serving customers across different countries and regions. With geo-targeted servers and broad content coverage, GEO IPTV ensures quality streaming wherever your customers are.",
-    longDescription: "GEO IPTV uses geographically distributed server infrastructure to deliver optimized streaming to customers in different regions — UK, USA, the EU, Middle East, and beyond. For resellers with an international customer base, GEO IPTV's geo-aware architecture reduces latency and improves streaming quality regardless of customer location.",
+    tagline: "GEO IPTV Reseller Panel — Positioned Around Region-Specific Local Channel Coverage",
+    description: "GEO IPTV focuses on a specific country or region's local broadcast channels — a fit for customers tied to one country's programming rather than broad international spread.",
+    longDescription: "Where GTV is positioned around covering many regions on one account, GEO IPTV takes the opposite approach — depth in a specific country or region's local channels, aimed at customers who are specifically loyal to one country's broadcasters (local news, regional sport, domestic entertainment) rather than wanting international breadth. This matters for resellers with a geographically concentrated customer base — a community tied to one specific country's programming is usually better served by a panel built around that depth than a broader multi-region panel that spreads thinner across everywhere. Confirm with the provider exactly which region's channels GEO IPTV currently covers, since “GEO” by itself doesn't specify which geography.",
     quality: "4K Ultra HD",
     qualityBadge: "4K Streaming",
     support: "24/7",
@@ -1115,14 +1084,13 @@ export const ALL_PANELS: PanelData[] = [
     accentColor: "#3b82f6",
     badge: "",
     features: [
-      "Evaluate GEO IPTV international reseller packages",
-      "Compare wholesale reseller credit quantities",
-      "Review regional service and channel availability",
-      "Check HD and 4K streaming package options",
-      "Verify Xtream Codes and M3U connection methods",
-      "Confirm MAG box and Smart TV compatibility",
-      "Review customer subscriptions and credit controls",
-      "Confirm regional support and activation timelines",
+      "Depth in a specific country or region's local broadcast channels",
+      "Opposite positioning to GTV — depth in one region rather than breadth across many",
+      "Confirm exactly which region/country is currently covered — the name alone doesn't specify",
+      "Good fit for a geographically concentrated customer community",
+      "Local news, regional sport and domestic entertainment are the typical draw",
+      "Ask whether regional coverage can change or expand before committing a customer long-term",
+
     ],
     specs: [
       { label: "Streaming Quality", value: "Verify HD and 4K availability" },
@@ -1134,38 +1102,35 @@ export const ALL_PANELS: PanelData[] = [
     ],
     faqs: [
       {
-        q: "What is the GEO IPTV reseller panel?",
-        a: "GEO IPTV is an IPTV reseller panel option for businesses evaluating wholesale credits, customer subscriptions and service availability across different regions. Verify regional coverage and dashboard functions before purchasing."
+        q: "Which specific region or country does GEO IPTV cover?",
+        a: "“GEO” doesn't specify a geography by itself — confirm the exact country or region currently covered directly with the provider before promising a specific customer community that it covers their local channels."
       },
       {
-        q: "How much does the GEO IPTV reseller panel cost?",
-        a: "GEO IPTV reseller pricing depends on available wholesale credit packages, subscription durations and minimum purchase terms. Request a current quotation and calculate the effective cost per customer account."
+        q: "How is GEO IPTV different from GTV's international coverage?",
+        a: "They're positioned oppositely — GTV spreads across multiple regions, GEO IPTV focuses depth on one specific region's local channels. Choose based on whether your customer base wants breadth or depth."
       },
       {
-        q: "How do GEO IPTV reseller credits work?",
-        a: "Reseller credits are commonly used to create or renew subscriptions. Confirm the package's credit conversion rates, renewal rules, expiry conditions and minimum order requirements before purchasing."
+        q: "Is GEO IPTV a good fit for a geographically concentrated customer community?",
+        a: "Yes — if your customers are specifically loyal to one country's local news, sport and entertainment, a focused regional panel like this is usually a better fit than a broader multi-region panel."
       },
       {
-        q: "Can GEO IPTV resellers serve customers in the UK and Europe?",
-        a: "Regional suitability depends on current service availability, connection performance, supported devices and content distribution rights. Verify requirements for each target country rather than assuming guaranteed international coverage."
+        q: "Can GEO IPTV's regional coverage change or expand over time?",
+        a: "Ask the provider — regional channel line-ups can shift with broadcast rights and licensing changes, so it's worth confirming stability before committing a customer to a long-term subscription based on current coverage."
       },
       {
-        q: "Which connection formats and devices are supported?",
-        a: "Confirm compatibility with Xtream Codes-supported applications, M3U playlists, MAG boxes, Smart TVs and Android TV devices. Available resolutions and simultaneous connection limits depend on the package."
+        q: "Does GEO IPTV work well alongside a general or international panel for mixed households?",
+        a: "Yes, pairing a region-focused panel with a general or international one is a reasonable combination for households wanting both local depth and broader content — factor in managing the two subscriptions."
       },
-      {
-        q: "What should international GEO IPTV resellers check before ordering?",
-        a: "Review regional availability, wholesale pricing, dashboard tools, account limits, activation procedures, support hours, refund terms and appropriate content distribution rights before purchasing."
-      },
+
     ],
     relatedSlugs: ["starshare-iptv-reseller-panel", "opplex-reseller-panel-credits", "gtv-reseller-panel-credits", "5g-live-iptv-reseller-panel-credits"],
   },
   {
     name: "5G Live",
     slug: "5g-live-iptv-reseller-panel-credits",
-    tagline: "5G Live IPTV Reseller Panel — Next-Gen High-Speed Streaming for Resellers",
-    description: "5G Live is a next-generation IPTV reseller panel built for high-speed streaming in the 5G era. With ultra-low-latency servers and a modern reseller dashboard, 5G Live delivers the fastest and most responsive IPTV experience available.",
-    longDescription: "5G Live is engineered for the next era of IPTV streaming — leveraging high-bandwidth, ultra-low-latency server infrastructure to deliver seamless streaming on 5G networks and beyond. The modern reseller dashboard is packed with tools for managing customers in real time, with instant credit activation and bulk subscription capabilities.",
+    tagline: "5G Live Reseller Panel — Positioned Around Low-Latency Live Streaming for Time-Sensitive Viewing",
+    description: "5G Live is built around minimising delay on live streams — aimed at customers for whom a few seconds' lag matters, such as live sport where a neighbour's shout gives the score away before the stream catches up.",
+    longDescription: "Live-stream delay is one of the more specific, measurable complaints in IPTV — and one of the most noticeable during a live sports event, where a goal celebration two streets over arrives before it does on screen. 5G Live is positioned around reducing that gap, which makes it a targeted pitch for sports-focused or other time-sensitive live-viewing customers rather than a general upgrade for everyone. As with any latency claim, it's worth asking the provider what's actually driving the improvement — server location, encoding approach, network routing — and testing it yourself during a live event rather than taking the name at face value.",
     quality: "4K Ultra HD",
     qualityBadge: "4K + Low Latency",
     support: "24/7",
@@ -1174,14 +1139,13 @@ export const ALL_PANELS: PanelData[] = [
     accentColor: "#06b6d4",
     badge: "Next-Gen",
     features: [
-      "Compare 5G Live wholesale reseller credit options",
-      "Review HD and 4K streaming package availability",
-      "Verify Xtream Codes and M3U connection support",
-      "Check MAG box, Smart TV and Android TV compatibility",
-      "Review reseller dashboard and customer controls",
-      "Compare subscription creation and renewal workflows",
-      "Confirm credit allocation and account management tools",
-      "Verify support channels and activation timeframes",
+      "Positioned around reducing live-stream delay/latency specifically",
+      "Targeted pitch for sports and other time-sensitive live-viewing customers",
+      "Ask what's technically driving the latency improvement before relying on the name alone",
+      "Best tested during an actual live event, not an off-peak demo",
+      "Pairs naturally with a sports-focused panel like Lion OTT for the same customer",
+      "Confirm the provider's recommended connection setup for best low-latency results",
+
     ],
     specs: [
       { label: "Streaming Quality", value: "Verify HD and 4K package options" },
@@ -1193,38 +1157,35 @@ export const ALL_PANELS: PanelData[] = [
     ],
     faqs: [
       {
-        q: "What is the 5G Live IPTV reseller panel?",
-        a: "5G Live is an IPTV reseller panel option for businesses comparing wholesale credits, customer subscription tools and device compatibility. Review the current service package, available dashboard functions and reseller terms before ordering."
+        q: "Who benefits most from 5G Live's low-latency positioning?",
+        a: "Sports fans and other time-sensitive live viewers specifically — the delay reduction matters most where being seconds behind a neighbour's live reaction is noticeable, such as during a match. General VOD viewers won't notice much difference."
       },
       {
-        q: "How much do 5G Live IPTV reseller credits cost?",
-        a: "Pricing depends on the wholesale credit package, minimum order, subscription duration and current provider terms. Request an updated quotation and calculate the effective cost per customer subscription."
+        q: "What's actually causing the lower latency on 5G Live?",
+        a: "Ask the provider directly — server location, encoding method and network routing can all affect latency, and it's worth understanding which applies here rather than assuming the name itself explains the mechanism."
       },
       {
-        q: "Does 5G Live IPTV require a 5G internet connection?",
-        a: "The 5G Live product name does not establish a requirement for mobile 5G connectivity. Confirm which broadband and mobile networks are supported, together with bandwidth needs and actual streaming performance."
+        q: "How should I test 5G Live's latency claim before selling it to customers?",
+        a: "Test during an actual live event (ideally a popular match with predictable timing) rather than an off-peak demo, since latency and server load both tend to be worse exactly when the low-latency promise matters most."
       },
       {
-        q: "What can I manage from a 5G Live reseller dashboard?",
-        a: "Check whether the selected panel supports creating customer accounts, assigning credits, monitoring subscription expiry and processing renewals. Available tools and account limits may vary by package."
+        q: "Does 5G Live pair well with a sports-focused panel like Lion OTT?",
+        a: "Yes — low latency matters most for live sports specifically, so combining a latency-focused panel with a sports-content-focused one addresses both the content and the delay concern for the same customer."
       },
       {
-        q: "Which devices and connection formats support 5G Live IPTV?",
-        a: "Ask the provider to confirm support for Xtream Codes-compatible applications, M3U playlists, MAG boxes, Android TV and Smart TVs. Device compatibility, simultaneous connections and streaming resolution depend on the selected service."
+        q: "Does my customer need a specific type of internet connection to benefit from 5G Live?",
+        a: "Ask the provider for their recommended connection setup — a low-latency stream still depends on the customer's own connection stability, so a poor home network can undercut the benefit regardless of the panel."
       },
-      {
-        q: "Can 5G Live resellers serve customers in the UK, USA and Europe?",
-        a: "Regional availability and performance need to be verified for each target market. Before purchasing credits, confirm local service access, applicable content distribution rights, customer support arrangements and subscription restrictions."
-      },
+
     ],
     relatedSlugs: ["geo-iptv-reseller-panel-credits", "tiger-ott-iptv-reseller-panel", "nexon-reseller-panel-credits", "zen-4k-iptv-reseller-panel"],
   },
   {
     name: "Magnum Golden OTT",
     slug: "magnum-golden-ott-reseller-panel-credits",
-    tagline: "Magnum Golden OTT IPTV Reseller Panel — Gold Standard IPTV for Premium Resellers",
-    description: "Magnum Golden OTT is a premium gold-tier IPTV reseller panel combining luxurious streaming quality with comprehensive reseller management tools. For resellers who want to offer their customers the gold standard in IPTV — Magnum Golden OTT delivers.",
-    longDescription: "Magnum Golden OTT sets the gold standard for IPTV reselling with its premium server infrastructure, rich channel content library, and a full-featured reseller dashboard. The golden-tier positioning allows resellers to command premium subscription pricing while maintaining excellent margins through competitive bulk credit packages from IPTV Reseller.",
+    tagline: "Magnum Golden OTT Reseller Panel — The Premium, Gold-Tier Upsell for Established Resellers",
+    description: "Magnum Golden OTT sits at the top as a premium-positioned panel — built for resellers who want a higher-margin tier to offer established customers, not a starting point for a new reseller business.",
+    longDescription: "Premium branding only works commercially if there's a real customer willing to pay for it, which is why Magnum Golden OTT is best thought of as a late-stage offer rather than a first product — typically pitched to an existing customer who's been happy with a standard-tier panel for a while and is a plausible candidate for an upsell, or to a new customer who has explicitly asked for “the best option you've got.” The premium positioning should earn its higher price through genuinely better server infrastructure, content breadth or support response time — worth confirming those specifics with the provider rather than assuming gold-tier branding alone justifies the markup to a price-conscious customer.",
     quality: "4K Ultra HD",
     qualityBadge: "4K Premium",
     support: "24/7",
@@ -1233,14 +1194,13 @@ export const ALL_PANELS: PanelData[] = [
     accentColor: "#f59e0b",
     badge: "Gold Tier",
     features: [
-      "Compare Magnum Golden OTT wholesale reseller credits",
-      "Review premium HD and 4K subscription options",
-      "Check available channel packages and regional access",
-      "Verify Xtream Codes, M3U and MAG compatibility",
-      "Evaluate customer subscription management tools",
-      "Review bulk credit quantities and renewal costs",
-      "Confirm availability of reseller trial accounts",
-      "Verify activation procedures and support hours",
+      "Premium, gold-tier positioning aimed at higher-margin upsell opportunities",
+      "Best pitched to established, satisfied customers or those asking for \"the best option\"",
+      "Confirm what concretely justifies the premium price — infrastructure, content, support response",
+      "Not the panel to lead with for a brand-new reseller business or price-sensitive customer",
+      "Higher per-credit cost — calculate margin against realistic premium-tier renewal pricing",
+      "Pairs well as a tier above a standard panel like B1G or 4K OTT in a reseller's lineup",
+
     ],
     specs: [
       { label: "Streaming Quality", value: "Verify HD and 4K package availability" },
@@ -1252,29 +1212,26 @@ export const ALL_PANELS: PanelData[] = [
     ],
     faqs: [
       {
-        q: "What is the Magnum Golden OTT reseller panel?",
-        a: "Magnum Golden OTT is a premium-positioned IPTV reseller panel option for businesses comparing wholesale credits, subscription packages and customer management tools. Review current features, service availability and reseller conditions before ordering."
+        q: "Should a new reseller start with Magnum Golden OTT, or a standard panel first?",
+        a: "A standard panel like B1G or 4K OTT is the more sensible starting point — Magnum Golden OTT works best as a premium upsell once you have an established, satisfied customer base or a customer explicitly asking for the top option."
       },
       {
-        q: "How much do Magnum Golden OTT reseller credits cost?",
-        a: "Wholesale pricing depends on the selected credit package, order quantity, subscription duration and current provider terms. Request an updated quote and compare the effective cost per customer account."
+        q: "What actually justifies Magnum Golden OTT's premium price over standard panels?",
+        a: "Ask the provider specifically — server infrastructure, content breadth, or support response time should be concretely better, not just the \"gold\" branding. Verify before using premium pricing as your main pitch to a price-conscious customer."
       },
       {
-        q: "How do Magnum Golden OTT reseller credits work?",
-        a: "Reseller credits are generally allocated when creating or renewing customer subscriptions. Confirm the exact credit conversion rates, minimum order, renewal requirements and any expiry conditions before purchasing."
+        q: "Who should I offer Magnum Golden OTT to specifically?",
+        a: "Existing customers who've been satisfied with a standard tier for a while, or new customers who explicitly ask for the best available option. It's a weaker pitch to a price-sensitive customer shopping on cost alone."
       },
       {
-        q: "Is Magnum Golden OTT suitable for premium IPTV resellers?",
-        a: "Businesses evaluating premium subscription packages can compare Magnum Golden OTT's available content, device support, reseller dashboard and wholesale terms. Premium branding alone does not guarantee service quality or profitability."
+        q: "Does Magnum Golden OTT's higher credit cost actually translate to better margin?",
+        a: "Only if your premium-tier renewal pricing is set high enough to cover the higher credit cost with room to spare — calculate the actual margin rather than assuming \"premium\" automatically means more profitable."
       },
       {
-        q: "Does Magnum Golden OTT support Smart TVs and other devices?",
-        a: "Confirm availability of Xtream Codes-compatible applications, M3U playlists, MAG boxes, Android TV and Smart TV support. Device compatibility, connection limits and streaming resolutions depend on the specific package."
+        q: "Can I offer a trial of Magnum Golden OTT to a prospective premium customer?",
+        a: "Ask the provider whether premium-tier trials are available and on what terms — trial policies for gold/premium tiers sometimes differ from standard-tier trial policies."
       },
-      {
-        q: "Can I request a Magnum Golden OTT reseller trial?",
-        a: "Ask the provider whether trial access is currently available, which features the trial includes and whether any restrictions apply. Also confirm activation timeframes, technical support and applicable content distribution rights."
-      },
+
     ],
     relatedSlugs: ["infinity-premium-iptv-reseller-panel", "strong-4k-reseller-panel-credits", "ultra-8k-ott-iptv-reseller-panel", "nexon-reseller-panel-credits"],
   },

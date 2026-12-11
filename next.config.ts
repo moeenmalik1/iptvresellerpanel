@@ -89,7 +89,7 @@ const nextConfig: NextConfig = {
       // 5G Live IPTV permanent SEO URL migration
       {
         source: `/:locale(${locales})/5g-live-iptv-reseller-panel`,
-        destination: "/:locale/5g-live-reseller-panel-credits",
+        destination: "/:locale/5g-live-iptv-reseller-panel-credits",
         permanent: true,
       },
 
