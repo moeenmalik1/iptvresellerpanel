@@ -1,18 +1,33 @@
+import { isBlogLocale } from "@/app/lib/blogLocaleTools";
+import { isAdminRequest } from "@/app/lib/adminAuth";
 import { revalidatePath } from "next/cache";
 import { NextRequest, NextResponse } from "next/server";
 import { listPosts, savePost, slugExists, type BlogPost } from "@/app/lib/blogStore";
 
-export async function GET() {
+export async function GET(req: NextRequest) {
+    if (!(await isAdminRequest(req))) {
+        return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+    }
     const posts = await listPosts();
     return NextResponse.json({ posts });
 }
 
 export async function POST(req: NextRequest) {
+    if (!(await isAdminRequest(req))) {
+        return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+    }
     const body = await req.json();
 
   const slug = String(body.slug || "").trim();
     const locale = String(body.locale || "en").trim();
     const title = String(body.title || "").trim();
+
+    if (!isBlogLocale(locale)) {
+        return NextResponse.json(
+            { error: "Unsupported blog locale." },
+            { status: 400 }
+        );
+    }
 
   if (!slug || !title) {
         return NextResponse.json({ error: "Title and slug are required." }, { status: 400 });
@@ -50,6 +65,8 @@ export async function POST(req: NextRequest) {
     };
 
   await savePost(post);
+  revalidatePath(`/${locale}/guides/${slug}`);
+  revalidatePath(`/${locale}/guides`);
   revalidatePath("/sitemap.xml");
     return NextResponse.json({ post }, { status: 201 });
 }

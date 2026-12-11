@@ -1,0 +1,341 @@
+import type { BlogPost } from "./blogStore";
+import { blogSourceHash } from "./blogTranslationVersion";
+import { extractArticleFaqs, isBlogLocale, type BlogLocale } from "./blogLocaleTools";
+
+const LABELS: Record<BlogLocale, string> = {
+  en: "English", "en-gb": "British English", "en-au": "Australian English",
+  es: "Spanish", fr: "French", pt: "Portuguese (Portugal)",
+  sv: "Swedish", no: "Norwegian Bokmål",
+};
+
+const MODEL = "@cf/meta/llama-3.1-8b-instruct-fast";
+const CF_TIMEOUT_MS = 55_000;
+
+export class TranslationError extends Error {
+  constructor(message: string, readonly retryable = false) { super(message); this.name = "TranslationError"; }
+}
+
+async function inferOnce(input: string, locale: BlogLocale): Promise<string> {
+  const accountId = process.env.CLOUDFLARE_ACCOUNT_ID;
+  const token = process.env.CLOUDFLARE_API_TOKEN;
+
+  if (!accountId || !token) {
+    throw new TranslationError("Cloudflare credentials missing.");
+  }
+
+  // Regional English needs a separate localisation workflow.
+  // Never pass unchanged English off as a completed translation.
+  if (locale === "en-gb" || locale === "en-au") {
+    throw new TranslationError(
+      "Regional English localisation requires separate review."
+    );
+  }
+
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), CF_TIMEOUT_MS);
+
+  try {
+    const response = await fetch(
+      `https://api.cloudflare.com/client/v4/accounts/${encodeURIComponent(accountId)}/ai/run/@cf/meta/m2m100-1.2b`,
+      {
+        method: "POST",
+        headers: {
+          Authorization: `Bearer ${token}`,
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+          text: input,
+          source_lang: "en",
+          target_lang: locale
+        }),
+        signal: controller.signal,
+        cache: "no-store"
+      }
+    );
+
+    if (!response.ok) {
+      const errorData = await response.json().catch(() => null) as {
+        errors?: Array<{ code?: number; message?: string }>
+      } | null;
+
+      const details = (errorData?.errors || [])
+        .map(e => `${e.code ?? "unknown"}: ${e.message || "Unknown"}`)
+        .join("; ")
+        .slice(0, 250);
+
+      throw new TranslationError(
+        `Cloudflare translation HTTP ${response.status}: ${details}`,
+        [408, 429, 500, 502, 503, 504].includes(response.status)
+      );
+    }
+
+    const data = await response.json() as {
+      success?: boolean;
+      result?: { translated_text?: string };
+    };
+
+    const translated = data.result?.translated_text?.trim();
+
+    if (!data.success || !translated) {
+      throw new TranslationError("Translation model returned empty text.", true);
+    }
+
+    if (!input.includes("\n")) {
+      if (
+        translated.includes("\n") ||
+        translated.length > Math.max(120, input.length * 3) ||
+        translated.length < Math.max(1, input.length * 0.2)
+      ) {
+        throw new TranslationError(
+          `Short-field validation failed (input=${input.length}, output=${translated.length}).`,
+          true
+        );
+      }
+    }
+
+    return translated;
+  } catch (error) {
+    if (error instanceof TranslationError) throw error;
+    throw new TranslationError(
+      error instanceof Error ? error.message : "Translation failed.",
+      true
+    );
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+// Retry temporary Cloudflare failures with a short incremental delay.
+async function infer(input: string, locale: BlogLocale): Promise<string> {
+  let lastError: unknown;
+
+  for (let attempt = 0; attempt < 3; attempt++) {
+    try {
+      return await inferOnce(input, locale);
+    } catch (error) {
+      lastError = error;
+
+      if (
+        !(error instanceof TranslationError) ||
+        !error.retryable ||
+        attempt === 2
+      ) {
+        throw error;
+      }
+
+      await new Promise((resolve) =>
+        setTimeout(resolve, 1000 * (attempt + 1))
+      );
+    }
+  }
+
+  throw lastError;
+}
+
+// Links are not translated: validate that all destinations survive before publishing.
+function urls(text: string): string[] {
+  return [...text.matchAll(/!?\[[^\]]*\]\((https?:\/\/[^\s)]+)(?:\s+"[^"]*")?\)/g)].map((m) => m[1]);
+}
+function validateMarkdown(source: string, translated: string): void {
+  for (const url of urls(source)) {
+    if (!translated.includes(url)) throw new TranslationError(`Translation modified or lost a Markdown link: ${url}`, true);
+  }
+  // Ensure fenced code blocks remain exactly unchanged.
+  const codeBlocks = (value: string): string[] =>
+    [...value.matchAll(/^(?:```|~~~)[^\n]*\n[\s\S]*?^(?:```|~~~)\s*$/gm)]
+      .map((match) => match[0]);
+
+  if (JSON.stringify(codeBlocks(source)) !== JSON.stringify(codeBlocks(translated))) {
+    throw new TranslationError("Translation changed fenced code blocks.", true);
+  }
+
+  // Ensure Markdown image destinations remain unchanged.
+  const imageUrls = (value: string): string[] =>
+    [...value.matchAll(/!\[[^\]]*\]\(([^)\s]+)(?:\s+"[^"]*")?\)/g)]
+      .map((match) => match[1]);
+
+  if (JSON.stringify(imageUrls(source)) !== JSON.stringify(imageUrls(translated))) {
+    throw new TranslationError("Translation changed Markdown image URLs.", true);
+  }
+
+  const headingLevels = (value: string): number[] =>
+    [...value.matchAll(/^(#{1,6})\s/gm)].map((match) => match[1].length);
+
+  if (
+    JSON.stringify(headingLevels(source)) !==
+    JSON.stringify(headingLevels(translated))
+  ) {
+    throw new TranslationError(
+      `Markdown heading mismatch (expected=${JSON.stringify(headingLevels(source))}, received=${JSON.stringify(headingLevels(translated))}).`,
+      true
+    );
+  }
+}
+
+
+/**
+ * Translation models are not reliable at preserving raw URLs embedded in prose.
+ * Replace each Markdown link/image destination with a short opaque token before
+ * calling the model, then restore the original URL afterwards. Link text stays
+ * translatable while the destination URL is guaranteed to survive untouched.
+ */
+function protectMarkdownLinks(text: string): { safeText: string; restore: (translated: string) => string } {
+  const urlByToken: string[] = [];
+  const safeText = text.replace(
+    /(!?\[[^\]]*\]\()(https?:\/\/[^\s)]+)((?:\s+"[^"]*")?\))/g,
+    (_match, prefix, url, suffix) => {
+      const token = `LINK${urlByToken.length}TOKEN`;
+      urlByToken.push(url);
+      return `${prefix}${token}${suffix}`;
+    }
+  );
+
+  const restore = (translated: string): string => {
+    let result = translated;
+    urlByToken.forEach((url, index) => {
+      const token = `LINK${index}TOKEN`;
+      result = result.split(token).join(url);
+    });
+    return result;
+  };
+
+  return { safeText, restore };
+}
+
+/** Translate bounded paragraphs to limit output truncation on free-tier models. */
+async function translateMarkdown(content: string, locale: BlogLocale): Promise<string> {
+  const lines = content.match(/[^\n]*\n|[^\n]+$/g) ?? [];
+  const output: string[] = [];
+  let body = "";
+  let fenceChar = "";
+
+  // Translate prose in bounded chunks, preserving surrounding whitespace.
+  const flushBody = async () => {
+    if (!body) return;
+    const value = body;
+    body = "";
+
+    const blocks = value.split(/(\n[ \t]*\n)/);
+    const chunks: string[] = [];
+    let chunk = "";
+
+    for (const block of blocks) {
+      if (block.length > 5000) {
+        throw new TranslationError("A very long Markdown block must be split before translation.");
+      }
+      if (chunk && chunk.length + block.length > 1200) {
+        chunks.push(chunk);
+        chunk = "";
+      }
+      chunk += block;
+    }
+    if (chunk) chunks.push(chunk);
+
+    for (const section of chunks) {
+      if (!section.trim()) {
+        output.push(section);
+        continue;
+      }
+
+      const leading = section.match(/^\s*/)?.[0] ?? "";
+      const trailing = section.match(/\s*$/)?.[0] ?? "";
+      const core = section.slice(leading.length, section.length - trailing.length);
+
+      if (!core) {
+        output.push(section);
+        continue;
+      }
+
+      const { safeText, restore } = protectMarkdownLinks(core);
+      const rawResult = await infer(safeText, locale);
+      const result = restore(rawResult);
+      validateMarkdown(core, result);
+      output.push(leading + result + trailing);
+    }
+  };
+
+  for (const line of lines) {
+    const fence = /^[ \t]*(`{3,}|~{3,})/.exec(line);
+
+    if (fenceChar) {
+      output.push(line);
+      if (fence && fence[1][0] === fenceChar &&
+          /^[ \t]*(`{3,}|~{3,})[ \t]*\r?\n?$/.test(line)) {
+        fenceChar = "";
+      }
+      continue;
+    }
+
+    if (fence) {
+      await flushBody();
+      fenceChar = fence[1][0];
+      output.push(line);
+      continue;
+    }
+
+    const heading = /^(#{1,6})([ \t]+)([^\r\n]+)(\r?\n?)$/.exec(line);
+
+    if (heading) {
+      await flushBody();
+      const headingProtected = protectMarkdownLinks(heading[3]);
+      const rawTranslatedHeading = await infer(headingProtected.safeText, locale);
+      const translatedHeading = headingProtected.restore(rawTranslatedHeading);
+      validateMarkdown(heading[3], translatedHeading);
+      output.push(
+        heading[1] + heading[2] + translatedHeading + heading[4]
+      );
+    } else {
+      body += line;
+    }
+  }
+
+  await flushBody();
+  const result = output.join("");
+  validateMarkdown(content, result);
+  return result;
+}
+
+export async function translateBlogPost(source: BlogPost, locale: string): Promise<BlogPost> {
+  if (!isBlogLocale(locale) || locale === "en") throw new TranslationError("Invalid target translation locale.");
+  if (source.locale !== "en") throw new TranslationError("Automatic translations must originate from the English article.");
+
+  const translateField = async (name: string, value: string) => {
+    try {
+      return await infer(value, locale);
+    } catch (error) {
+      throw new TranslationError(
+        `${name}: ${error instanceof Error ? error.message : String(error)}`
+      );
+    }
+  };
+
+  const [title, excerpt, seoTitle, seoDescription, category, content] = await Promise.all([
+    translateField("title", source.title),
+    translateField("excerpt", source.excerpt),
+    translateField("seoTitle", source.seoTitle),
+    translateField("seoDescription", source.seoDescription),
+    translateField("category", source.category),
+    translateMarkdown(source.content, locale),
+  ]);
+  // Keep the Markdown FAQ section as the single source of truth.
+  const inlineFaqs = extractArticleFaqs(content);
+  const faqs = inlineFaqs.length ? inlineFaqs : await Promise.all((source.faqs || []).map(async ({q,a}) => ({
+    q: await infer(q, locale), a: await infer(a, locale),
+  })));
+  const image = source.featuredImage ? {
+    ...source.featuredImage,
+    alt: source.featuredImage.alt ? await infer(source.featuredImage.alt, locale) : "",
+    title: source.featuredImage.title ? await infer(source.featuredImage.title, locale) : "",
+    caption: source.featuredImage.caption ? await infer(source.featuredImage.caption, locale) : "",
+    description: source.featuredImage.description ? await infer(source.featuredImage.description, locale) : "",
+  } : null;
+
+  return { ...source, locale, title, excerpt, seoTitle, seoDescription, category, content,
+    featuredImage: image, faqs, updatedAt: new Date().toISOString(),
+    translationOrigin: "ai",
+    translationSourceUpdatedAt: source.updatedAt,
+    translationSourceHash: blogSourceHash(source),
+    // The route saves only after all translation fields are verified.
+    status: "published", publishedAt: source.publishedAt ?? new Date().toISOString(),
+  };
+}

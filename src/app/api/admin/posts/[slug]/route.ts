@@ -1,10 +1,22 @@
+import { isBlogLocale } from "@/app/lib/blogLocaleTools";
+import { isAdminRequest } from "@/app/lib/adminAuth";
 import { revalidatePath } from "next/cache";
 import { NextRequest, NextResponse } from "next/server";
 import { getPost, savePost, deletePost, type BlogPost } from "@/app/lib/blogStore";
 
 export async function GET(req: NextRequest, { params }: { params: Promise<{ slug: string }> }) {
+    if (!(await isAdminRequest(req))) {
+        return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+    }
     const { slug } = await params;
     const locale = req.nextUrl.searchParams.get("locale") || "en";
+
+    if (!isBlogLocale(locale)) {
+        return NextResponse.json(
+            { error: "Unsupported blog locale." },
+            { status: 400 }
+        );
+    }
     const post = await getPost(locale, slug);
     if (!post) {
           return NextResponse.json({ error: "Post not found." }, { status: 404 });
@@ -13,9 +25,19 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ slug
 }
 
 export async function PUT(req: NextRequest, { params }: { params: Promise<{ slug: string }> }) {
+    if (!(await isAdminRequest(req))) {
+        return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+    }
     const { slug } = await params;
     const body = await req.json();
     const locale = String(body.locale || "en");
+
+    if (!isBlogLocale(locale)) {
+        return NextResponse.json(
+            { error: "Unsupported blog locale." },
+            { status: 400 }
+        );
+    }
 
   const existing = await getPost(locale, slug);
     if (!existing) {
@@ -53,17 +75,34 @@ publishedAt:
   ),
 
 faqs: Array.isArray(body.faqs) ? body.faqs : existing.faqs,
+      translationOrigin: locale === "en" ? existing.translationOrigin : "manual",
+      translationSourceUpdatedAt: existing.translationSourceUpdatedAt,
+      translationSourceHash: existing.translationSourceHash,
     };
 
   await savePost(post);
+  revalidatePath(`/${locale}/guides/${slug}`);
+  revalidatePath(`/${locale}/guides`);
   revalidatePath("/sitemap.xml");
     return NextResponse.json({ post });
 }
 
 export async function DELETE(req: NextRequest, { params }: { params: Promise<{ slug: string }> }) {
+    if (!(await isAdminRequest(req))) {
+        return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+    }
     const { slug } = await params;
     const locale = req.nextUrl.searchParams.get("locale") || "en";
+
+    if (!isBlogLocale(locale)) {
+        return NextResponse.json(
+            { error: "Unsupported blog locale." },
+            { status: 400 }
+        );
+    }
     await deletePost(locale, slug);
+  revalidatePath(`/${locale}/guides/${slug}`);
+  revalidatePath(`/${locale}/guides`);
   revalidatePath("/sitemap.xml");
     return NextResponse.json({ ok: true });
 }
