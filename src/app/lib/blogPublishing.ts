@@ -66,7 +66,10 @@ export async function publishTranslations(source: BlogPost, targetLocales: reado
       }
     }
   };
-  await Promise.all([worker(), worker()]);
+    // Five workers lets all real-translation locales run in one wave instead of
+    // several sequential waves, which otherwise pushes total wall time past the
+    // CDN edge's ~100s proxy timeout (seen as an HTTP 524) for longer posts.
+    await Promise.all([worker(), worker(), worker(), worker(), worker()]);
   revalidatePath("/sitemap.xml");
   return BLOG_LOCALES.filter((locale) => targetLocales.includes(locale)).map((locale) =>
     outcomes.find((o) => o.locale === locale) ?? { locale, status: "failed" as const, message: "No result" }
