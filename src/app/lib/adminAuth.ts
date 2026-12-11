@@ -28,3 +28,15 @@ export async function verifySessionToken(token: string): Promise<{ username: str
           return null;
     }
 }
+
+
+/**
+ * Defense in depth for admin API routes.
+ * Proxy authentication remains enabled.
+ */
+export async function isAdminRequest(
+  req: import("next/server").NextRequest
+): Promise<boolean> {
+  const token = req.cookies.get(SESSION_COOKIE)?.value;
+  return Boolean(token && await verifySessionToken(token));
+}
