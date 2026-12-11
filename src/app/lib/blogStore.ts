@@ -30,6 +30,9 @@ export interface BlogPost {
       updatedAt: string;
       publishedAt?: string | null;
       faqs: BlogFaq[];
+      translationOrigin?: "ai" | "manual";
+      translationSourceUpdatedAt?: string;
+      translationSourceHash?: string;
 }
 
 const INDEX_KEY = "admin_blog_index";
