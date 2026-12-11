@@ -44,7 +44,7 @@ const postKey = (locale: string, slug: string) => `admin_blog_post:${locale}:${s
 // instance instead of reconnecting on every request.
 let clientPromise: Promise<RedisClientType> | null = null;
 
-function getClient(): Promise<RedisClientType> {
+export function getClient(): Promise<RedisClientType> {
       if (!clientPromise) {
               const url = process.env.KV_REDIS_URL || process.env.REDIS_URL;
               if (!url) {

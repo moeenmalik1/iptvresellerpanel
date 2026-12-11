@@ -174,6 +174,56 @@ function scoreColor(score: number): string {
 
 const emptyImage: BlogPostImage = { url: "", alt: "", title: "", caption: "", description: "" };
 
+type TranslationResult = {
+  locale: string;
+  status: "published" | "skipped" | "failed";
+  message?: string;
+};
+
+const TRANSLATE_POLL_INTERVAL_MS = 2500;
+const TRANSLATE_POLL_TIMEOUT_MS = 280_000; // stay under the route's 300s maxDuration
+
+/**
+ * Starts a translation run and polls for completion instead of holding one
+ * HTTP request open. A long post can take longer to translate than the CDN
+ * edge's ~100s proxy timeout, which used to surface as an HTTP 524 even
+ * though the server-side work finished and saved moments later.
+ */
+async function runTranslationJob(
+  displaySlug: string,
+  locales: string[]
+): Promise<TranslationResult[]> {
+  const startRes = await fetch(
+    `/api/admin/posts/${encodeURIComponent(displaySlug)}/translate`,
+    {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ locales }),
+    }
+  );
+  const startData = await startRes.json();
+  if (!startRes.ok) {
+    throw new Error(startData.error || "Translation request failed");
+  }
+
+  const deadline = Date.now() + TRANSLATE_POLL_TIMEOUT_MS;
+  while (Date.now() < deadline) {
+    await new Promise((resolve) => setTimeout(resolve, TRANSLATE_POLL_INTERVAL_MS));
+    const statusRes = await fetch(
+      `/api/admin/posts/${encodeURIComponent(displaySlug)}/translate`
+    );
+    const statusData = await statusRes.json();
+    if (!statusRes.ok) {
+      throw new Error(statusData.error || "Could not check translation status");
+    }
+    if (statusData.done) {
+      if (statusData.error) throw new Error(statusData.error);
+      return Array.isArray(statusData.results) ? statusData.results : [];
+    }
+  }
+  throw new Error("Translation is taking longer than expected; check back shortly.");
+}
+
 function PostEditor() {
 
     const router = useRouter();
@@ -191,6 +241,13 @@ function PostEditor() {
     const [saving, setSaving] = useState<"draft" | "published" | null>(null);
 
     const [error, setError] = useState("");
+    const [translating, setTranslating] = useState(false);
+    const [translationMessage, setTranslationMessage] = useState("");
+
+
+    // Remember when a new post has already been saved.
+    // Translation retries must update it, not create it again.
+    const newPostSavedRef = useRef(false);
 
     const [showPreview, setShowPreview] = useState(false);
     // Existing posts open in Markdown mode to protect custom callouts/code blocks.
@@ -400,6 +457,44 @@ function PostEditor() {
 
   });
 
+  const handleTranslateMissing = async () => {
+    if (translating || saving !== null || isNew || locale !== "en") return;
+
+    setTranslating(true);
+    setError("");
+    setTranslationMessage("");
+
+    try {
+      const results = await runTranslationJob(displaySlug, [
+        "en-gb", "en-au", "es", "fr", "pt", "sv", "no",
+      ]);
+
+      const published = results.filter(r => r.status === "published");
+      const skipped = results.filter(r => r.status === "skipped");
+      const failed = results.filter(r => r.status === "failed");
+
+      setTranslationMessage(
+        `Translations: ${published.length} published, ` +
+        `${skipped.length} preserved, ${failed.length} failed.`
+      );
+
+      if (failed.length || results.length !== 7) {
+        setError(
+          "Some translations still need attention: " +
+          failed.map(r => `${r.locale}: ${r.message || "Failed"}`).join(" | ") +
+          (results.length !== 7 ? " | Incomplete API response" : "")
+        );
+      }
+    } catch (error) {
+      setError(
+        "Translation failed: " +
+        (error instanceof Error ? error.message : "Unknown error")
+      );
+    } finally {
+      setTranslating(false);
+    }
+  };
+
   const handleSave = async (status: "draft" | "published") => {
 
         setError("");
@@ -418,7 +513,9 @@ function PostEditor() {
 
                 const payload = buildPayload(status);
 
-                const res = isNew
+                const creatingNewPost = isNew && !newPostSavedRef.current;
+
+                const res = creatingNewPost
 
                   ? await fetch("/api/admin/posts", {
 
@@ -430,7 +527,7 @@ function PostEditor() {
 
                   })
 
-                          : await fetch(`/api/admin/posts/${encodeURIComponent(params.slug)}`, {
+                          : await fetch(`/api/admin/posts/${encodeURIComponent(displaySlug)}`, {
 
                                         method: "PUT",
 
@@ -452,7 +549,45 @@ function PostEditor() {
 
                 }
 
-                router.push("/admin");
+                if (creatingNewPost) {
+                  newPostSavedRef.current = true;
+                }
+
+                // Publish translations through one authenticated API request.
+      // The server starts the run in the background and we poll for its
+      // result, so a slow post can't hold this request open past the CDN
+      // edge's proxy timeout.
+      if (status === "published" && locale === "en") {
+        try {
+          const results = await runTranslationJob(displaySlug, [
+            "en-gb", "en-au", "es", "fr", "pt", "sv", "no",
+          ]);
+
+          const failed = results.filter((result) => result.status === "failed");
+
+          if (failed.length || results.length !== 7) {
+            setError(
+              "English blog saved, but some translations need attention. " +
+              (failed.length
+                ? failed.map((result) =>
+                    `${result.locale}: ${result.message || "Failed"}`
+                  ).join(" | ")
+                : "Review translation results.")
+            );
+            setSaving(null);
+            return;
+          }
+        } catch (error) {
+          setError(
+            "English blog saved, but translation did not complete: " +
+            (error instanceof Error ? error.message : "Unknown error")
+          );
+          setSaving(null);
+          return;
+        }
+      }
+
+      router.push("/admin");
 
         } catch {
 
@@ -516,6 +651,14 @@ function PostEditor() {
 
                                                     </button>
 
+                                                    <button
+                                                      onClick={handleTranslateMissing}
+                                                      disabled={saving !== null || translating || isNew || locale !== "en"}
+                                                      style={ghostBtn}
+                                                    >
+                                                      {translating ? "Translating…" : "Translate Missing Languages"}
+                                                    </button>
+
                                                     <button onClick={() => handleSave("draft")} disabled={saving !== null} style={ghostBtn}>
 
                                                       {saving === "draft" ? "Saving…" : "Save Draft"}
@@ -531,6 +674,17 @@ function PostEditor() {
                                       </div>
 
                           </div>
+
+                  {translationMessage && (
+                    <div role="status" style={{
+                      padding: "0.85rem 1.1rem",
+                      borderRadius: 10,
+                      marginBottom: "1rem",
+                      border: "1px solid var(--border-color)"
+                    }}>
+                      {translationMessage}
+                    </div>
+                  )}
 
                   {error && (
 
