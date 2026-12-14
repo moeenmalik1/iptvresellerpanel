@@ -4,7 +4,7 @@ export const LION_DINO_LOCALIZED: Record<
   string,
   Record<string, Partial<PanelData>>
 > = {
-  "lion-ott-iptv-reseller-panel": {
+  "lion-iptv-reseller-panel-uk": {
     en: {
       tagline: "Lion OTT IPTV Reseller Panel — Credits & Beginner Setup",
       description:
@@ -469,7 +469,7 @@ export const LION_DINO_LOCALIZED: Record<
     }
   },
 
-  "dino-iptv-reseller-panel": {
+  "buy-dino-iptv-credits": {
     en: {
       tagline: "Dino IPTV Reseller Panel — Wholesale Credits & Management",
       description:

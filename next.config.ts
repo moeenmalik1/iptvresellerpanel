@@ -89,14 +89,116 @@ const nextConfig: NextConfig = {
       // 5G Live IPTV permanent SEO URL migration
       {
         source: `/:locale(${locales})/5g-live-iptv-reseller-panel`,
-        destination: "/:locale/5g-live-iptv-reseller-panel-credits",
+        destination: "/:locale/5g-live-iptv-reseller-panel-uk",
         permanent: true,
       },
 
       // GEO IPTV permanent URL migration (all 8 locales)
       {
         source: `/:locale(${locales})/geo-iptv-reseller-panel`,
-        destination: "/:locale/geo-iptv-reseller-panel-credits",
+        destination: "/:locale/geo-iptv-reseller-dashboard",
+        permanent: true,
+      },
+
+      // Slug restructure for SEO (20 panels)
+      {
+        source: `/:locale(${locales})/strong-4k-reseller-panel-credits`,
+        destination: "/:locale/strong-4k-iptv-reseller-credits",
+        permanent: true,
+      },
+      {
+        source: `/:locale(${locales})/strong-8k-iptv-reseller-panel`,
+        destination: "/:locale/strong-8k-iptv-panel-reseller",
+        permanent: true,
+      },
+      {
+        source: `/:locale(${locales})/4k-ott-iptv-reseller-panel`,
+        destination: "/:locale/4k-ott-iptv-reseller-subscription",
+        permanent: true,
+      },
+      {
+        source: `/:locale(${locales})/lion-ott-iptv-reseller-panel`,
+        destination: "/:locale/lion-iptv-reseller-panel-uk",
+        permanent: true,
+      },
+      {
+        source: `/:locale(${locales})/ultra-8k-ott-iptv-reseller-panel`,
+        destination: "/:locale/cheap-ultra-8k-iptv-reseller-panel",
+        permanent: true,
+      },
+      {
+        source: `/:locale(${locales})/dino-iptv-reseller-panel`,
+        destination: "/:locale/buy-dino-iptv-credits",
+        permanent: true,
+      },
+      {
+        source: `/:locale(${locales})/trex-ott-iptv-reseller-panel`,
+        destination: "/:locale/best-trex-iptv-reseller-panel",
+        permanent: true,
+      },
+      {
+        source: `/:locale(${locales})/mega-ott-iptv-reseller-panel`,
+        destination: "/:locale/mega-uk-iptv-reseller",
+        permanent: true,
+      },
+      {
+        source: `/:locale(${locales})/extra-ott-iptv-reseller-panel`,
+        destination: "/:locale/extra-ott-iptv-credits-reseller",
+        permanent: true,
+      },
+      {
+        source: `/:locale(${locales})/max-ott-iptv-reseller-panel`,
+        destination: "/:locale/max-ott-iptv-reseller-dashboard",
+        permanent: true,
+      },
+      {
+        source: `/:locale(${locales})/zen-4k-iptv-reseller-panel`,
+        destination: "/:locale/zen-4k-iptv-panel-reseller",
+        permanent: true,
+      },
+      {
+        source: `/:locale(${locales})/nexon-reseller-panel-credits`,
+        destination: "/:locale/nexon-iptv-reseller-panel-uk",
+        permanent: true,
+      },
+      {
+        source: `/:locale(${locales})/gtv-reseller-panel-credits`,
+        destination: "/:locale/gtv-iptv-reseller-credits",
+        permanent: true,
+      },
+      {
+        source: `/:locale(${locales})/crystal-ott-iptv-reseller-panel`,
+        destination: "/:locale/crystal-uk-iptv-reseller",
+        permanent: true,
+      },
+      {
+        source: `/:locale(${locales})/starshare-iptv-reseller-panel`,
+        destination: "/:locale/cheap-starshare-iptv-reseller-panel",
+        permanent: true,
+      },
+      {
+        source: `/:locale(${locales})/tiger-ott-iptv-reseller-panel`,
+        destination: "/:locale/tiger-iptv-reseller-subscription",
+        permanent: true,
+      },
+      {
+        source: `/:locale(${locales})/opplex-reseller-panel-credits`,
+        destination: "/:locale/opplex-iptv-credits-reseller",
+        permanent: true,
+      },
+      {
+        source: `/:locale(${locales})/geo-iptv-reseller-panel-credits`,
+        destination: "/:locale/geo-iptv-reseller-dashboard",
+        permanent: true,
+      },
+      {
+        source: `/:locale(${locales})/5g-live-iptv-reseller-panel-credits`,
+        destination: "/:locale/5g-live-iptv-reseller-panel-uk",
+        permanent: true,
+      },
+      {
+        source: `/:locale(${locales})/magnum-golden-ott-reseller-panel-credits`,
+        destination: "/:locale/buy-magnum-golden-iptv-credits",
         permanent: true,
       },
 

@@ -9,20 +9,20 @@ export default function PopularPanelsSection() {
 
   // Slugs corresponding to each item to render their respective logos
   const slugs = [
-    "geo-iptv-reseller-panel-credits",
-    "dino-iptv-reseller-panel",
-    "trex-ott-iptv-reseller-panel",
-    "strong-4k-reseller-panel-credits",
-    "lion-ott-iptv-reseller-panel"
+    "geo-iptv-reseller-dashboard",
+    "buy-dino-iptv-credits",
+    "best-trex-iptv-reseller-panel",
+    "strong-4k-iptv-reseller-credits",
+    "lion-iptv-reseller-panel-uk"
   ];
 
   // Links corresponding to each panel page
   const links = [
-    `/${locale}/geo-iptv-reseller-panel-credits`,
-    `/${locale}/dino-iptv-reseller-panel`,
-    `/${locale}/trex-ott-iptv-reseller-panel`,
-    `/${locale}/strong-4k-reseller-panel-credits`,
-    `/${locale}/lion-ott-iptv-reseller-panel`
+    `/${locale}/geo-iptv-reseller-dashboard`,
+    `/${locale}/buy-dino-iptv-credits`,
+    `/${locale}/best-trex-iptv-reseller-panel`,
+    `/${locale}/strong-4k-iptv-reseller-credits`,
+    `/${locale}/lion-iptv-reseller-panel-uk`
   ];
 
   // Specific accent colors for each card

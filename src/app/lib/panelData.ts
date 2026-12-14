@@ -78,11 +78,11 @@ export const ALL_PANELS: PanelData[] = [
       },
 
     ],
-    relatedSlugs: ["strong-4k-reseller-panel-credits", "lion-ott-iptv-reseller-panel", "mega-ott-iptv-reseller-panel", "nexon-reseller-panel-credits"],
+    relatedSlugs: ["strong-4k-iptv-reseller-credits", "lion-iptv-reseller-panel-uk", "mega-uk-iptv-reseller", "nexon-iptv-reseller-panel-uk"],
   },
   {
     name: "Strong 4K",
-    slug: "strong-4k-reseller-panel-credits",
+    slug: "strong-4k-iptv-reseller-credits",
     tagline: "Strong 4K Reseller Panel — A Lower-Commitment Entry Point for Testing the Reseller Market",
     description: "Strong 4K is positioned for resellers who want to test demand before committing to a large credit order — smaller starter packages, a simple dashboard, and 4K streaming without the premium-tier price tag.",
     longDescription: "Strong 4K suits someone who isn't yet sure how many customers they can realistically sign up — rather than locking into a large wholesale commitment on day one, it's worth asking the provider about smaller starter credit packages here specifically, since not every panel offers them. Because the margin per customer on entry-tier packages is thinner than on premium panels, resellers usually treat Strong 4K as a volume play: competitive customer pricing, a straightforward sign-up flow, and a dashboard simple enough that a one-person reseller operation can manage renewals without dedicated support staff.",
@@ -133,11 +133,11 @@ export const ALL_PANELS: PanelData[] = [
       },
 
     ],
-    relatedSlugs: ["strong-8k-iptv-reseller-panel", "b1g-iptv-reseller-panel", "ultra-8k-ott-iptv-reseller-panel", "nexon-reseller-panel-credits"],
+    relatedSlugs: ["strong-8k-iptv-panel-reseller", "b1g-iptv-reseller-panel", "cheap-ultra-8k-iptv-reseller-panel", "nexon-iptv-reseller-panel-uk"],
   },
   {
     name: "Strong 8K",
-    slug: "strong-8k-iptv-reseller-panel",
+    slug: "strong-8k-iptv-panel-reseller",
     tagline: "Strong 8K Reseller Panel — For Resellers Whose Customers Notice Picture Quality",
     description: "Strong 8K sits a step above the standard 4K tier for customers watching on large screens or projectors where compression artefacts are easier to spot — worth the higher credit cost only if your customer base actually cares.",
     longDescription: "The jump from 4K to an 8K-labelled tier matters most to a specific kind of customer: large-screen or projector setups, home-theatre enthusiasts, and anyone who has already complained about picture quality on a lower tier elsewhere. Before buying in, it's worth asking the provider exactly what the 8K label refers to — source resolution, bitrate, or encoding — since the terminology isn't standardised across IPTV panels the way it is in broadcast. For resellers with a customer base that doesn't distinguish between HD and 4K in practice, the lower-cost standard tier panels will usually be the better margin choice; Strong 8K earns its keep with customers who do notice and will pay for it.",
@@ -188,11 +188,11 @@ export const ALL_PANELS: PanelData[] = [
       },
 
     ],
-    relatedSlugs: ["strong-4k-reseller-panel-credits", "ultra-8k-ott-iptv-reseller-panel", "b1g-iptv-reseller-panel", "infinity-premium-iptv-reseller-panel"],
+    relatedSlugs: ["strong-4k-iptv-reseller-credits", "cheap-ultra-8k-iptv-reseller-panel", "b1g-iptv-reseller-panel", "infinity-premium-iptv-reseller-panel"],
   },
   {
     name: "4K OTT",
-    slug: "4k-ott-iptv-reseller-panel",
+    slug: "4k-ott-iptv-reseller-subscription",
     tagline: "4K OTT Reseller Panel — Mainstream Mid-Tier Option With Broad Channel and VOD Coverage",
     description: "4K OTT sits in the middle of the lineup: wider content coverage than the entry-tier panels, without the premium-tier price point — a reasonable default for resellers who want one solid mid-market option.",
     longDescription: "4K OTT is built for resellers who don't want to specialise around one customer type — it isn't the cheapest entry point, and it isn't positioned as the premium flagship either, which makes it a sensible panel to lead with when you're quoting a new customer and don't yet know their specific viewing habits. Because it sits in the middle of the lineup, it's also the panel most resellers compare other options against: before adding a sports-focused panel like Lion OTT, or a premium one like Magnum Golden, it's worth benchmarking the content overlap against 4K OTT to avoid paying for duplicate coverage across two panels.",
@@ -243,11 +243,11 @@ export const ALL_PANELS: PanelData[] = [
       },
 
     ],
-    relatedSlugs: ["lion-ott-iptv-reseller-panel", "b1g-iptv-reseller-panel", "extra-ott-iptv-reseller-panel", "max-ott-iptv-reseller-panel"],
+    relatedSlugs: ["lion-iptv-reseller-panel-uk", "b1g-iptv-reseller-panel", "extra-ott-iptv-credits-reseller", "max-ott-iptv-reseller-dashboard"],
   },
   {
     name: "Lion OTT",
-    slug: "lion-ott-iptv-reseller-panel",
+    slug: "lion-iptv-reseller-panel-uk",
     tagline: "Lion OTT Reseller Panel — Built Around Live Sports and Event Calendars",
     description: "Lion OTT is the panel to reach for when your customers follow football, cricket or boxing on a schedule — positioned around live sports and event coverage rather than general entertainment.",
     longDescription: "Resellers whose customer base is built around sports fandoms — football leagues, cricket series, major boxing or combat-sports events — tend to get asked the same question repeatedly: \"will it have the match on?\" Lion OTT is positioned to answer that, with a channel lineup weighted toward live sports coverage rather than spreading evenly across general entertainment and VOD. Because sports-fan customers churn harder around season gaps and are more price-sensitive during off-season months, it's worth asking the provider about seasonal credit packages or renewal flexibility specifically for this panel, rather than assuming the same 12-month renewal pattern that works for general-entertainment panels like B1G.",
@@ -298,11 +298,11 @@ export const ALL_PANELS: PanelData[] = [
       },
 
     ],
-    relatedSlugs: ["4k-ott-iptv-reseller-panel", "crystal-ott-iptv-reseller-panel", "b1g-iptv-reseller-panel", "dino-iptv-reseller-panel"],
+    relatedSlugs: ["4k-ott-iptv-reseller-subscription", "crystal-uk-iptv-reseller", "b1g-iptv-reseller-panel", "buy-dino-iptv-credits"],
   },
   {
     name: "Ultra 8K OTT",
-    slug: "ultra-8k-ott-iptv-reseller-panel",
+    slug: "cheap-ultra-8k-iptv-reseller-panel",
     tagline: "Ultra 8K OTT Reseller Panel — Top-of-Range Option for Enthusiast and Home-Theatre Customers",
     description: "Ultra 8K OTT sits at the top of the lineup — the panel to offer home-theatre enthusiasts and quality-focused customers who've already outgrown standard and mid-tier streaming, at a price point to match.",
     longDescription: "At the top of the lineup, Ultra 8K OTT is a narrower-margin, narrower-audience panel than B1G or 4K OTT — it isn't meant to be quoted to every customer, it's meant to be quoted to the specific minority who've already asked about picture quality, own large-screen or projector setups, or have complained about a lower tier elsewhere. Because premium-tier credits typically cost more per subscription, the maths only works if you're selling to customers willing to pay a premium renewal price; reselling it at entry-tier pricing erodes margin fast. Worth running the numbers against your actual customer base before committing to a large Ultra 8K credit order.",
@@ -353,11 +353,11 @@ export const ALL_PANELS: PanelData[] = [
       },
 
     ],
-    relatedSlugs: ["strong-8k-iptv-reseller-panel", "strong-4k-reseller-panel-credits", "infinity-premium-iptv-reseller-panel", "nexon-reseller-panel-credits"],
+    relatedSlugs: ["strong-8k-iptv-panel-reseller", "strong-4k-iptv-reseller-credits", "infinity-premium-iptv-reseller-panel", "nexon-iptv-reseller-panel-uk"],
   },
   {
     name: "Dino IPTV",
-    slug: "dino-iptv-reseller-panel",
+    slug: "buy-dino-iptv-credits",
     tagline: "Dino IPTV Reseller Panel — Positioned Around Reliability for Multi-Device Households",
     description: "Dino IPTV is pitched at resellers whose priority is fewer support tickets — a panel built around connection stability and broad device compatibility rather than chasing the newest streaming-quality label.",
     longDescription: "A meaningful share of reseller support time goes to the same handful of complaints: a device that won't reconnect after a router reboot, a customer who can't remember how to re-enter their MAG code, a stream that drops mid-match. Dino IPTV is positioned around minimising exactly that — broad compatibility across Xtream Codes, M3U and MAG-style setups, and a dashboard built so a reseller can diagnose a customer's connection issue without escalating to the provider every time. For a reseller juggling a growing customer base without dedicated support staff, the panel that generates fewer tickets is often worth more than the one with the flashiest quality badge.",
@@ -408,11 +408,11 @@ export const ALL_PANELS: PanelData[] = [
       },
 
     ],
-    relatedSlugs: ["lion-ott-iptv-reseller-panel", "b1g-iptv-reseller-panel", "trex-ott-iptv-reseller-panel", "zen-4k-iptv-reseller-panel"],
+    relatedSlugs: ["lion-iptv-reseller-panel-uk", "b1g-iptv-reseller-panel", "best-trex-iptv-reseller-panel", "zen-4k-iptv-panel-reseller"],
   },
   {
     name: "T-Rex OTT",
-    slug: "trex-ott-iptv-reseller-panel",
+    slug: "best-trex-iptv-reseller-panel",
     tagline: "T-Rex OTT Reseller Panel — Built for Bulk Credit Orders and Larger Reseller Operations",
     description: "T-Rex OTT is aimed at resellers who've outgrown small-batch credit purchases — bulk order tiers, sub-reseller account structures, and a dashboard built to manage a larger customer book without manual spreadsheets.",
     longDescription: "Once a reseller passes a few dozen active customers, the admin overhead of managing renewals, credit balances and sub-accounts by hand stops scaling. T-Rex OTT is built around that growth point: larger bulk-credit packages with better per-unit pricing, and dashboard tools aimed at operations managing many customers or multiple sub-reseller accounts rather than a single person's handful of clients. It isn't the panel to start with on day one — the bulk pricing tiers only make sense once order volume justifies them — but it's worth moving to once a smaller panel's starter packages start feeling limiting.",
@@ -463,11 +463,11 @@ export const ALL_PANELS: PanelData[] = [
       },
 
     ],
-    relatedSlugs: ["dino-iptv-reseller-panel", "mega-ott-iptv-reseller-panel", "extra-ott-iptv-reseller-panel", "b1g-iptv-reseller-panel"],
+    relatedSlugs: ["buy-dino-iptv-credits", "mega-uk-iptv-reseller", "extra-ott-iptv-credits-reseller", "b1g-iptv-reseller-panel"],
   },
   {
     name: "Mega OTT",
-    slug: "mega-ott-iptv-reseller-panel",
+    slug: "mega-uk-iptv-reseller",
     tagline: "Mega OTT Reseller Panel — One Subscription Covering Channels and a Large VOD Library",
     description: "Mega OTT is positioned as a single-subscription answer for customers who want live channels and a deep on-demand library without juggling separate services — a broad bundle rather than a specialised one.",
     longDescription: "Some customers don't want to think about which panel covers sport, which covers movies, and which covers kids' content — they want one subscription that covers most of it. Mega OTT is built around that bundled positioning: a wide channel spread paired with a large VOD catalogue, sold as a single combined package rather than requiring the customer (or the reseller) to stitch together coverage from multiple specialised panels. The trade-off is that bundled panels are rarely best-in-class at any one thing — a dedicated sports panel will usually beat Mega OTT on live-sports depth, and a premium panel will usually beat it on streaming quality — so it's best positioned to customers who value simplicity over specialisation.",
@@ -518,11 +518,11 @@ export const ALL_PANELS: PanelData[] = [
       },
 
     ],
-    relatedSlugs: ["extra-ott-iptv-reseller-panel", "max-ott-iptv-reseller-panel", "trex-ott-iptv-reseller-panel", "nexon-reseller-panel-credits"],
+    relatedSlugs: ["extra-ott-iptv-credits-reseller", "max-ott-iptv-reseller-dashboard", "best-trex-iptv-reseller-panel", "nexon-iptv-reseller-panel-uk"],
   },
   {
     name: "Extra OTT",
-    slug: "extra-ott-iptv-reseller-panel",
+    slug: "extra-ott-iptv-credits-reseller",
     tagline: "Extra OTT Reseller Panel — A Second Supplier for Redundancy and Overflow Capacity",
     description: "Extra OTT is designed to be a reseller's second panel — separate infrastructure to fall back on when a primary supplier has an outage, or extra capacity when demand outgrows a single panel's packages.",
     longDescription: "Running a reseller business on a single IPTV panel means a single point of failure — if that provider has server trouble or a billing dispute freezes your account, every customer notices at once. Extra OTT is positioned as the panel resellers add specifically for redundancy: genuinely separate infrastructure from a primary supplier, so an outage on one doesn't take down both. It also works as overflow capacity — if a primary panel's bulk tier runs out mid-month or a specific content gap needs filling, Extra OTT can plug it without renegotiating a larger contract on the main panel. Before relying on it as a true backup, confirm with the provider that it genuinely runs on independent infrastructure rather than being a rebranded tier of the same backend.",
@@ -573,11 +573,11 @@ export const ALL_PANELS: PanelData[] = [
       },
 
     ],
-    relatedSlugs: ["max-ott-iptv-reseller-panel", "mega-ott-iptv-reseller-panel", "4k-ott-iptv-reseller-panel", "trex-ott-iptv-reseller-panel"],
+    relatedSlugs: ["max-ott-iptv-reseller-dashboard", "mega-uk-iptv-reseller", "4k-ott-iptv-reseller-subscription", "best-trex-iptv-reseller-panel"],
   },
   {
     name: "Max OTT",
-    slug: "max-ott-iptv-reseller-panel",
+    slug: "max-ott-iptv-reseller-dashboard",
     tagline: "Max OTT Reseller Panel — Built Around Multiple Simultaneous Connections per Account",
     description: "Max OTT is positioned for customers who need several devices streaming from one account at the same time — shared households, families with multiple TVs, or small offices — rather than a single-screen setup.",
     longDescription: "A single-connection account is fine for one person watching one screen, but it breaks down fast for a shared household: one family member watching live sport in the lounge while another streams a VOD title in a bedroom will hit a connection limit on most standard-tier panels. Max OTT is built around that specific problem — higher simultaneous-connection allowances per credit, aimed at resellers whose customer base includes families, shared flats or small offices rather than single-occupant households. It's worth confirming the exact connection-limit figure with the provider rather than assuming “max” means unlimited — there's almost always a cap, just a higher one than standard tiers.",
@@ -628,11 +628,11 @@ export const ALL_PANELS: PanelData[] = [
       },
 
     ],
-    relatedSlugs: ["extra-ott-iptv-reseller-panel", "mega-ott-iptv-reseller-panel", "nexon-reseller-panel-credits", "strong-4k-reseller-panel-credits"],
+    relatedSlugs: ["extra-ott-iptv-credits-reseller", "mega-uk-iptv-reseller", "nexon-iptv-reseller-panel-uk", "strong-4k-iptv-reseller-credits"],
   },
   {
     name: "Zen 4K",
-    slug: "zen-4k-iptv-reseller-panel",
+    slug: "zen-4k-iptv-panel-reseller",
     tagline: "Zen 4K Reseller Panel — A Low-Maintenance Panel for Resellers Who Want Minimal Admin",
     description: "Zen 4K is pitched at resellers who want to spend less time in the dashboard — simplified account management, fewer configuration options to get wrong, and 4K streaming without a steep learning curve.",
     longDescription: "Not every reseller wants to become an expert in reseller-panel administration — some just want to sell a subscription, renew it when it's due, and move on with their day. Zen 4K is positioned around that: a deliberately simplified dashboard with fewer configuration screens than panels aimed at larger operations, which reduces the chance of a reseller misconfiguring a customer account but also means less granular control for anyone who eventually wants deeper reporting or sub-reseller structures. It's a sensible panel for a side-income reseller managing a modest customer list, and less suited to someone planning to scale into a larger operation — at which point a panel like T-Rex OTT, built for volume, becomes the better fit.",
@@ -683,11 +683,11 @@ export const ALL_PANELS: PanelData[] = [
       },
 
     ],
-    relatedSlugs: ["lion-ott-iptv-reseller-panel", "dino-iptv-reseller-panel", "crystal-ott-iptv-reseller-panel", "4k-ott-iptv-reseller-panel"],
+    relatedSlugs: ["lion-iptv-reseller-panel-uk", "buy-dino-iptv-credits", "crystal-uk-iptv-reseller", "4k-ott-iptv-reseller-subscription"],
   },
   {
     name: "Nexon",
-    slug: "nexon-reseller-panel-credits",
+    slug: "nexon-iptv-reseller-panel-uk",
     tagline: "Nexon Reseller Panel — Built Around Clearer Dashboard Reporting and Usage Visibility",
     description: "Nexon is for resellers who want to actually see what's happening in their business — clearer per-customer usage reporting and renewal visibility than a bare-bones credit dashboard typically offers.",
     longDescription: "A lot of reseller-panel dashboards tell you a customer's expiry date and not much else. Nexon is positioned around giving resellers more visibility into their own operation — renewal patterns, credit consumption trends, and per-customer activity, aimed at resellers who want to make decisions (when to reorder credits, which customers are at risk of churning) based on actual data rather than guesswork. It won't matter much to a reseller with five customers tracked in their head, but it starts paying off once the customer book is large enough that patterns aren't obvious from memory alone.",
@@ -738,7 +738,7 @@ export const ALL_PANELS: PanelData[] = [
       },
 
     ],
-    relatedSlugs: ["strong-4k-reseller-panel-credits", "max-ott-iptv-reseller-panel", "mega-ott-iptv-reseller-panel", "infinity-premium-iptv-reseller-panel"],
+    relatedSlugs: ["strong-4k-iptv-reseller-credits", "max-ott-iptv-reseller-dashboard", "mega-uk-iptv-reseller", "infinity-premium-iptv-reseller-panel"],
   },
   {
     name: "Infinity Premium",
@@ -793,11 +793,11 @@ export const ALL_PANELS: PanelData[] = [
       },
 
     ],
-    relatedSlugs: ["nexon-reseller-panel-credits", "strong-4k-reseller-panel-credits", "ultra-8k-ott-iptv-reseller-panel", "max-ott-iptv-reseller-panel"],
+    relatedSlugs: ["nexon-iptv-reseller-panel-uk", "strong-4k-iptv-reseller-credits", "cheap-ultra-8k-iptv-reseller-panel", "max-ott-iptv-reseller-dashboard"],
   },
   {
     name: "GTV",
-    slug: "gtv-reseller-panel-credits",
+    slug: "gtv-iptv-reseller-credits",
     tagline: "GTV Reseller Panel — Positioned Around International and Multi-Region Channel Coverage",
     description: "GTV leans toward broad international channel coverage — a reasonable fit for resellers serving diaspora communities or customers who want channels from more than one country on a single account.",
     longDescription: "A customer who grew up watching channels from one country and now lives in another is a common IPTV reseller use case, and it's one that general-entertainment panels don't always serve well if their channel lineup is weighted toward a single region. GTV is positioned around wider international and multi-region coverage, making it a sensible option for resellers whose customer base includes diaspora communities or households wanting channels from more than one country on a single subscription. Regional channel availability shifts over time as broadcast rights change, so it's worth getting a current, region-specific channel list from the provider before promising a customer a particular country's lineup.",
@@ -848,11 +848,11 @@ export const ALL_PANELS: PanelData[] = [
       },
 
     ],
-    relatedSlugs: ["opplex-reseller-panel-credits", "geo-iptv-reseller-panel-credits", "lion-ott-iptv-reseller-panel", "4k-ott-iptv-reseller-panel"],
+    relatedSlugs: ["opplex-iptv-credits-reseller", "geo-iptv-reseller-dashboard", "lion-iptv-reseller-panel-uk", "4k-ott-iptv-reseller-subscription"],
   },
   {
     name: "Crystal OTT",
-    slug: "crystal-ott-iptv-reseller-panel",
+    slug: "crystal-uk-iptv-reseller",
     tagline: "Crystal OTT Reseller Panel — Positioned Around Streaming Clarity and Reduced Buffering",
     description: "Crystal OTT leads with picture clarity and stream stability as its selling point — aimed at resellers whose customers have specifically complained about buffering or compression elsewhere.",
     longDescription: "“Clarity” is a vague word until it's tied to a specific customer complaint — and the most common one in IPTV reselling is buffering or visible compression during busy viewing periods (weekend evenings, big live events). Crystal OTT is positioned around addressing that directly, which makes it a strong, specific pitch to customers who've already had a bad experience elsewhere rather than a blind upsell to a satisfied customer. As with any quality claim in this space, it's worth asking the provider what's actually different about their encoding or server setup rather than taking the name at face value, and setting the right bandwidth expectations with the customer before they sign up.",
@@ -903,11 +903,11 @@ export const ALL_PANELS: PanelData[] = [
       },
 
     ],
-    relatedSlugs: ["nexon-reseller-panel-credits", "lion-ott-iptv-reseller-panel", "zen-4k-iptv-reseller-panel", "strong-4k-reseller-panel-credits"],
+    relatedSlugs: ["nexon-iptv-reseller-panel-uk", "lion-iptv-reseller-panel-uk", "zen-4k-iptv-panel-reseller", "strong-4k-iptv-reseller-credits"],
   },
   {
     name: "Star Share",
-    slug: "starshare-iptv-reseller-panel",
+    slug: "cheap-starshare-iptv-reseller-panel",
     tagline: "Star Share Reseller Panel — Built With Sub-Reseller and White-Label Structures in Mind",
     description: "Star Share is aimed at resellers who want to build their own downstream network — sub-reseller account tools and a structure designed for reselling the reselling, not just selling direct to customers.",
     longDescription: "Some resellers want to stay small and sell directly to end customers; others want to build a layer of sub-resellers underneath them and earn from that structure instead. Star Share is positioned for the second group — account tools built around sub-reseller hierarchies, credit distribution down a chain, and (depending on the provider) white-label options so a sub-reseller's customers don't necessarily see the panel's original branding. This is a more involved business model than direct reselling, with its own risks (a sub-reseller's non-payment or customer disputes becoming your problem), so it's worth understanding the provider's sub-reseller terms thoroughly before building a network on top of it.",
@@ -958,11 +958,11 @@ export const ALL_PANELS: PanelData[] = [
       },
 
     ],
-    relatedSlugs: ["tiger-ott-iptv-reseller-panel", "geo-iptv-reseller-panel-credits", "gtv-reseller-panel-credits", "opplex-reseller-panel-credits"],
+    relatedSlugs: ["tiger-iptv-reseller-subscription", "geo-iptv-reseller-dashboard", "gtv-iptv-reseller-credits", "opplex-iptv-credits-reseller"],
   },
   {
     name: "Tiger OTT",
-    slug: "tiger-ott-iptv-reseller-panel",
+    slug: "tiger-iptv-reseller-subscription",
     tagline: "Tiger OTT Reseller Panel — Positioned Around Fast Activation and Same-Day Onboarding",
     description: "Tiger OTT leads with activation speed — useful when a customer wants to start watching the same day they pay, rather than waiting on a manual setup process.",
     longDescription: "Speed to first stream matters more than people expect in IPTV reselling — a customer who pays and then waits a day for activation is a customer who has time to have second thoughts, or to ask for a refund before ever using the service. Tiger OTT is positioned around minimising that gap, with an activation process built to be fast enough for same-day (ideally same-hour) onboarding. This matters most for impulse or walk-up sales — word-of-mouth referrals, social-media enquiries — where a slow setup process is the main thing standing between interest and a completed sale.",
@@ -1013,11 +1013,11 @@ export const ALL_PANELS: PanelData[] = [
       },
 
     ],
-    relatedSlugs: ["starshare-iptv-reseller-panel", "trex-ott-iptv-reseller-panel", "dino-iptv-reseller-panel", "opplex-reseller-panel-credits"],
+    relatedSlugs: ["cheap-starshare-iptv-reseller-panel", "best-trex-iptv-reseller-panel", "buy-dino-iptv-credits", "opplex-iptv-credits-reseller"],
   },
   {
     name: "Opplex",
-    slug: "opplex-reseller-panel-credits",
+    slug: "opplex-iptv-credits-reseller",
     tagline: "Opplex Reseller Panel — Positioned Around Flexible, Mix-and-Match Package Options",
     description: "Opplex is built for resellers who don't want a one-size-fits-all bundle — more flexible package combinations, so different customers can get different content mixes without forcing everyone onto the same plan.",
     longDescription: "Not every customer wants the same bundle — one wants sport and nothing else, another wants a large VOD library and barely watches live TV, a third wants international channels specifically. Opplex is positioned around giving resellers the flexibility to mix and match rather than selling a single fixed package to everyone. This flexibility is genuinely useful for a reseller with a varied customer base, but it also adds complexity: more package combinations means more for a reseller to explain clearly and more room for a customer to be confused about what they're actually paying for, so clear, written package descriptions matter more here than on a simpler fixed-bundle panel.",
@@ -1068,11 +1068,11 @@ export const ALL_PANELS: PanelData[] = [
       },
 
     ],
-    relatedSlugs: ["gtv-reseller-panel-credits", "geo-iptv-reseller-panel-credits", "starshare-iptv-reseller-panel", "lion-ott-iptv-reseller-panel"],
+    relatedSlugs: ["gtv-iptv-reseller-credits", "geo-iptv-reseller-dashboard", "cheap-starshare-iptv-reseller-panel", "lion-iptv-reseller-panel-uk"],
   },
   {
     name: "GEO IPTV",
-    slug: "geo-iptv-reseller-panel-credits",
+    slug: "geo-iptv-reseller-dashboard",
     tagline: "GEO IPTV Reseller Panel — Positioned Around Region-Specific Local Channel Coverage",
     description: "GEO IPTV focuses on a specific country or region's local broadcast channels — a fit for customers tied to one country's programming rather than broad international spread.",
     longDescription: "Where GTV is positioned around covering many regions on one account, GEO IPTV takes the opposite approach — depth in a specific country or region's local channels, aimed at customers who are specifically loyal to one country's broadcasters (local news, regional sport, domestic entertainment) rather than wanting international breadth. This matters for resellers with a geographically concentrated customer base — a community tied to one specific country's programming is usually better served by a panel built around that depth than a broader multi-region panel that spreads thinner across everywhere. Confirm with the provider exactly which region's channels GEO IPTV currently covers, since “GEO” by itself doesn't specify which geography.",
@@ -1123,11 +1123,11 @@ export const ALL_PANELS: PanelData[] = [
       },
 
     ],
-    relatedSlugs: ["starshare-iptv-reseller-panel", "opplex-reseller-panel-credits", "gtv-reseller-panel-credits", "5g-live-iptv-reseller-panel-credits"],
+    relatedSlugs: ["cheap-starshare-iptv-reseller-panel", "opplex-iptv-credits-reseller", "gtv-iptv-reseller-credits", "5g-live-iptv-reseller-panel-uk"],
   },
   {
     name: "5G Live",
-    slug: "5g-live-iptv-reseller-panel-credits",
+    slug: "5g-live-iptv-reseller-panel-uk",
     tagline: "5G Live Reseller Panel — Positioned Around Low-Latency Live Streaming for Time-Sensitive Viewing",
     description: "5G Live is built around minimising delay on live streams — aimed at customers for whom a few seconds' lag matters, such as live sport where a neighbour's shout gives the score away before the stream catches up.",
     longDescription: "Live-stream delay is one of the more specific, measurable complaints in IPTV — and one of the most noticeable during a live sports event, where a goal celebration two streets over arrives before it does on screen. 5G Live is positioned around reducing that gap, which makes it a targeted pitch for sports-focused or other time-sensitive live-viewing customers rather than a general upgrade for everyone. As with any latency claim, it's worth asking the provider what's actually driving the improvement — server location, encoding approach, network routing — and testing it yourself during a live event rather than taking the name at face value.",
@@ -1178,11 +1178,11 @@ export const ALL_PANELS: PanelData[] = [
       },
 
     ],
-    relatedSlugs: ["geo-iptv-reseller-panel-credits", "tiger-ott-iptv-reseller-panel", "nexon-reseller-panel-credits", "zen-4k-iptv-reseller-panel"],
+    relatedSlugs: ["geo-iptv-reseller-dashboard", "tiger-iptv-reseller-subscription", "nexon-iptv-reseller-panel-uk", "zen-4k-iptv-panel-reseller"],
   },
   {
     name: "Magnum Golden OTT",
-    slug: "magnum-golden-ott-reseller-panel-credits",
+    slug: "buy-magnum-golden-iptv-credits",
     tagline: "Magnum Golden OTT Reseller Panel — The Premium, Gold-Tier Upsell for Established Resellers",
     description: "Magnum Golden OTT sits at the top as a premium-positioned panel — built for resellers who want a higher-margin tier to offer established customers, not a starting point for a new reseller business.",
     longDescription: "Premium branding only works commercially if there's a real customer willing to pay for it, which is why Magnum Golden OTT is best thought of as a late-stage offer rather than a first product — typically pitched to an existing customer who's been happy with a standard-tier panel for a while and is a plausible candidate for an upsell, or to a new customer who has explicitly asked for “the best option you've got.” The premium positioning should earn its higher price through genuinely better server infrastructure, content breadth or support response time — worth confirming those specifics with the provider rather than assuming gold-tier branding alone justifies the markup to a price-conscious customer.",
@@ -1233,7 +1233,7 @@ export const ALL_PANELS: PanelData[] = [
       },
 
     ],
-    relatedSlugs: ["infinity-premium-iptv-reseller-panel", "strong-4k-reseller-panel-credits", "ultra-8k-ott-iptv-reseller-panel", "nexon-reseller-panel-credits"],
+    relatedSlugs: ["infinity-premium-iptv-reseller-panel", "strong-4k-iptv-reseller-credits", "cheap-ultra-8k-iptv-reseller-panel", "nexon-iptv-reseller-panel-uk"],
   },
 ];
 
@@ -1363,7 +1363,7 @@ const panelLocalizedContent1: Record<string, Partial<Record<string, LocalizedOve
   },
 
   // ── Strong 4K ──────────────────────────────────────────────────────────────
-  "strong-4k-reseller-panel-credits": {
+  "strong-4k-iptv-reseller-credits": {
     "sv": {
       tagline: "Strong 4K IPTV Återförsäljarpanel — Bästa premium-4K-panelen för toppåterförsäljare i Sverige",
       description: "Strong 4K är den mest populära premium IPTV-återförsäljarpanelen för seriösa återförsäljare i Sverige som söker förstklassig 4K- och 8K-strömningskvalitet. Med en avancerad återförsäljarpanel och exceptionell drifttid är Strong 4K det självklara valet via IPTV Reseller.",
@@ -1483,7 +1483,7 @@ const panelLocalizedContent1: Record<string, Partial<Record<string, LocalizedOve
   },
 
   // ── Strong 8K ──────────────────────────────────────────────────────────────
-  "strong-8k-iptv-reseller-panel": {
+  "strong-8k-iptv-panel-reseller": {
     "sv": {
       tagline: "Strong 8K IPTV Återförsäljarpanel — Ultrapremium 8K-strömning för elitåterförsäljare i Sverige",
       description: "Strong 8K är den ultimata ultrahögupplösta IPTV-återförsäljarpanelen för återförsäljare i Sverige som kräver det allra bästa. Med äkta 8K-strömning, spjutspetsig serverinfrastruktur och en elitåterförsäljarpanel placerar Strong 8K din IPTV-verksamhet i premiumsegmentet.",
@@ -1603,7 +1603,7 @@ const panelLocalizedContent1: Record<string, Partial<Record<string, LocalizedOve
   },
 
   // ── 4K OTT ─────────────────────────────────────────────────────────────────
-  "4k-ott-iptv-reseller-panel": {
+  "4k-ott-iptv-reseller-subscription": {
     "sv": {
       tagline: "4K OTT IPTV Återförsäljarpanel — Pålitlig 4K-strömning för växande återförsäljare i Sverige",
       description: "4K OTT är en solid och pålitlig IPTV-återförsäljarpanel som erbjuder konsekvent 4K-strömningskvalitet med ett användarvänligt återförsäljardashboard. Perfekt för svenska återförsäljare som vill ha tillförlitlig prestanda och enkel abonnemangshantering utan krångel.",
@@ -1723,7 +1723,7 @@ const panelLocalizedContent1: Record<string, Partial<Record<string, LocalizedOve
   },
 
   // ── Lion OTT ───────────────────────────────────────────────────────────────
-  "lion-ott-iptv-reseller-panel": {
+  "lion-iptv-reseller-panel-uk": {
     "sv": {
       tagline: "Lion OTT IPTV Återförsäljarpanel — Bästa IPTV-panelen för nybörjare i Sverige",
       description: "Lion OTT är den mest nybörjarvänliga IPTV-återförsäljarpanelen tillgänglig via IPTV Reseller. Med ett enkelt dashboard, snabb support och stabila 4K-servrar är Lion OTT det #1 rekommenderade startpunkten för nya IPTV-återförsäljare i Sverige.",
@@ -1843,7 +1843,7 @@ const panelLocalizedContent1: Record<string, Partial<Record<string, LocalizedOve
   },
 
   // ── Ultra 8K OTT ───────────────────────────────────────────────────────────
-  "ultra-8k-ott-iptv-reseller-panel": {
+  "cheap-ultra-8k-iptv-reseller-panel": {
     "sv": {
       tagline: "Ultra 8K OTT IPTV Återförsäljarpanel — Äkta 8K-strömning för elitåterförsäljare i Sverige",
       description: "Ultra 8K OTT är en toppklassig IPTV-återförsäljarpanel designad för svenska återförsäljare som riktar sig till premiumkunder som kräver äkta 8K Ultra HD-strömning. Med dedikerade ultrahögbandbreddsservrar och ett professionellt återförsäljardashboard sätter Ultra 8K OTT guldstandarden.",
@@ -1963,7 +1963,7 @@ const panelLocalizedContent1: Record<string, Partial<Record<string, LocalizedOve
   },
 
   // ── Dino IPTV ──────────────────────────────────────────────────────────────
-  "dino-iptv-reseller-panel": {
+  "buy-dino-iptv-credits": {
     "sv": {
       tagline: "Dino IPTV Återförsäljarpanel — Stabil & Pålitlig IPTV-panel för alla återförsäljare i Sverige",
       description: "Dino IPTV är en pålitlig och välbeprövad IPTV-återförsäljarpanel med konsekvent strömningsprestanda och ett snyggt återförsäljardashboard. Ett solitt val för svenska återförsäljare som prioriterar stabilitet och drifttid för sin kundbas via Telia, Tele2 och Telenor.",
@@ -2081,7 +2081,7 @@ const panelLocalizedContent1: Record<string, Partial<Record<string, LocalizedOve
       ],
     },
   },
-  "trex-ott-iptv-reseller-panel": {
+  "best-trex-iptv-reseller-panel": {
     "sv": {
       tagline: "T-Rex OTT IPTV Återförsäljarpanel — Kraftfull prestanda för växande verksamheter i Sverige",
       description: "T-Rex OTT är en kraftfull IPTV-återförsäljarpanel som kombinerar snabb strömning med en kontrollpanel. Perfekt för svenska återförsäljare som skalar upp sin kundbas och letar efter en pålitlig och skalbar lösning.",
@@ -2195,7 +2195,7 @@ const panelLocalizedContent1: Record<string, Partial<Record<string, LocalizedOve
       ],
     },
   },
-  "mega-ott-iptv-reseller-panel": {
+  "mega-uk-iptv-reseller": {
     "sv": {
       tagline: "Mega OTT IPTV Återförsäljarpanel — Bästa IPTV-panelen för grossister i Sverige",
       description: "Mega OTT är den ultimata IPTV-återförsäljarpanelen för bulk- och grossistförsäljare. Med mycket konkurrenskraftiga priser på krediter i SEK, ett modernt dashboard och stabil 4K-strömning utan buffring är Mega OTT byggd för storskaliga återförsäljare.",
@@ -2309,7 +2309,7 @@ const panelLocalizedContent1: Record<string, Partial<Record<string, LocalizedOve
       ],
     },
   },
-  "extra-ott-iptv-reseller-panel": {
+  "extra-ott-iptv-credits-reseller": {
     "sv": {
       tagline: "Extra OTT IPTV Återförsäljarpanel — Extra funktioner, extra värde för svenska återförsäljare",
       description: "Extra OTT is en funktionspackad IPTV-återförsäljarpanel som erbjuder omfattande verktyg för att hantera prenumerationer, krediter och kunder — med stabil 4K-strömning och prisvärda kreditpaket i SEK.",
@@ -2423,7 +2423,7 @@ const panelLocalizedContent1: Record<string, Partial<Record<string, LocalizedOve
       ],
     },
   },
-  "max-ott-iptv-reseller-panel": {
+  "max-ott-iptv-reseller-dashboard": {
     "sv": {
       tagline: "Max OTT IPTV Återförsäljarpanel — Maximala funktioner för seriösa återförsäljare",
       description: "Max OTT lever upp till sitt namn — den levererar maximala funktioner, maximal stabilitet och maximalt värde för IPTV-återförsäljare i Sverige. Med en avancerad kontrollpanel och fantastisk 4K-strömning är Max OTT en av de absolut bästa panelerna.",
@@ -2537,7 +2537,7 @@ const panelLocalizedContent1: Record<string, Partial<Record<string, LocalizedOve
       ],
     },
   },
-  "zen-4k-iptv-reseller-panel": {
+  "zen-4k-iptv-panel-reseller": {
     "sv": {
       tagline: "Zen 4K IPTV Återförsäljarpanel — Ren, minimalistisk kontrollpanel med premium 4K-kvalitet",
       description: "Zen 4K är en IPTV-återförsäljarpanel känd för sin stilrena, minimalistiska design kombinerad med förstklassig 4K-strömningskvalitet. För återförsäljare i Sverige som värdesätter enkelhet och elegans är Zen 4K det självklara valet.",
@@ -2651,7 +2651,7 @@ const panelLocalizedContent1: Record<string, Partial<Record<string, LocalizedOve
       ],
     },
   },
-  "nexon-reseller-panel-credits": {
+  "nexon-iptv-reseller-panel-uk": {
     "sv": {
       tagline: "Nexon IPTV Återförsäljarpanel — Avancerad kontrollpanel för stora IPTV-verksamheter",
       description: "Nexon är en exklusiv IPTV-återförsäljarpanel byggd för etablerade och storskaliga IPTV-verksamheter. Med en avancerad kontrollpanel, överlägsen drifttid och funktioner i företagsklass är Nexon det professionella valet för att hantera hundratals prenumerationer.",
@@ -2879,7 +2879,7 @@ const panelLocalizedContent1: Record<string, Partial<Record<string, LocalizedOve
       ],
     },
   },
-  "gtv-reseller-panel-credits": {
+  "gtv-iptv-reseller-credits": {
     "sv": {
       tagline: "GTV IPTV Återförsäljarpanel — Prisvärd IPTV-panel för smarta återförsäljare",
       description: "GTV är en mycket prisvärd IPTV-återförsäljarpanel som erbjuder pålitlig 4K-strömning och ett stabilt dashboard till mycket konkurrenskraftiga priser på krediter i SEK. För återförsäljare som vill ha kvalitet utan att betala för mycket levererar GTV utmärkt ROI.",
@@ -2993,7 +2993,7 @@ const panelLocalizedContent1: Record<string, Partial<Record<string, LocalizedOve
       ],
     },
   },
-  "crystal-ott-iptv-reseller-panel": {
+  "crystal-uk-iptv-reseller": {
     "sv": {
       tagline: "Crystal OTT IPTV Återförsäljarpanel — Professionell standard för växande IPTV-företag",
       description: "Crystal OTT är en professionell IPTV-återförsäljarpanel med kristallklar strömningskvalitet och ett polerat dashboard. Perfekt för växande IPTV-verksamheter i Sverige som kräver professionella verktyg och pålitlig prestanda.",
@@ -3107,7 +3107,7 @@ const panelLocalizedContent1: Record<string, Partial<Record<string, LocalizedOve
       ],
     },
   },
-  "starshare-iptv-reseller-panel": {
+  "cheap-starshare-iptv-reseller-panel": {
     "sv": {
       tagline: "Star Share IPTV Återförsäljarpanel — Flexibel delad åtkomst för smarta återförsäljare",
       description: "Star Share är en flexibel IPTV-återförsäljarpanel med en modell för delad åtkomst som ger återförsäljare i Sverige utmärkt värde och ett enormt kanalutbud. Ett smart val för breda innehållsalternativ till konkurrenskraftiga priser i SEK.",
@@ -3221,7 +3221,7 @@ const panelLocalizedContent1: Record<string, Partial<Record<string, LocalizedOve
       ],
     },
   },
-  "tiger-ott-iptv-reseller-panel": {
+  "tiger-iptv-reseller-subscription": {
     "sv": {
       tagline: "Tiger OTT IPTV Återförsäljarpanel — Blixtsnabb prestanda för snabba återförsäljare",
       description: "Tiger OTT är känd för sin höga serverprestanda och en kontrollpanel byggd för ren hastighet. Om du vill ha en IPTV-återförsäljarpanel som laddar direkt och strömmar utan buffring i Sverige, levererar Tiger OTT.",
@@ -3335,7 +3335,7 @@ const panelLocalizedContent1: Record<string, Partial<Record<string, LocalizedOve
       ],
     },
   },
-  "opplex-reseller-panel-credits": {
+  "opplex-iptv-credits-reseller": {
     "sv": {
       tagline: "Opplex IPTV Återförsäljarpanel — Populär och budgetvänlig panel för återförsäljare",
       description: "Opplex är en av de mest populära budgetvänliga IPTV-återförsäljarpanelerna på marknaden. Den erbjuder solid strömningskvalitet och ett enkelt dashboard till mycket billiga priser på krediter i SEK. Ett toppval för prismedvetna återförsäljare.",
@@ -3449,7 +3449,7 @@ const panelLocalizedContent1: Record<string, Partial<Record<string, LocalizedOve
       ],
     },
   },
-  "geo-iptv-reseller-panel-credits": {
+  "geo-iptv-reseller-dashboard": {
     "sv": {
       tagline: "GEO IPTV Återförsäljarpanel — Geo-optimerad strömning för globala återförsäljare",
       description: "GEO IPTV är en geografiskt optimerad IPTV-återförsäljarpanel designad för återförsäljare som betjänar kunder i olika länder och regioner. Med geo-riktade servrar och brett innehåll garanterar GEO IPTV högkvalitativ strömning var dina kunder än befinner sig.",
@@ -3563,7 +3563,7 @@ const panelLocalizedContent1: Record<string, Partial<Record<string, LocalizedOve
       ],
     },
   },
-  "5g-live-iptv-reseller-panel-credits": {
+  "5g-live-iptv-reseller-panel-uk": {
     "sv": {
       tagline: "5G Live IPTV Återförsäljarpanel — Nästa generations höghastighetsströmning för återförsäljare",
       description: "5G Live is en nästa generations IPTV-återförsäljarpanel byggd för höghastighetsströmning i 5G-eran. Med servrar med extremt låg latens och ett modernt återförsäljardashboard levererar 5G Live den snabbaste och mest lyhörda IPTV-upplevelsen.",
@@ -3677,7 +3677,7 @@ const panelLocalizedContent1: Record<string, Partial<Record<string, LocalizedOve
       ],
     },
   },
-  "magnum-golden-ott-reseller-panel-credits": {
+  "buy-magnum-golden-iptv-credits": {
     "sv": {
       tagline: "Magnum Golden OTT IPTV Återförsäljarpanel — Guldstandarden för premiumåterförsäljare",
       description: "Magnum Golden OTT är en exklusiv IPTV-återförsäljarpanel i guldklass som kombinerar enastående strömningskvalitet med heltäckande hanteringsverktyg. För återförsäljare i Sverige som vill erbjuda guldstandarden inom IPTV.",
@@ -3914,7 +3914,7 @@ const panelLocalizedContent2: Record<string, Record<string, Partial<PanelData>>>
   // ─────────────────────────────────────────────
   // STRONG 4K IPTV
   // ─────────────────────────────────────────────
-  "strong-4k-reseller-panel-credits": {
+  "strong-4k-iptv-reseller-credits": {
     "es": {
       tagline: "Panel Reseller Strong 4K IPTV — El Panel 4K Premium Nº1 para los Mejores Revendedores",
       description: "Strong 4K es el panel de revendedor de IPTV premium más popular para revendedores serios que buscan la mejor calidad de streaming 4K y 8K. Con un panel de control avanzado y un uptime excepcional, Strong 4K es la elección número uno en IPTV Reseller para el mercado español.",
@@ -4007,7 +4007,7 @@ const panelLocalizedContent2: Record<string, Record<string, Partial<PanelData>>>
   // ─────────────────────────────────────────────
   // STRONG 8K IPTV
   // ─────────────────────────────────────────────
-  "strong-8k-iptv-reseller-panel": {
+  "strong-8k-iptv-panel-reseller": {
     "es": {
       tagline: "Panel Reseller Strong 8K IPTV — Streaming 8K Ultra Premium para Revendedores de Élite",
       description: "Strong 8K es el panel de revendedor de IPTV ultra premium definitivo para revendedores que exigen lo mejor. Con streaming 8K real, infraestructura de servidores de vanguardia y un panel de revendedor de élite, Strong 8K posiciona tu negocio de IPTV en el nivel más alto del mercado español.",
@@ -4100,7 +4100,7 @@ const panelLocalizedContent2: Record<string, Record<string, Partial<PanelData>>>
   // ─────────────────────────────────────────────
   // 4K OTT IPTV
   // ─────────────────────────────────────────────
-  "4k-ott-iptv-reseller-panel": {
+  "4k-ott-iptv-reseller-subscription": {
     "en-gb": FOUR_K_OTT_LOCALIZED["en-gb"],
     "en-au": FOUR_K_OTT_LOCALIZED["en-au"],
     es: FOUR_K_OTT_LOCALIZED.es,
@@ -4113,7 +4113,7 @@ const panelLocalizedContent2: Record<string, Record<string, Partial<PanelData>>>
   // ─────────────────────────────────────────────
   // LION OTT IPTV
   // ─────────────────────────────────────────────
-  "lion-ott-iptv-reseller-panel": {
+  "lion-iptv-reseller-panel-uk": {
     "es": {
       tagline: "Panel Reseller Lion OTT IPTV — El Mejor Panel IPTV para Revendedores Principiantes",
       description: "Lion OTT es el panel de revendedor de IPTV más fácil de usar disponible en IPTV Reseller. Con un panel intuitivo, soporte rápido y servidores 4K estables, Lion OTT es el punto de partida número uno recomendado para nuevos revendedores de IPTV en España y el resto del mundo hispanohablante.",
@@ -4206,7 +4206,7 @@ const panelLocalizedContent2: Record<string, Record<string, Partial<PanelData>>>
   // ─────────────────────────────────────────────
   // ULTRA 8K OTT IPTV
   // ─────────────────────────────────────────────
-  "ultra-8k-ott-iptv-reseller-panel": {
+  "cheap-ultra-8k-iptv-reseller-panel": {
     "es": {
       tagline: "Panel Reseller Ultra 8K OTT IPTV — Streaming 8K Real para Revendedores de Élite",
       description: "Ultra 8K OTT es un panel de revendedor de IPTV de primer nivel diseñado para revendedores en España que se dirigen a clientes premium que exigen streaming 8K Ultra HD real. Con servidores de ultra-alta banda ancha dedicados y un panel de revendedor profesional, Ultra 8K OTT establece el estándar de oro en el mercado español.",
@@ -4299,7 +4299,7 @@ const panelLocalizedContent2: Record<string, Record<string, Partial<PanelData>>>
   // ─────────────────────────────────────────────
   // DINO IPTV
   // ─────────────────────────────────────────────
-  "dino-iptv-reseller-panel": {
+  "buy-dino-iptv-credits": {
     "es": {
       tagline: "Panel Reseller Dino IPTV — Panel IPTV Estable y Fiable para Todos los Revendedores",
       description: "Dino IPTV es un panel de revendedor de IPTV fiable y bien establecido con un rendimiento de streaming consistente y un panel de revendedor limpio. Una elección sólida para revendedores en España que priorizan la estabilidad y el uptime para su base de clientes.",
@@ -4392,7 +4392,7 @@ const panelLocalizedContent2: Record<string, Record<string, Partial<PanelData>>>
   // ─────────────────────────────────────────────
   // T-Rex OTT
   // ─────────────────────────────────────────────
-  "trex-ott-iptv-reseller-panel": {
+  "best-trex-iptv-reseller-panel": {
     "es": {
       tagline: "Panel de Revendedor T-Rex OTT IPTV — Rendimiento Potente para Negocios en Crecimiento",
       description: "T-Rex OTT es un panel de revendedor potente que combina una transmisión rápida con un panel de control rico en funciones. Es perfecto para distribuidores de IPTV en España que buscan escalar su base de clientes con una solución confiable y escalable.",
@@ -4482,7 +4482,7 @@ const panelLocalizedContent2: Record<string, Record<string, Partial<PanelData>>>
   // ─────────────────────────────────────────────
   // Mega OTT
   // ─────────────────────────────────────────────
-  "mega-ott-iptv-reseller-panel": {
+  "mega-uk-iptv-reseller": {
     "es": {
       tagline: "Panel de Revendedor Mega OTT IPTV — El Mejor Panel de IPTV al por Mayor para Grandes Distribuidores",
       description: "Mega OTT es el panel de revendedor de IPTV de referencia para mayoristas y grandes distribuidores en España. Con precios de créditos competitivos, un panel moderno y transmisión estable en 4K, Mega OTT está diseñado para gestionar grandes bases de suscriptores.",
@@ -4572,7 +4572,7 @@ const panelLocalizedContent2: Record<string, Record<string, Partial<PanelData>>>
   // ─────────────────────────────────────────────
   // Extra OTT
   // ─────────────────────────────────────────────
-  "extra-ott-iptv-reseller-panel": {
+  "extra-ott-iptv-credits-reseller": {
     "es": {
       tagline: "Panel de Revendedor Extra OTT IPTV — Más Funciones, Más Valor para Distribuidores",
       description: "Extra OTT es un panel de revendedor de IPTV repleto de funciones que ofrece herramientas completas para gestionar suscripciones, créditos y clientes, con una transmisión 4K confiable y tarifas de créditos muy accesibles.",
@@ -4662,7 +4662,7 @@ const panelLocalizedContent2: Record<string, Record<string, Partial<PanelData>>>
   // ─────────────────────────────────────────────
   // Max OTT
   // ─────────────────────────────────────────────
-  "max-ott-iptv-reseller-panel": {
+  "max-ott-iptv-reseller-dashboard": {
     "es": {
       tagline: "Panel de Revendedor Max OTT IPTV — Máximas Funciones para Revendedores Serios",
       description: "Max OTT hace honor a su nombre al ofrecer el máximo de funciones, estabilidad y valor para los revendedores de IPTV. Con un panel avanzado y una excelente transmisión en 4K, es una de las soluciones más robustas del mercado.",
@@ -4752,7 +4752,7 @@ const panelLocalizedContent2: Record<string, Record<string, Partial<PanelData>>>
   // ─────────────────────────────────────────────
   // Zen 4K
   // ─────────────────────────────────────────────
-  "zen-4k-iptv-reseller-panel": {
+  "zen-4k-iptv-panel-reseller": {
     "es": {
       tagline: "Panel de Revendedor Zen 4K IPTV — Panel Limpio y Minimalista con Calidad Premium 4K",
       description: "Zen 4K es un panel de revendedor de IPTV elogiado por su interfaz limpia y minimalista, combinada con una calidad de transmisión 4K premium. Ideal para distribuidores en España que aprecian la sencillez y la elegancia.",
@@ -4842,7 +4842,7 @@ const panelLocalizedContent2: Record<string, Record<string, Partial<PanelData>>>
   // ─────────────────────────────────────────────
   // Nexon
   // ─────────────────────────────────────────────
-  "nexon-reseller-panel-credits": {
+  "nexon-iptv-reseller-panel-uk": {
     "es": {
       tagline: "Panel de Revendedor Nexon IPTV — Panel de Gestión Avanzado para Grandes Empresas de IPTV",
       description: "Nexon es un panel de revendedor de IPTV de alta gama diseñado para negocios de reventa a gran escala. Con un panel avanzado, uptime óptimo y características de nivel empresarial, Nexon es la elección ideal de los profesionales.",
@@ -5018,7 +5018,7 @@ const panelLocalizedContent2: Record<string, Record<string, Partial<PanelData>>>
       ],
     },
   },
-  "gtv-reseller-panel-credits": {
+  "gtv-iptv-reseller-credits": {
     "es": {
       tagline: "Panel de Revendedor GTV IPTV — Excelente Relación Calidad-Precio para Distribuidores Inteligentes",
       description: "GTV es un panel de revendedor de IPTV de gran valor que ofrece transmisión 4K estable y un panel de control sólido a precios de créditos altamente competitivos. Perfecto para distribuidores en España que buscan calidad sin pagar de más.",
@@ -5216,7 +5216,7 @@ const panelLocalizedContent2: Record<string, Record<string, Partial<PanelData>>>
       ],
     },
   },
-  "crystal-ott-iptv-reseller-panel": {
+  "crystal-uk-iptv-reseller": {
     "es": {
       tagline: "Panel Reseller Crystal OTT — Calidad Profesional para Negocios de IPTV en Crecimiento",
       description: "Crystal OTT es un panel de revendedor de IPTV de nivel profesional que destaca por su calidad de imagen cristalina y un panel de administración pulido. Perfecto para distribuidores que necesitan herramientas avanzadas y un rendimiento robusto.",
@@ -5414,7 +5414,7 @@ const panelLocalizedContent2: Record<string, Record<string, Partial<PanelData>>>
       ],
     },
   },
-  "starshare-iptv-reseller-panel": {
+  "cheap-starshare-iptv-reseller-panel": {
     "es": {
       tagline: "Panel Reseller Star Share — Acceso Compartido Flexible para Distribuidores Inteligentes",
       description: "Star Share es un panel de revendedor de IPTV flexible que ofrece un modelo de acceso compartido, brindando a los distribuidores un gran valor y una amplia selección de canales a precios de créditos altamente competitivos.",
@@ -5612,7 +5612,7 @@ const panelLocalizedContent2: Record<string, Record<string, Partial<PanelData>>>
       ],
     },
   },
-  "tiger-ott-iptv-reseller-panel": {
+  "tiger-iptv-reseller-subscription": {
     "es": {
       tagline: "Panel Reseller Tiger OTT — Rendimiento de IPTV Rápido y Feroz",
       description: "Tiger OTT es reconocido por su transmisión de IPTV de alta velocidad y un panel de revendedor extremadamente rápido y potente. Si busca una plataforma que cargue al instante y transmita sin interrupciones, Tiger OTT es la solución definitiva.",
@@ -5810,7 +5810,7 @@ const panelLocalizedContent2: Record<string, Record<string, Partial<PanelData>>>
       ],
     },
   },
-  "opplex-reseller-panel-credits": {
+  "opplex-iptv-credits-reseller": {
     "es": {
       tagline: "Panel Reseller Opplex — Panel Económico y Muy Popular para Distribuidores",
       description: "Opplex es uno de los paneles de revendedor de IPTV económicos más populares, ofreciendo una calidad de transmisión sólida y un panel de control sencillo a precios de créditos súper asequibles. La opción ideal para distribuidores enfocados en volumen.",
@@ -6008,7 +6008,7 @@ const panelLocalizedContent2: Record<string, Record<string, Partial<PanelData>>>
       ],
     },
   },
-  "geo-iptv-reseller-panel-credits": {
+  "geo-iptv-reseller-dashboard": {
     "es": {
       tagline: "Panel Reseller GEO IPTV — Transmisión Geo-Optimizada para Distribuidores Globales",
       description: "GEO IPTV es un panel de revendedor de IPTV optimizado geográficamente, diseñado para distribuidores que atienden a clientes en diferentes países. Gracias a servidores distribuidos regionalmente, GEO IPTV garantiza una transmisión veloz y estable sin importar la ubicación del cliente.",
@@ -6206,7 +6206,7 @@ const panelLocalizedContent2: Record<string, Record<string, Partial<PanelData>>>
       ],
     },
   },
-  "5g-live-iptv-reseller-panel-credits": {
+  "5g-live-iptv-reseller-panel-uk": {
     "es": {
       tagline: "Panel Reseller 5G Live — Streaming de Alta Velocidad de Nueva Generación para Distribuidores",
       description: "5G Live es un panel de revendedor de IPTV de última generación, diseñado para el streaming de ultra alta velocidad. Con servidores de latencia extremadamente baja y un panel moderno, 5G Live ofrece la experiencia de IPTV más rápida y fluida del mercado.",
@@ -6404,7 +6404,7 @@ const panelLocalizedContent2: Record<string, Record<string, Partial<PanelData>>>
       ],
     },
   },
-  "magnum-golden-ott-reseller-panel-credits": {
+  "buy-magnum-golden-iptv-credits": {
     "es": {
       tagline: "Panel Reseller Magnum Golden OTT — El Estándar de Oro en IPTV para Distribuidores Premium",
       description: "Magnum Golden OTT es un panel de revendedor de IPTV de categoría dorada superior que combina una calidad de transmisión de lujo con completas herramientas de administración empresarial. La opción predilecta para ofrecer la máxima excelencia en IPTV.",
@@ -6497,7 +6497,7 @@ const panelLocalizedContent2: Record<string, Record<string, Partial<PanelData>>>
 
 function localizePanelData(panel: PanelData, locale: string): PanelData {
   // Approved 4K OTT content takes priority for all 8 locales.
-  if (panel.slug === "4k-ott-iptv-reseller-panel") {
+  if (panel.slug === "4k-ott-iptv-reseller-subscription") {
     const approved = FOUR_K_OTT_LOCALIZED[locale];
     if (approved) return { ...panel, ...approved };
   }

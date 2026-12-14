@@ -86,59 +86,59 @@ export default function PanelPageTemplate({ panel }: Props) {
         title: "B1G IPTV Reseller Panel | Credits & Features",
         description: "Explore the B1G IPTV reseller panel, wholesale credit options, dashboard features, device compatibility and FAQs. Confirm current terms before ordering.",
       }
-    : panel.slug === "strong-4k-reseller-panel-credits" && locale === "en"
+    : panel.slug === "strong-4k-iptv-reseller-credits" && locale === "en"
     ? {
         title: "Strong 4K IPTV Reseller Panel | Credits & Features",
         description: "Explore Strong 4K IPTV reseller panel credits, dashboard tools, subscription management, device compatibility and FAQs. Compare options before ordering.",
       }
-    : panel.slug === "strong-8k-iptv-reseller-panel" && locale === "en"
+    : panel.slug === "strong-8k-iptv-panel-reseller" && locale === "en"
     ? {
         title: "Strong 8K IPTV Reseller Panel | Credits & Features",
         description: "Explore Strong 8K IPTV reseller panel credits, dashboard features, device compatibility, subscription tools and FAQs. Check package terms before ordering.",
       }
-    : panel.slug === "4k-ott-iptv-reseller-panel" && FOUR_K_OTT_METADATA[locale]
+    : panel.slug === "4k-ott-iptv-reseller-subscription" && FOUR_K_OTT_METADATA[locale]
       ? FOUR_K_OTT_METADATA[locale]
-    : panel.slug === "lion-ott-iptv-reseller-panel" && locale === "en"
+    : panel.slug === "lion-iptv-reseller-panel-uk" && locale === "en"
     ? {
         title: "Lion OTT IPTV Reseller Panel | Credits & Setup",
         description: "Explore Lion OTT IPTV reseller credits, beginner dashboard setup, wholesale packages, subscription tools, compatibility and pricing questions.",
       }
-    : panel.slug === "ultra-8k-ott-iptv-reseller-panel" && locale === "en"
+    : panel.slug === "cheap-ultra-8k-iptv-reseller-panel" && locale === "en"
     ? {
         title: "Ultra 8K OTT IPTV Reseller Panel | Credits & Features",
         description: "Explore Ultra 8K OTT IPTV reseller credits, wholesale packages, dashboard tools, bulk subscriptions, device compatibility and FAQs before buying.",
       }
-    : panel.slug === "dino-iptv-reseller-panel" && locale === "en"
+    : panel.slug === "buy-dino-iptv-credits" && locale === "en"
     ? {
         title: "Dino IPTV Reseller Panel | Credits & Setup",
         description: "Explore Dino IPTV reseller credits, wholesale packages, dashboard setup, subscription management, device compatibility and pricing FAQs before ordering.",
       }
-    : panel.slug === "trex-ott-iptv-reseller-panel" && locale === "en"
+    : panel.slug === "best-trex-iptv-reseller-panel" && locale === "en"
     ? {
         title: "T-Rex OTT IPTV Reseller Panel | Credits & Setup",
         description: "Explore T-Rex OTT IPTV reseller credits, wholesale packages, dashboard features, bulk subscriptions, device compatibility and pricing before ordering.",
       }
-    : panel.slug === "mega-ott-iptv-reseller-panel" && locale === "en"
+    : panel.slug === "mega-uk-iptv-reseller" && locale === "en"
     ? {
         title: "Mega OTT IPTV Reseller Panel | Wholesale Credits",
         description: "Compare Mega OTT IPTV reseller panel credits, bulk wholesale packages, dashboard tools, credit pricing, subscriptions and account setup before ordering.",
       }
-    : panel.slug === "extra-ott-iptv-reseller-panel" && locale === "en"
+    : panel.slug === "extra-ott-iptv-credits-reseller" && locale === "en"
     ? {
         title: "Extra OTT IPTV Reseller Panel | Credits & Features",
         description: "Explore Extra OTT IPTV reseller credits, wholesale packages, dashboard tools, subscription management, device compatibility and pricing before ordering.",
       }
-    : panel.slug === "max-ott-iptv-reseller-panel" && locale === "en"
+    : panel.slug === "max-ott-iptv-reseller-dashboard" && locale === "en"
     ? {
         title: "Max OTT IPTV Reseller Panel | Credits & Management",
         description: "Explore Max OTT IPTV reseller credits, wholesale packages, bulk management, subscription expiry tools, dashboard features and pricing before ordering.",
       }
-    : panel.slug === "zen-4k-iptv-reseller-panel" && locale === "en"
+    : panel.slug === "zen-4k-iptv-panel-reseller" && locale === "en"
     ? {
         title: "Zen 4K IPTV Reseller Panel | Credits & Easy Setup",
         description: "Explore Zen 4K IPTV reseller credits, simple dashboard tools, wholesale packages, device compatibility, account setup and pricing before buying.",
       }
-    : panel.slug === "nexon-reseller-panel-credits" && locale === "en"
+    : panel.slug === "nexon-iptv-reseller-panel-uk" && locale === "en"
     ? {
         title: "Nexon IPTV Reseller Panel | Credits & Bulk Tools",
         description: "Compare Nexon IPTV reseller credits, wholesale packages, bulk customer management, dashboard features, pricing and setup before ordering.",
@@ -148,42 +148,42 @@ export default function PanelPageTemplate({ panel }: Props) {
         title: "Infinity Premium IPTV Reseller Panel | Credits",
         description: "Explore Infinity Premium IPTV reseller credits, wholesale packages, subscription management tools, dashboard features, pricing and setup options before buying.",
       }
-    : panel.slug === "gtv-reseller-panel-credits" && locale === "en"
+    : panel.slug === "gtv-iptv-reseller-credits" && locale === "en"
     ? {
         title: "GTV IPTV Reseller Panel | Wholesale Credits & Setup",
         description: "Explore GTV IPTV reseller panel credits, wholesale pricing, dashboard features, subscription management, device support and setup options.",
       }
-    : panel.slug === "crystal-ott-iptv-reseller-panel" && locale === "en"
+    : panel.slug === "crystal-uk-iptv-reseller" && locale === "en"
     ? {
         title: "Crystal OTT IPTV Reseller Panel | Wholesale Credits",
         description: "Explore Crystal OTT IPTV reseller panel credits, wholesale pricing, dashboard tools, subscription management, device compatibility and setup options.",
       }
-    : panel.slug === "starshare-iptv-reseller-panel" && locale === "en"
+    : panel.slug === "cheap-starshare-iptv-reseller-panel" && locale === "en"
     ? {
         title: "Star Share IPTV Reseller Panel | Credits & Pricing",
         description: "Explore Star Share IPTV reseller panel credits, wholesale pricing, shared-access terms, dashboard features, subscription management and setup options.",
       }
-    : panel.slug === "tiger-ott-iptv-reseller-panel" && locale === "en"
+    : panel.slug === "tiger-iptv-reseller-subscription" && locale === "en"
     ? {
         title: "Tiger OTT IPTV Reseller Panel | Credits & Setup",
         description: "Explore Tiger OTT IPTV reseller panel credits, wholesale pricing, dashboard tools, subscription activation, device compatibility and setup options.",
       }
-    : panel.slug === "opplex-reseller-panel-credits" && locale === "en"
+    : panel.slug === "opplex-iptv-credits-reseller" && locale === "en"
     ? {
         title: "Opplex IPTV Reseller Panel | Credits & Pricing",
         description: "Explore Opplex IPTV reseller panel credits, wholesale pricing, dashboard features, subscription management, device support and setup options.",
       }
-    : panel.slug === "geo-iptv-reseller-panel-credits" && locale === "en"
+    : panel.slug === "geo-iptv-reseller-dashboard" && locale === "en"
     ? {
         title: "GEO IPTV Reseller Panel | International Credits",
         description: "Explore GEO IPTV reseller panel credits, wholesale pricing, international coverage, dashboard tools, device compatibility and subscription setup.",
       }
-    : panel.slug === "5g-live-iptv-reseller-panel-credits" && locale === "en"
+    : panel.slug === "5g-live-iptv-reseller-panel-uk" && locale === "en"
     ? {
         title: "5G Live IPTV Reseller Panel | Credits & Pricing",
         description: "Explore 5G Live IPTV reseller panel credits, wholesale pricing, dashboard features, subscription management, compatible devices and reseller setup.",
       }
-    : panel.slug === "magnum-golden-ott-reseller-panel-credits" && locale === "en"
+    : panel.slug === "buy-magnum-golden-iptv-credits" && locale === "en"
     ? {
         title: "Magnum Golden OTT Reseller Panel | Credits & Pricing",
         description: "Explore Magnum Golden OTT reseller panel credits, wholesale pricing, premium subscription options, reseller dashboard tools, device support and setup.",
@@ -235,7 +235,7 @@ export default function PanelPageTemplate({ panel }: Props) {
     {
       step: "03", icon: "%.3%",
       title: lc({ en: "Get Panel Login", "en-gb": "Get Panel Login", "en-au": "Get Panel Login", es: "Obtener Acceso al Panel", fr: "Obtenir l'Accès au Panneau", pt: "Obter Acesso ao Painel", sv: "Få Panelinloggning", no: "Få Panelpålogging" }),
-      desc: panel.slug === "nexon-reseller-panel-credits" ? "Confirm Nexon dashboard access, activation requirements and delivery time with the provider." : panel.slug === "infinity-premium-iptv-reseller-panel" ? "Confirm Infinity Premium dashboard access, activation requirements and delivery time with the provider." : lc({ en: `Receive your ${panel.name} IPTV reseller panel login credentials and dashboard access instantly.`, "en-gb": `Receive your ${panel.name} IPTV reseller panel login credentials and dashboard access instantly.`, "en-au": `Receive your ${panel.name} IPTV reseller panel login credentials and dashboard access instantly.`, es: `Reciba al instante sus credenciales de acceso al panel revendedor IPTV ${panel.name}.`, fr: `Recevez immédiatement vos identifiants d'accès au panneau revendeur IPTV ${panel.name}.`, pt: `Receba instantaneamente as suas credenciais de acesso ao painel revendedor IPTV ${panel.name}.`, sv: `Få dina inloggningsuppgifter för ${panel.name} IPTV-återförsäljarpanelen direkt.`, no: `Motta innloggingsdetaljene for ${panel.name} IPTV-forhandlerpanelet umiddelbart.` }),
+      desc: panel.slug === "nexon-iptv-reseller-panel-uk" ? "Confirm Nexon dashboard access, activation requirements and delivery time with the provider." : panel.slug === "infinity-premium-iptv-reseller-panel" ? "Confirm Infinity Premium dashboard access, activation requirements and delivery time with the provider." : lc({ en: `Receive your ${panel.name} IPTV reseller panel login credentials and dashboard access instantly.`, "en-gb": `Receive your ${panel.name} IPTV reseller panel login credentials and dashboard access instantly.`, "en-au": `Receive your ${panel.name} IPTV reseller panel login credentials and dashboard access instantly.`, es: `Reciba al instante sus credenciales de acceso al panel revendedor IPTV ${panel.name}.`, fr: `Recevez immédiatement vos identifiants d'accès au panneau revendeur IPTV ${panel.name}.`, pt: `Receba instantaneamente as suas credenciais de acesso ao painel revendedor IPTV ${panel.name}.`, sv: `Få dina inloggningsuppgifter för ${panel.name} IPTV-återförsäljarpanelen direkt.`, no: `Motta innloggingsdetaljene for ${panel.name} IPTV-forhandlerpanelet umiddelbart.` }),
     },
     {
       step: "04", icon: "📈",
@@ -247,9 +247,9 @@ export default function PanelPageTemplate({ panel }: Props) {
   return (
     <>
       {![
-        "4k-ott-iptv-reseller-panel",
-        "lion-ott-iptv-reseller-panel",
-        "dino-iptv-reseller-panel",
+        "4k-ott-iptv-reseller-subscription",
+        "lion-iptv-reseller-panel-uk",
+        "buy-dino-iptv-credits",
       ].includes(panel.slug) && (<>
       <title>{pageTitle}</title>
       <meta name="description" content={pageDescription} />
@@ -319,7 +319,7 @@ export default function PanelPageTemplate({ panel }: Props) {
               {/* Left */}
               <div>
                 <div style={{ display: "flex", flexWrap: "wrap", gap: 8, marginBottom: "1.25rem" }}>
-                  <div className="tag">{(panel.slug === "nexon-reseller-panel-credits" || panel.slug === "infinity-premium-iptv-reseller-panel") ? "Resolution: Confirm Options" : `${panel.qualityBadge} Streaming`}</div>
+                  <div className="tag">{(panel.slug === "nexon-iptv-reseller-panel-uk" || panel.slug === "infinity-premium-iptv-reseller-panel") ? "Resolution: Confirm Options" : `${panel.qualityBadge} Streaming`}</div>
                   {panel.badge && (
                     <div style={{
                       display: "inline-flex", alignItems: "center",
@@ -351,13 +351,13 @@ export default function PanelPageTemplate({ panel }: Props) {
                   {panel.description}
                 </p>
 
-                {!(locale === "en" && (panel.slug === "infinity-premium-iptv-reseller-panel" || panel.slug === "gtv-reseller-panel-credits")) && (
+                {!(locale === "en" && (panel.slug === "infinity-premium-iptv-reseller-panel" || panel.slug === "gtv-iptv-reseller-credits")) && (
                   <p style={{ fontSize: "0.95rem", color: "var(--text-muted)", lineHeight: 1.7, marginBottom: "2.5rem" }}>
                     {panel.longDescription}
                   </p>
                 )}
 
-                {panel.slug === "nexon-reseller-panel-credits" && locale === "en" && (
+                {panel.slug === "nexon-iptv-reseller-panel-uk" && locale === "en" && (
                   <section
                     id="nexon-contextual-links"
                     aria-label="Nexon reseller resources"
@@ -406,7 +406,7 @@ export default function PanelPageTemplate({ panel }: Props) {
                     }}>
                       If you are reviewing alternative
                       wholesale solutions, explore the{" "}
-                      <Link href="/en/mega-ott-iptv-reseller-panel">
+                      <Link href="/en/mega-uk-iptv-reseller">
                         Mega OTT reseller panel
                       </Link>{" "}
                       and compare its listed features
@@ -550,11 +550,11 @@ export default function PanelPageTemplate({ panel }: Props) {
                     <div style={{ height: "1px", background: "rgba(255, 255, 255, 0.08)", width: "60%", margin: "0 auto" }} />
 
                     <div style={{ fontSize: "1.1rem", color: "#fff", fontWeight: 600 }}>
-                      {(panel.slug === "nexon-reseller-panel-credits" || panel.slug === "infinity-premium-iptv-reseller-panel") ? "Monthly Credit Usage: Confirm" : "1 Month = 1 Credit"}
+                      {(panel.slug === "nexon-iptv-reseller-panel-uk" || panel.slug === "infinity-premium-iptv-reseller-panel") ? "Monthly Credit Usage: Confirm" : "1 Month = 1 Credit"}
                     </div>
 
                     <div style={{ fontSize: "1.1rem", color: "#fff", fontWeight: 600 }}>
-                      {(panel.slug === "nexon-reseller-panel-credits" || panel.slug === "infinity-premium-iptv-reseller-panel") ? "Annual Credit Usage: Confirm" : "12 Month = 12 Credits"}
+                      {(panel.slug === "nexon-iptv-reseller-panel-uk" || panel.slug === "infinity-premium-iptv-reseller-panel") ? "Annual Credit Usage: Confirm" : "12 Month = 12 Credits"}
                     </div>
 
                     <div style={{ height: "1px", background: "rgba(255, 255, 255, 0.08)", width: "60%", margin: "0 auto" }} />
@@ -565,13 +565,13 @@ export default function PanelPageTemplate({ panel }: Props) {
                       fontWeight: 700,
                       textShadow: `0 0 10px ${panel.accentColor}30`
                     }}>
-                      {(panel.slug === "nexon-reseller-panel-credits" || panel.slug === "infinity-premium-iptv-reseller-panel") ? "Minimum Credit Order: Ask for Details" : "120 Credits Required for Panel"}
+                      {(panel.slug === "nexon-iptv-reseller-panel-uk" || panel.slug === "infinity-premium-iptv-reseller-panel") ? "Minimum Credit Order: Ask for Details" : "120 Credits Required for Panel"}
                     </div>
                   </div>
 
                   {/* CTA Button */}
                   <a
-                    href={panel.slug === "nexon-reseller-panel-credits" ? `${WHATSAPP_URL}&text=${encodeURIComponent("Hello, please share current Nexon reseller panel packages, credit requirements and activation terms.")}` : panel.slug === "infinity-premium-iptv-reseller-panel" ? `${WHATSAPP_URL}&text=${encodeURIComponent("Hello, please share current Infinity Premium reseller panel packages, credit requirements and activation terms.")}` : `${WHATSAPP_URL}&text=Hello%2C%20I%20want%20to%20order%20the%20${panel.name}%20Reseller%20Panel%20with%20120%20credits`}
+                    href={panel.slug === "nexon-iptv-reseller-panel-uk" ? `${WHATSAPP_URL}&text=${encodeURIComponent("Hello, please share current Nexon reseller panel packages, credit requirements and activation terms.")}` : panel.slug === "infinity-premium-iptv-reseller-panel" ? `${WHATSAPP_URL}&text=${encodeURIComponent("Hello, please share current Infinity Premium reseller panel packages, credit requirements and activation terms.")}` : `${WHATSAPP_URL}&text=Hello%2C%20I%20want%20to%20order%20the%20${panel.name}%20Reseller%20Panel%20with%20120%20credits`}
                     target="_blank"
                     rel="noopener noreferrer"
                     style={{
@@ -901,7 +901,7 @@ export default function PanelPageTemplate({ panel }: Props) {
                     }}>
                       For another management option,
                       review the{" "}
-                      <Link href="/en/nexon-reseller-panel-credits">
+                      <Link href="/en/nexon-iptv-reseller-panel-uk">
                         Nexon IPTV reseller panel
                       </Link>{" "}
                       and compare its listed reseller
@@ -930,7 +930,7 @@ export default function PanelPageTemplate({ panel }: Props) {
 
 
         {/* GTV SEO Content - outside the hero */}
-        {panel.slug === "gtv-reseller-panel-credits" && locale === "en" && (
+        {panel.slug === "gtv-iptv-reseller-credits" && locale === "en" && (
           <section
             id="gtv-seo-content"
             aria-label="GTV IPTV reseller panel guide"
@@ -1059,7 +1059,7 @@ export default function PanelPageTemplate({ panel }: Props) {
                     lineHeight: 1.85
                   }}>
                     Explore the{" "}
-                    <Link href="/en/lion-ott-iptv-reseller-panel">
+                    <Link href="/en/lion-iptv-reseller-panel-uk">
                       Lion OTT reseller panel
                     </Link>{" "}
                     as another option for comparison.
@@ -1084,7 +1084,7 @@ export default function PanelPageTemplate({ panel }: Props) {
 
 
         {/* Crystal OTT SEO Content — separate from hero */}
-        {panel.slug === "crystal-ott-iptv-reseller-panel" && locale === "en" && (
+        {panel.slug === "crystal-uk-iptv-reseller" && locale === "en" && (
           <section
             id="crystal-seo-content"
             aria-label="Crystal OTT IPTV reseller panel guide"
@@ -1202,7 +1202,7 @@ export default function PanelPageTemplate({ panel }: Props) {
                   <p style={{ color: "var(--text-secondary)", lineHeight: 1.85 }}>
                     Evaluating HD and 4K reseller options?
                     Compare Crystal OTT with the{" "}
-                    <Link href="/en/strong-4k-reseller-panel-credits">
+                    <Link href="/en/strong-4k-iptv-reseller-credits">
                       Strong 4K reseller panel
                     </Link>{" "}
                     using verified specifications and package terms.
@@ -1241,7 +1241,7 @@ export default function PanelPageTemplate({ panel }: Props) {
 
 
         {/* Star Share SEO content — below hero, before Features */}
-        {panel.slug === "starshare-iptv-reseller-panel" && locale === "en" && (
+        {panel.slug === "cheap-starshare-iptv-reseller-panel" && locale === "en" && (
           <section
             id="starshare-seo-content"
             aria-label="Star Share IPTV reseller panel buying guide"
@@ -1371,7 +1371,7 @@ export default function PanelPageTemplate({ panel }: Props) {
                   <p style={{ color: "var(--text-secondary)", lineHeight: 1.85 }}>
                     For an alternative reseller package,
                     explore the{" "}
-                    <Link href="/en/tiger-ott-iptv-reseller-panel">
+                    <Link href="/en/tiger-iptv-reseller-subscription">
                       Tiger OTT IPTV reseller panel
                     </Link>{" "}
                     and compare the available account-management terms.
@@ -1379,7 +1379,7 @@ export default function PanelPageTemplate({ panel }: Props) {
 
                   <p style={{ color: "var(--text-secondary)", lineHeight: 1.85 }}>
                     You can also evaluate the{" "}
-                    <Link href="/en/geo-iptv-reseller-panel-credits">
+                    <Link href="/en/geo-iptv-reseller-dashboard">
                       GEO IPTV reseller panel
                     </Link>{" "}
                     for a different wholesale package option.
@@ -1401,7 +1401,7 @@ export default function PanelPageTemplate({ panel }: Props) {
 
 
         {/* Tiger OTT SEO content — below hero, before Features */}
-        {panel.slug === "tiger-ott-iptv-reseller-panel" && locale === "en" && (
+        {panel.slug === "tiger-iptv-reseller-subscription" && locale === "en" && (
           <section
             id="tiger-seo-content"
             aria-label="Tiger OTT IPTV reseller panel buying guide"
@@ -1531,7 +1531,7 @@ export default function PanelPageTemplate({ panel }: Props) {
 
                   <p style={{ color: "var(--text-secondary)", lineHeight: 1.85 }}>
                     Compare Tiger OTT with the{" "}
-                    <Link href="/en/trex-ott-iptv-reseller-panel">
+                    <Link href="/en/best-trex-iptv-reseller-panel">
                       T-Rex OTT reseller panel
                     </Link>{" "}
                     when evaluating alternative reseller dashboard workflows.
@@ -1539,7 +1539,7 @@ export default function PanelPageTemplate({ panel }: Props) {
 
                   <p style={{ color: "var(--text-secondary)", lineHeight: 1.85 }}>
                     Another related option is the{" "}
-                    <Link href="/en/dino-iptv-reseller-panel">
+                    <Link href="/en/buy-dino-iptv-credits">
                       Dino IPTV reseller panel
                     </Link>{" "}
                     for comparing package and customer management features.
@@ -1561,7 +1561,7 @@ export default function PanelPageTemplate({ panel }: Props) {
 
 
         {/* Opplex SEO guide — separate section below hero */}
-        {panel.slug === "opplex-reseller-panel-credits" && locale === "en" && (
+        {panel.slug === "opplex-iptv-credits-reseller" && locale === "en" && (
           <section
             id="opplex-seo-content"
             aria-label="Opplex IPTV reseller panel guide"
@@ -1679,7 +1679,7 @@ export default function PanelPageTemplate({ panel }: Props) {
                     lineHeight: 1.85
                   }}>
                     Compare Opplex with the{" "}
-                    <Link href="/en/gtv-reseller-panel-credits">
+                    <Link href="/en/gtv-iptv-reseller-credits">
                       GTV IPTV reseller panel
                     </Link>{" "}
                     to review different wholesale credit options
@@ -1691,7 +1691,7 @@ export default function PanelPageTemplate({ panel }: Props) {
                     lineHeight: 1.85
                   }}>
                     Another package to evaluate is the{" "}
-                    <Link href="/en/geo-iptv-reseller-panel-credits">
+                    <Link href="/en/geo-iptv-reseller-dashboard">
                       GEO IPTV reseller panel
                     </Link>{" "}
                     when researching alternative subscription
@@ -1703,7 +1703,7 @@ export default function PanelPageTemplate({ panel }: Props) {
                     lineHeight: 1.85
                   }}>
                     You can also explore the{" "}
-                    <Link href="/en/lion-ott-iptv-reseller-panel">
+                    <Link href="/en/lion-iptv-reseller-panel-uk">
                       Lion OTT IPTV reseller panel
                     </Link>{" "}
                     for another reseller dashboard and package option.
@@ -1740,7 +1740,7 @@ export default function PanelPageTemplate({ panel }: Props) {
 
 
         {/* GEO IPTV SEO guide — outside the existing hero */}
-        {panel.slug === "geo-iptv-reseller-panel-credits" && locale === "en" && (
+        {panel.slug === "geo-iptv-reseller-dashboard" && locale === "en" && (
           <section
             id="geo-seo-content"
             aria-label="GEO IPTV reseller panel buying guide"
@@ -1869,7 +1869,7 @@ export default function PanelPageTemplate({ panel }: Props) {
 
                   <p style={{ color: "var(--text-secondary)", lineHeight: 1.85 }}>
                     Compare GEO IPTV with the{" "}
-                    <Link href="/en/starshare-iptv-reseller-panel">
+                    <Link href="/en/cheap-starshare-iptv-reseller-panel">
                       Star Share reseller panel
                     </Link>{" "}
                     when assessing alternative subscription
@@ -1878,7 +1878,7 @@ export default function PanelPageTemplate({ panel }: Props) {
 
                   <p style={{ color: "var(--text-secondary)", lineHeight: 1.85 }}>
                     Another option to evaluate is the{" "}
-                    <Link href="/en/5g-live-iptv-reseller-panel-credits">
+                    <Link href="/en/5g-live-iptv-reseller-panel-uk">
                       5G Live IPTV reseller panel
                     </Link>{" "}
                     for different connectivity and customer
@@ -1901,7 +1901,7 @@ export default function PanelPageTemplate({ panel }: Props) {
 
 
         {/* 5G Live buyer guide — outside original hero */}
-        {panel.slug === "5g-live-iptv-reseller-panel-credits" && locale === "en" && (
+        {panel.slug === "5g-live-iptv-reseller-panel-uk" && locale === "en" && (
           <section
             id="fiveg-live-seo-content"
             aria-label="5G Live IPTV reseller credits and setup guide"
@@ -2037,7 +2037,7 @@ export default function PanelPageTemplate({ panel }: Props) {
                   <p style={{ color: "var(--text-secondary)", lineHeight: 1.85 }}>
                     If your buyers need another product option,
                     compare the{" "}
-                    <Link href="/en/zen-4k-iptv-reseller-panel">
+                    <Link href="/en/zen-4k-iptv-panel-reseller">
                       Zen 4K IPTV reseller panel
                     </Link>{" "}
                     for its own credit and dashboard arrangements.
@@ -2046,7 +2046,7 @@ export default function PanelPageTemplate({ panel }: Props) {
                   <p style={{ color: "var(--text-secondary)", lineHeight: 1.85 }}>
                     For an alternative international reseller
                     package, evaluate the{" "}
-                    <Link href="/en/geo-iptv-reseller-panel-credits">
+                    <Link href="/en/geo-iptv-reseller-dashboard">
                       GEO IPTV reseller panel
                     </Link>{" "}
                     and check its region-specific conditions.
@@ -2059,7 +2059,7 @@ export default function PanelPageTemplate({ panel }: Props) {
 
 
         {/* Magnum Golden OTT guide — outside the original hero */}
-        {panel.slug === "magnum-golden-ott-reseller-panel-credits" && locale === "en" && (
+        {panel.slug === "buy-magnum-golden-iptv-credits" && locale === "en" && (
           <section
             id="magnum-seo-content"
             aria-label="Magnum Golden OTT reseller panel buying guide"
@@ -2172,7 +2172,7 @@ export default function PanelPageTemplate({ panel }: Props) {
                   <p style={{ color: "var(--text-secondary)", lineHeight: 1.85 }}>
                     To compare other higher-resolution package
                     options, review the{" "}
-                    <Link href="/en/ultra-8k-ott-iptv-reseller-panel">
+                    <Link href="/en/cheap-ultra-8k-iptv-reseller-panel">
                       Ultra 8K OTT reseller panel
                     </Link>{" "}
                     while checking actual device and content
@@ -2513,7 +2513,7 @@ export default function PanelPageTemplate({ panel }: Props) {
               </span>
             </h2>
             <p style={{ color: "var(--text-secondary)", maxWidth: 560, margin: "0 auto 2.5rem", lineHeight: 1.7 }}>
-              {panel.slug === "nexon-reseller-panel-credits"
+              {panel.slug === "nexon-iptv-reseller-panel-uk"
                 ? "Explore Nexon reseller credits and dashboard options. Contact us to confirm wholesale pricing, credit requirements, trial availability, activation procedures, support hours and regional service conditions."
                 : panel.slug === "infinity-premium-iptv-reseller-panel"
                 ? "Explore Infinity Premium reseller credits and dashboard options. Contact us to confirm wholesale pricing, credit requirements, trial availability, activation procedures, support hours and regional service conditions."

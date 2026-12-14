@@ -16,7 +16,7 @@ export async function generateMetadata({
   const { locale, slug } = await params;
 
   const seo =
-    slug === "4k-ott-iptv-reseller-panel"
+    slug === "4k-ott-iptv-reseller-subscription"
       ? FOUR_K_OTT_METADATA[locale]
       : LION_DINO_METADATA[slug]?.[locale];
 

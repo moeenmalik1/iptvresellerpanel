@@ -7,7 +7,7 @@ export const LION_DINO_METADATA: Record<
   string,
   Record<string, SeoMeta>
 > = {
-  "lion-ott-iptv-reseller-panel": {
+  "lion-iptv-reseller-panel-uk": {
     en: {
       title: "Lion OTT IPTV Reseller Panel | Credits & Setup",
       description: "Explore Lion OTT reseller credits, IPTV subscription management, supplier terms and dashboard setup. Compare premium IPTV options before buying.",
@@ -42,7 +42,7 @@ export const LION_DINO_METADATA: Record<
     },
   },
 
-  "dino-iptv-reseller-panel": {
+  "buy-dino-iptv-credits": {
     en: {
       title: "Dino IPTV Reseller Panel | Wholesale Credits",
       description: "Compare Dino IPTV reseller credits, wholesale IPTV supplier terms, premium IPTV package options and subscription management tools.",
