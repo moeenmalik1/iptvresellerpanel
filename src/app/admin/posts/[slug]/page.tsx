@@ -734,9 +734,9 @@ function PostEditor() {
 
                                                                               </Field>
 
-                                                                              <Field label="Locale">
+                                                                              <Field label={isNew ? "Locale (always English — auto-translates on publish)" : "Locale"}>
 
-                                                                                                <select value={locale} onChange={(e) => setLocale(e.target.value)} disabled={!isNew} style={{ ...inputStyle, opacity: isNew ? 1 : 0.6 }}>
+                                                                                                <select value={locale} onChange={(e) => setLocale(e.target.value)} disabled style={{ ...inputStyle, opacity: 0.6 }}>
 
                                                                                                   {LOCALES.map((l) => (
 
