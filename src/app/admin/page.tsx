@@ -1,15 +1,64 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import type { BlogPost } from "@/app/lib/blogStore";
+import { TRANSLATION_LOCALES } from "@/app/lib/blogLocaleTools";
+import { runTranslationJob } from "@/app/lib/blogTranslationClient";
 
 export default function AdminDashboard() {
     const router = useRouter();
     const [posts, setPosts] = useState<BlogPost[]>([]);
     const [loading, setLoading] = useState(true);
     const [busySlug, setBusySlug] = useState<string | null>(null);
+    const [bulkTranslating, setBulkTranslating] = useState(false);
+    const [bulkLog, setBulkLog] = useState<string[]>([]);
+
+  // Every published English post whose slug is missing from at least one
+  // other locale. These are the posts a translation run never reached —
+  // typically because they were created before auto-translate-on-publish
+  // existed, or because "Translate Missing Languages" was never clicked.
+  const missingTranslations = useMemo(() => {
+    const bySlugLocale = new Set(posts.map((p) => `${p.locale}:${p.slug}`));
+    return posts
+      .filter((p) => p.locale === "en" && p.status === "published")
+      .map((p) => ({
+        post: p,
+        missingLocales: TRANSLATION_LOCALES.filter(
+          (l) => !bySlugLocale.has(`${l}:${p.slug}`)
+        ),
+      }))
+      .filter((entry) => entry.missingLocales.length > 0);
+  }, [posts]);
+
+  const handleTranslateAllMissing = async () => {
+    if (bulkTranslating || missingTranslations.length === 0) return;
+    setBulkTranslating(true);
+    setBulkLog([]);
+    for (const { post, missingLocales } of missingTranslations) {
+      setBulkLog((log) => [...log, `${post.title} — translating ${missingLocales.join(", ")}…`]);
+      try {
+        const results = await runTranslationJob(post.slug, missingLocales);
+        const failed = results.filter((r) => r.status === "failed");
+        const published = results.filter((r) => r.status === "published");
+        setBulkLog((log) => [
+          ...log.slice(0, -1),
+          `${post.title} — ${published.length} published` +
+            (failed.length
+              ? `, ${failed.length} failed (${failed.map((r) => r.locale).join(", ")})`
+              : ""),
+        ]);
+      } catch (error) {
+        setBulkLog((log) => [
+          ...log.slice(0, -1),
+          `${post.title} — failed: ${error instanceof Error ? error.message : "Unknown error"}`,
+        ]);
+      }
+    }
+    setBulkTranslating(false);
+    loadPosts();
+  };
 
   const loadPosts = async () => {
         setLoading(true);
@@ -80,6 +129,17 @@ export default function AdminDashboard() {
                                                 </p>
                                     </div>
                                     <div style={{ display: "flex", gap: 10 }}>
+                                                {missingTranslations.length > 0 && (
+                                                  <button
+                                                    onClick={handleTranslateAllMissing}
+                                                    disabled={bulkTranslating}
+                                                    style={ghostBtn}
+                                                  >
+                                                    {bulkTranslating
+                                                      ? "Translating…"
+                                                      : `Translate All Missing (${missingTranslations.length})`}
+                                                  </button>
+                                                )}
                                                 <Link href="/admin/posts/new" style={primaryBtn}>
                                                               + New Post
                                                 </Link>
@@ -88,7 +148,27 @@ export default function AdminDashboard() {
                                                 </button>
                                     </div>
                           </div>
-                
+
+                  {bulkLog.length > 0 && (
+                    <div
+                      className="glass-card"
+                      style={{
+                        padding: "1rem 1.25rem",
+                        borderRadius: 14,
+                        marginBottom: "1.5rem",
+                        fontSize: "0.8rem",
+                        color: "var(--text-secondary)",
+                        display: "flex",
+                        flexDirection: "column",
+                        gap: 6,
+                      }}
+                    >
+                      {bulkLog.map((line, i) => (
+                        <div key={i}>{line}</div>
+                      ))}
+                    </div>
+                  )}
+
                   {loading ? (
                     <p style={{ color: "var(--text-muted)" }}>Loading posts…</p>
                   ) : posts.length === 0 ? (
@@ -130,9 +210,9 @@ export default function AdminDashboard() {
                                                                                                                     }}
                                                                                                                 >
                                                                                             {post.status === "published" ? "Published" : "Draft"}
-                                                                                            </span>
+                                                                                           </span>
                                                                                           <span style={{ fontSize: "0.7rem", color: "var(--text-muted)" }}>
-                                                                                            {post.locale.toUpperCase()} · {post.category}
+                                                                                          {post.locale.toUpperCase()} · {post.category}
                                                                                             </span>
                                                                       </div>
                                                                       <div
