@@ -1,6 +1,12 @@
 import type { BlogPost } from "./blogStore";
 import { blogSourceHash } from "./blogTranslationVersion";
-import { extractArticleFaqs, isBlogLocale, type BlogLocale } from "./blogLocaleTools";
+import {
+  extractArticleFaqs,
+  isBlogLocale,
+  isRegionalEnglishLocale,
+  regionalizeEnglish,
+  type BlogLocale,
+} from "./blogLocaleTools";
 
 const LABELS: Record<BlogLocale, string> = {
   en: "English", "en-gb": "British English", "en-au": "Australian English",
@@ -327,7 +333,47 @@ export async function translateBlogPost(source: BlogPost, locale: string): Promi
   if (!isBlogLocale(locale) || locale === "en") throw new TranslationError("Invalid target translation locale.");
   if (source.locale !== "en") throw new TranslationError("Automatic translations must originate from the English article.");
 
+  // en-gb/en-au are still English: a machine-translation model has nothing to
+  // translate and the Cloudflare m2m100 model does not even support them as
+  // target codes. Rewrite British/Australian spelling and vocabulary with a
+  // fixed dictionary instead (see regionalizeEnglish) - deterministic, free,
+  // and incapable of mangling Markdown the way a translation model can.
+  if (isRegionalEnglishLocale(locale)) {
+    const title = regionalizeEnglish(source.title, locale);
+    const excerpt = regionalizeEnglish(source.excerpt, locale);
+    const seoTitle = regionalizeEnglish(source.seoTitle, locale);
+    const seoDescription = regionalizeEnglish(source.seoDescription, locale);
+    const focusKeyword = regionalizeEnglish(source.focusKeyword, locale);
+    const content = regionalizeEnglish(source.content, locale);
+    const inlineFaqs = extractArticleFaqs(content);
+    const faqs = inlineFaqs.length
+      ? inlineFaqs
+      : (source.faqs || []).map(({ q, a }) => ({
+          q: regionalizeEnglish(q, locale),
+          a: regionalizeEnglish(a, locale),
+        }));
+    const image = source.featuredImage
+      ? {
+          ...source.featuredImage,
+          alt: regionalizeEnglish(source.featuredImage.alt, locale),
+          title: regionalizeEnglish(source.featuredImage.title, locale),
+          caption: regionalizeEnglish(source.featuredImage.caption, locale),
+          description: regionalizeEnglish(source.featuredImage.description, locale),
+        }
+      : null;
+
+    return {
+      ...source, locale, title, excerpt, seoTitle, seoDescription, focusKeyword, content,
+      featuredImage: image, faqs, updatedAt: new Date().toISOString(),
+      translationOrigin: "ai",
+      translationSourceUpdatedAt: source.updatedAt,
+      translationSourceHash: blogSourceHash(source),
+      status: "published", publishedAt: source.publishedAt ?? new Date().toISOString(),
+    };
+  }
+
   const translateField = async (name: string, value: string) => {
+    if (!value) return value;
     try {
       return await infer(value, locale);
     } catch (error) {
@@ -337,11 +383,12 @@ export async function translateBlogPost(source: BlogPost, locale: string): Promi
     }
   };
 
-  const [title, excerpt, seoTitle, seoDescription, category, content] = await Promise.all([
+  const [title, excerpt, seoTitle, seoDescription, focusKeyword, category, content] = await Promise.all([
     translateField("title", source.title),
     translateField("excerpt", source.excerpt),
     translateField("seoTitle", source.seoTitle),
     translateField("seoDescription", source.seoDescription),
+    translateField("focusKeyword", source.focusKeyword),
     translateField("category", source.category),
     translateMarkdown(source.content, locale),
   ]);
@@ -358,7 +405,7 @@ export async function translateBlogPost(source: BlogPost, locale: string): Promi
     description: source.featuredImage.description ? await infer(source.featuredImage.description, locale) : "",
   } : null;
 
-  return { ...source, locale, title, excerpt, seoTitle, seoDescription, category, content,
+  return { ...source, locale, title, excerpt, seoTitle, seoDescription, focusKeyword, category, content,
     featuredImage: image, faqs, updatedAt: new Date().toISOString(),
     translationOrigin: "ai",
     translationSourceUpdatedAt: source.updatedAt,
