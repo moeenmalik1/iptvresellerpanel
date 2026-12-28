@@ -8,6 +8,8 @@ import Link from "next/link";
 
 import { formatRichText } from "@/app/lib/richText";
 import SeoRichTextEditor from "@/app/components/SeoRichTextEditor";
+import { runTranslationJob } from "@/app/lib/blogTranslationClient";
+import { extractArticleFaqs } from "@/app/lib/blogLocaleTools";
 
 import type { BlogPost, BlogPostImage, BlogFaq } from "@/app/lib/blogStore";
 
@@ -173,56 +175,6 @@ function scoreColor(score: number): string {
 }
 
 const emptyImage: BlogPostImage = { url: "", alt: "", title: "", caption: "", description: "" };
-
-type TranslationResult = {
-  locale: string;
-  status: "published" | "skipped" | "failed";
-  message?: string;
-};
-
-const TRANSLATE_POLL_INTERVAL_MS = 2500;
-const TRANSLATE_POLL_TIMEOUT_MS = 280_000; // stay under the route's 300s maxDuration
-
-/**
- * Starts a translation run and polls for completion instead of holding one
- * HTTP request open. A long post can take longer to translate than the CDN
- * edge's ~100s proxy timeout, which used to surface as an HTTP 524 even
- * though the server-side work finished and saved moments later.
- */
-async function runTranslationJob(
-  displaySlug: string,
-  locales: string[]
-): Promise<TranslationResult[]> {
-  const startRes = await fetch(
-    `/api/admin/posts/${encodeURIComponent(displaySlug)}/translate`,
-    {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ locales }),
-    }
-  );
-  const startData = await startRes.json();
-  if (!startRes.ok) {
-    throw new Error(startData.error || "Translation request failed");
-  }
-
-  const deadline = Date.now() + TRANSLATE_POLL_TIMEOUT_MS;
-  while (Date.now() < deadline) {
-    await new Promise((resolve) => setTimeout(resolve, TRANSLATE_POLL_INTERVAL_MS));
-    const statusRes = await fetch(
-      `/api/admin/posts/${encodeURIComponent(displaySlug)}/translate`
-    );
-    const statusData = await statusRes.json();
-    if (!statusRes.ok) {
-      throw new Error(statusData.error || "Could not check translation status");
-    }
-    if (statusData.done) {
-      if (statusData.error) throw new Error(statusData.error);
-      return Array.isArray(statusData.results) ? statusData.results : [];
-    }
-  }
-  throw new Error("Translation is taking longer than expected; check back shortly.");
-}
 
 function PostEditor() {
 
@@ -427,6 +379,13 @@ function PostEditor() {
     }
   };
 
+  // If the author writes a "## FAQs" section with "### Question" headings
+  // directly in the content box, that is the source of truth - same rule
+  // the translation pipeline already follows. Otherwise fall back to the
+  // separate manually-entered FAQ fields below the content box.
+  const inlineFaqs = useMemo(() => extractArticleFaqs(content), [content]);
+  const contentOwnsFaqs = inlineFaqs.length > 0;
+
   const buildPayload = (status: "draft" | "published") => ({
 
         locale,
@@ -451,7 +410,7 @@ function PostEditor() {
 
         featuredImage: featuredImage.url ? featuredImage : null,
 
-        faqs,
+        faqs: contentOwnsFaqs ? inlineFaqs : faqs,
 
         status,
 
@@ -504,6 +463,18 @@ function PostEditor() {
                 setError("Title and slug are required.");
 
                 return;
+
+        }
+
+        if (status === "published" && locale === "en" && seo.score < 50) {
+
+                const proceed = window.confirm(
+
+                  `This post's SEO score is ${seo.score}/100 (Not optimized). Publish anyway?\n\nTip: check the SEO Analysis panel on the right - a focus keyword that matches your title, slug, first paragraph and a subheading is usually the fastest way to raise it.`
+
+                );
+
+                if (!proceed) return;
 
         }
 
@@ -901,15 +872,45 @@ function PostEditor() {
 
                                                                               <h3 style={{ ...sectionTitle, margin: 0 }}>FAQs (optional, adds FAQ schema)</h3>
 
+                                                                              {!contentOwnsFaqs && (
+
                                                                               <button onClick={() => setFaqs((p) => [...p, { q: "", a: "" }])} style={ghostBtnSmall}>
 
                                                                                                 + Add FAQ
 
                                                                               </button>
 
+                                                                              )}
+
                                                               </div>
 
-                                                  {faqs.map((faq, idx) => (
+                                                  {contentOwnsFaqs ? (
+
+                                                  <div>
+
+                                                    <p style={{ fontSize: "0.82rem", color: "var(--text-secondary)", marginBottom: 10 }}>
+
+                                                      Detected {inlineFaqs.length} FAQ{inlineFaqs.length === 1 ? "" : "s"} from the &quot;## FAQs&quot; section in your content box above - these will be saved automatically and the manual fields below are not used. Remove that section from the content box if you&apos;d rather enter FAQs manually here.
+
+                                                    </p>
+
+                                                    {inlineFaqs.map((faq, idx) => (
+
+                                                    <div key={idx} style={{ marginBottom: 10, paddingBottom: 10, borderBottom: idx < inlineFaqs.length - 1 ? "1px solid var(--border-color)" : "none" }}>
+
+                                                      <div style={{ fontWeight: 600, fontSize: "0.85rem", color: "var(--text-primary)" }}>{faq.q}</div>
+
+                                                      <div style={{ fontSize: "0.8rem", color: "var(--text-secondary)" }}>{faq.a}</div>
+
+                                                    </div>
+
+                                                    ))}
+
+                                                  </div>
+
+                                                  ) : (
+
+                                                  faqs.map((faq, idx) => (
 
                           <div key={idx} style={{ marginBottom: 14, paddingBottom: 14, borderBottom: idx < faqs.length - 1 ? "1px solid var(--border-color)" : "none" }}>
 
@@ -925,7 +926,9 @@ function PostEditor() {
 
                           </div>
 
-                        ))}
+                        ))
+
+                        )}
 
                                                 </div>
 
