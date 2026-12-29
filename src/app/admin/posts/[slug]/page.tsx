@@ -570,12 +570,6 @@ function PostEditor() {
 
   };
 
-  const updateFaq = (idx: number, field: "q" | "a", value: string) => {
-
-        setFaqs((prev) => prev.map((f, i) => (i === idx ? { ...f, [field]: value } : f)));
-
-  };
-
   if (loading) {
 
         return (
@@ -866,71 +860,69 @@ function PostEditor() {
 
       {/* FAQs */}
 
-                                                <div className="glass-card" style={{ padding: "1.5rem", borderRadius: 16 }}>
+      <div className="glass-card" style={{ padding: "1.5rem", borderRadius: 16 }}>
 
-                                                              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 12 }}>
+        <h3 style={{ ...sectionTitle, margin: "0 0 12px" }}>FAQs (optional, adds FAQ schema)</h3>
 
-                                                                              <h3 style={{ ...sectionTitle, margin: 0 }}>FAQs (optional, adds FAQ schema)</h3>
+        {contentOwnsFaqs ? (
 
-                                                                              {!contentOwnsFaqs && (
+          <div>
 
-                                                                              <button onClick={() => setFaqs((p) => [...p, { q: "", a: "" }])} style={ghostBtnSmall}>
+            <p style={{ fontSize: "0.82rem", color: "var(--text-secondary)", marginBottom: 10 }}>
 
-                                                                                                + Add FAQ
+              Detected {inlineFaqs.length} FAQ{inlineFaqs.length === 1 ? "" : "s"} from the &quot;## FAQs&quot; section in your content box above - these will be saved automatically.
 
-                                                                              </button>
+            </p>
 
-                                                                              )}
+            {inlineFaqs.map((faq, idx) => (
 
-                                                              </div>
+            <div key={idx} style={{ marginBottom: 10, paddingBottom: 10, borderBottom: idx < inlineFaqs.length - 1 ? "1px solid var(--border-color)" : "none" }}>
 
-                                                  {contentOwnsFaqs ? (
+              <div style={{ fontWeight: 600, fontSize: "0.85rem", color: "var(--text-primary)" }}>{faq.q}</div>
 
-                                                  <div>
+              <div style={{ fontSize: "0.8rem", color: "var(--text-secondary)" }}>{faq.a}</div>
 
-                                                    <p style={{ fontSize: "0.82rem", color: "var(--text-secondary)", marginBottom: 10 }}>
+            </div>
 
-                                                      Detected {inlineFaqs.length} FAQ{inlineFaqs.length === 1 ? "" : "s"} from the &quot;## FAQs&quot; section in your content box above - these will be saved automatically and the manual fields below are not used. Remove that section from the content box if you&apos;d rather enter FAQs manually here.
+            ))}
 
-                                                    </p>
+          </div>
 
-                                                    {inlineFaqs.map((faq, idx) => (
+        ) : faqs.length > 0 ? (
 
-                                                    <div key={idx} style={{ marginBottom: 10, paddingBottom: 10, borderBottom: idx < inlineFaqs.length - 1 ? "1px solid var(--border-color)" : "none" }}>
+          <div>
 
-                                                      <div style={{ fontWeight: 600, fontSize: "0.85rem", color: "var(--text-primary)" }}>{faq.q}</div>
+            <p style={{ fontSize: "0.82rem", color: "var(--text-secondary)", marginBottom: 10 }}>
 
-                                                      <div style={{ fontSize: "0.8rem", color: "var(--text-secondary)" }}>{faq.a}</div>
+              {faqs.length} FAQ{faqs.length === 1 ? "" : "s"} saved on this post (added before content-box FAQs were supported). Add a &quot;## FAQs&quot; section in your content box above to replace these.
 
-                                                    </div>
+            </p>
 
-                                                    ))}
+            {faqs.map((faq, idx) => (
 
-                                                  </div>
+            <div key={idx} style={{ marginBottom: 10, paddingBottom: 10, borderBottom: idx < faqs.length - 1 ? "1px solid var(--border-color)" : "none" }}>
 
-                                                  ) : (
+              <div style={{ fontWeight: 600, fontSize: "0.85rem", color: "var(--text-primary)" }}>{faq.q}</div>
 
-                                                  faqs.map((faq, idx) => (
+              <div style={{ fontSize: "0.8rem", color: "var(--text-secondary)" }}>{faq.a}</div>
 
-                          <div key={idx} style={{ marginBottom: 14, paddingBottom: 14, borderBottom: idx < faqs.length - 1 ? "1px solid var(--border-color)" : "none" }}>
+            </div>
 
-                                            <input value={faq.q} onChange={(e) => updateFaq(idx, "q", e.target.value)} placeholder="Question" style={{ ...inputStyle, marginBottom: 8 }} />
+            ))}
 
-                                            <textarea value={faq.a} onChange={(e) => updateFaq(idx, "a", e.target.value)} placeholder="Answer" style={{ ...inputStyle, minHeight: 50 }} />
+          </div>
 
-                                            <button onClick={() => setFaqs((p) => p.filter((_, i) => i !== idx))} style={{ ...ghostBtnSmall, color: "#ef4444", marginTop: 8 }}>
+        ) : (
 
-                                                                Remove
+          <p style={{ fontSize: "0.82rem", color: "var(--text-muted)" }}>
 
-                                            </button>
+            Add a &quot;## FAQs&quot; section with &quot;### Question&quot; headings in your content box above to include FAQ schema.
 
-                          </div>
+          </p>
 
-                        ))
+        )}
 
-                        )}
-
-                                                </div>
+      </div>
 
                                     </div>
 
