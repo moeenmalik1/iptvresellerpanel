@@ -98,6 +98,45 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }
   }
 
+  // Like addPage, but for pages whose slug is localized per locale (a
+  // translated blog post's own slug, not a copy of the English one) - each
+  // locale gets its own path, and alternates point at each locale's own
+  // path rather than one path shared across all of them.
+  function addLocalizedPage(
+    pathsByLocale: Partial<Record<Locale, string>>,
+    priority: number,
+    changeFrequency: PageConfig["changeFrequency"],
+    lastModified?: Date
+  ) {
+    const availableLocales = (Object.keys(pathsByLocale) as Locale[]).filter((l) =>
+      LOCALES.includes(l)
+    );
+    if (availableLocales.length === 0) return;
+
+    const languages: Record<string, string> = {};
+    for (const locale of availableLocales) {
+      languages[locale] = createUrl(locale, pathsByLocale[locale]!);
+    }
+
+    for (const locale of availableLocales) {
+      const url = createUrl(locale, pathsByLocale[locale]!);
+
+      if (seenUrls.has(url)) {
+        continue;
+      }
+
+      seenUrls.add(url);
+
+      entries.push({
+        url,
+        changeFrequency,
+        priority,
+        ...(lastModified ? { lastModified } : {}),
+        alternates: { languages },
+      });
+    }
+  }
+
   // 1. Static website pages.
   // All supported locale homepages have their own URLs.
   for (const page of STATIC_PAGES) {
@@ -143,10 +182,16 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   try {
     const posts = await listPosts();
 
+    // Grouped by article identity, not by slug - a translation's own slug
+    // is localized per locale now (e.g. /es/guides/guia-creditos-gtv vs
+    // /en/guides/gtv-credits-guide), so the English post's own slug is
+    // what ties its translations together (via each one's sourceSlug;
+    // see getTranslatedPost in blogStore.ts for the same fallback used
+    // here for older posts saved before per-locale slugs existed).
     const publishedBlogs = new Map<
       string,
       {
-        locales: Set<Locale>;
+        pathsByLocale: Partial<Record<Locale, string>>;
         updatedAt?: Date;
       }
     >();
@@ -179,7 +224,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         continue;
       }
 
-      const existing = publishedBlogs.get(slug);
+      const articleKey = post.locale === "en" ? slug : post.sourceSlug?.trim() || slug;
+      const existing = publishedBlogs.get(articleKey);
 
       // Validate modification dates before
       // writing them into XML.
@@ -194,7 +240,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
           : undefined;
 
       if (existing) {
-        existing.locales.add(locale);
+        existing.pathsByLocale[locale] = `/guides/${slug}`;
 
         if (
           validDate &&
@@ -204,30 +250,16 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
           existing.updatedAt = validDate;
         }
       } else {
-        publishedBlogs.set(slug, {
-          locales: new Set([locale]),
+        publishedBlogs.set(articleKey, {
+          pathsByLocale: { [locale]: `/guides/${slug}` },
           updatedAt: validDate,
         });
       }
     }
 
     // Generate sitemap URLs for published blogs.
-    for (const [slug, blog] of publishedBlogs) {
-      const availableLocales = LOCALES.filter(
-        (locale) => blog.locales.has(locale)
-      );
-
-      if (availableLocales.length === 0) {
-        continue;
-      }
-
-      addPage(
-        `/guides/${slug}`,
-        0.8,
-        "weekly",
-        availableLocales,
-        blog.updatedAt
-      );
+    for (const [, blog] of publishedBlogs) {
+      addLocalizedPage(blog.pathsByLocale, 0.8, "weekly", blog.updatedAt);
     }
   } catch (error) {
     // Preserve the static sitemap if Redis
