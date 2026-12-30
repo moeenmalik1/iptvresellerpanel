@@ -50,6 +50,24 @@ export function articleOwnsFaqs(content: string): boolean {
   return extractArticleFaqs(content).length > 0;
 }
 
+/**
+ * Same convention the admin editor uses for the English slug (see
+ * slugify() in admin/posts/[slug]/page.tsx), plus accent-stripping so a
+ * translated title ("Guía completa de créditos") doesn't lose its letters
+ * entirely - just their diacritics - on the way to a URL-safe slug.
+ */
+export function slugify(input: string): string {
+  return input
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .trim()
+    .replace(/[^a-z0-9\s-]/g, "")
+    .replace(/\s+/g, "-")
+    .replace(/-+/g, "-")
+    .replace(/^-|-$/g, "");
+}
+
 export function publishedTranslationLocales(posts: Pick<BlogPost, "locale" | "status">[]): string[] {
   return posts.filter((p) => p.status === "published" && isBlogLocale(p.locale)).map((p) => p.locale);
 }

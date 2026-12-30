@@ -1,10 +1,12 @@
 import type { BlogPost } from "./blogStore";
+import { slugExists } from "./blogStore";
 import { blogSourceHash } from "./blogTranslationVersion";
 import {
   extractArticleFaqs,
   isBlogLocale,
   isRegionalEnglishLocale,
   regionalizeEnglish,
+  slugify,
   type BlogLocale,
 } from "./blogLocaleTools";
 
@@ -329,6 +331,21 @@ async function translateMarkdown(content: string, locale: BlogLocale): Promise<s
   return result;
 }
 
+/**
+ * Slugify the translated title and make sure the result isn't already
+ * taken by some *other* article in this locale (two different English
+ * titles can translate to the same words). Falls back to the English
+ * slug if the translated title slugifies to nothing (e.g. a title made
+ * entirely of characters the slugifier strips).
+ */
+async function localizedSlug(translatedTitle: string, locale: string, englishSlug: string): Promise<string> {
+  const base = slugify(translatedTitle) || englishSlug;
+  if (!(await slugExists(locale, base))) return base;
+  let n = 2;
+  while (await slugExists(locale, `${base}-${n}`)) n += 1;
+  return `${base}-${n}`;
+}
+
 export async function translateBlogPost(source: BlogPost, locale: string): Promise<BlogPost> {
   if (!isBlogLocale(locale) || locale === "en") throw new TranslationError("Invalid target translation locale.");
   if (source.locale !== "en") throw new TranslationError("Automatic translations must originate from the English article.");
@@ -361,9 +378,10 @@ export async function translateBlogPost(source: BlogPost, locale: string): Promi
           description: regionalizeEnglish(source.featuredImage.description, locale),
         }
       : null;
+    const slug = await localizedSlug(seoTitle || title, locale, source.slug);
 
     return {
-      ...source, locale, title, excerpt, seoTitle, seoDescription, focusKeyword, content,
+      ...source, locale, slug, sourceSlug: source.slug, title, excerpt, seoTitle, seoDescription, focusKeyword, content,
       featuredImage: image, faqs, updatedAt: new Date().toISOString(),
       translationOrigin: "ai",
       translationSourceUpdatedAt: source.updatedAt,
@@ -404,8 +422,9 @@ export async function translateBlogPost(source: BlogPost, locale: string): Promi
     caption: source.featuredImage.caption ? await infer(source.featuredImage.caption, locale) : "",
     description: source.featuredImage.description ? await infer(source.featuredImage.description, locale) : "",
   } : null;
+  const slug = await localizedSlug(seoTitle || title, locale, source.slug);
 
-  return { ...source, locale, title, excerpt, seoTitle, seoDescription, focusKeyword, category, content,
+  return { ...source, locale, slug, sourceSlug: source.slug, title, excerpt, seoTitle, seoDescription, focusKeyword, category, content,
     featuredImage: image, faqs, updatedAt: new Date().toISOString(),
     translationOrigin: "ai",
     translationSourceUpdatedAt: source.updatedAt,

@@ -1,4 +1,4 @@
-import { getPost, savePost, type BlogPost } from "./blogStore";
+import { getTranslatedPost, savePost, type BlogPost } from "./blogStore";
 import { BLOG_LOCALES, TRANSLATION_LOCALES } from "./blogLocaleTools";
 import { translateBlogPost } from "./cloudflareBlogTranslate";
 import { revalidatePath } from "next/cache";
@@ -21,7 +21,7 @@ export async function publishTranslations(source: BlogPost, targetLocales: reado
       const locale = queue.shift()!;
       try {
         if (!BLOG_LOCALES.some((l) => l === locale) || locale === "en") throw new Error("Invalid locale");
-        const current = await getPost(locale, source.slug);
+        const current = await getTranslatedPost(source.slug, locale);
         if (current) {
           if (current.status !== "published") {
             outcomes.push({
@@ -58,7 +58,7 @@ export async function publishTranslations(source: BlogPost, targetLocales: reado
         }
         const translated = await translateBlogPost(source, locale);
         await savePost(translated);
-        revalidatePath(`/${locale}/guides/${source.slug}`);
+        revalidatePath(`/${locale}/guides/${translated.slug}`);
         revalidatePath(`/${locale}/guides`);
         outcomes.push({ locale, status: "published" });
       } catch (error) {

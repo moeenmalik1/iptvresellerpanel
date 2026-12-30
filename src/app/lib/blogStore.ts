@@ -33,6 +33,17 @@ export interface BlogPost {
       translationOrigin?: "ai" | "manual";
       translationSourceUpdatedAt?: string;
       translationSourceHash?: string;
+      /**
+       * For a non-English locale: the slug of the English article this post
+       * was translated from. The slug itself is now localized per locale
+       * (e.g. /es/guides/guia-creditos-gtv vs /en/guides/gtv-credits-guide),
+       * so this is what actually ties a translation back to its source -
+       * code should never assume two locales share one slug. Absent on
+       * English posts, and on older translations saved before this field
+       * existed (which do still share the English slug; see
+       * getTranslatedPost below for the fallback that covers them).
+       */
+      sourceSlug?: string;
 }
 
 const INDEX_KEY = "admin_blog_index";
@@ -105,4 +116,24 @@ export async function getPublishedPosts(locale: string): Promise<BlogPost[]> {
 export async function slugExists(locale: string, slug: string): Promise<boolean> {
       const existing = await getPost(locale, slug);
       return Boolean(existing);
+}
+
+/**
+ * Find the post in `locale` that is the translation of the English article
+ * at `englishSlug` - regardless of what that translation's own slug is.
+ * Matches on sourceSlug (how every post saved since per-locale slugs was
+ * added identifies its source); falls back to a direct slug match for
+ * older translations saved back when every locale still shared the
+ * English article's slug.
+ */
+export async function getTranslatedPost(englishSlug: string, locale: string): Promise<BlogPost | null> {
+      if (locale === "en") return getPost("en", englishSlug);
+      const direct = await getPost(locale, englishSlug);
+      if (direct && !direct.sourceSlug) return direct;
+      const all = await listPosts();
+      return (
+              all.find((p) => p.locale === locale && p.sourceSlug === englishSlug) ??
+              direct ??
+              null
+      );
 }
