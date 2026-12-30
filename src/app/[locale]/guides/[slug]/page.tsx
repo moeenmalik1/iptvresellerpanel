@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import Header from "@/app/components/Header";
 import Footer from "@/app/components/Footer";
 import { getGuides, type GuideData } from "@/app/lib/guidesData";
-import { getPost, slugExists, type BlogPostImage } from "@/app/lib/blogStore";
+import { getPost, getTranslatedPost, type BlogPostImage } from "@/app/lib/blogStore";
 import { formatRichText } from "@/app/lib/richText";
 import { setRequestLocale } from "next-intl/server";
 import HreflangAlternates from "@/app/components/HreflangAlternates";
@@ -49,6 +49,7 @@ export default async function GuideDetailPage({
   const guides = getGuides(locale);
   let guide: DisplayGuide | undefined = guides.find((g) => g.id === slug);
   let adminPostLocales: string[] | undefined;
+  let adminPostPaths: Record<string, string> | undefined;
 
   if (!guide) {
     const dynamicPost = await getPost(locale, slug).catch(() => null);
@@ -68,15 +69,25 @@ export default async function GuideDetailPage({
         updatedAt: dynamicPost.updatedAt,
       };
 
-      // Admin posts may only exist in some locales — only list the ones
-      // that genuinely have this slug published, so hreflang doesn't 404.
+      // Admin posts may only exist in some locales, and each locale's own
+      // slug is now localized (translated, not a copy of the English one) -
+      // so finding a sibling translation means following sourceSlug back to
+      // this same English article, not re-checking this locale's own slug
+      // against every other locale. getTranslatedPost does that lookup and
+      // falls back to a same-slug check for older posts saved before
+      // per-locale slugs existed.
       const ALL_LOCALES = ["en", "en-gb", "en-au", "es", "fr", "sv", "pt", "no"];
-      const existsFlags = await Promise.all(
-        ALL_LOCALES.map((l) =>
-          l === locale ? Promise.resolve(true) : slugExists(l, slug).catch(() => false)
-        )
+      const englishSlug = locale === "en" ? slug : dynamicPost.sourceSlug ?? slug;
+      const siblings = await Promise.all(
+        ALL_LOCALES.map(async (l) => {
+          if (l === locale) return [l, slug] as const;
+          const sibling = await getTranslatedPost(englishSlug, l).catch(() => null);
+          return sibling && sibling.status === "published" ? ([l, sibling.slug] as const) : null;
+        })
       );
-      adminPostLocales = ALL_LOCALES.filter((_, i) => existsFlags[i]);
+      const found = siblings.filter((s): s is readonly [string, string] => s !== null);
+      adminPostLocales = found.map(([l]) => l);
+      adminPostPaths = Object.fromEntries(found.map(([l, s]) => [l, `guides/${s}`]));
     }
   }
 
@@ -163,7 +174,7 @@ export default async function GuideDetailPage({
       <title>{guide.seoTitle}</title>
       <meta name="description" content={guide.seoDescription} />
       <link rel="canonical" href={`https://www.iptvreseller.live/${locale}/guides/${guide.id}`} />
-      <HreflangAlternates path={`guides/${guide.id}`} locales={adminPostLocales} />
+      <HreflangAlternates path={`guides/${guide.id}`} locales={adminPostLocales} paths={adminPostPaths} />
 
       {/* Structured dynamic schemas */}
       <script
