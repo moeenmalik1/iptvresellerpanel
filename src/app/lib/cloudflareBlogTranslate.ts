@@ -332,14 +332,15 @@ async function translateMarkdown(content: string, locale: BlogLocale): Promise<s
 }
 
 /**
- * Slugify the translated title and make sure the result isn't already
- * taken by some *other* article in this locale (two different English
- * titles can translate to the same words). Falls back to the English
- * slug if the translated title slugifies to nothing (e.g. a title made
- * entirely of characters the slugifier strips).
+ * Slugify the translated focus keyword (the same source the admin editor's
+ * own SEO checklist wants the slug to contain - see the kwSlug check in
+ * admin/posts/[slug]/page.tsx) and make sure the result isn't already taken
+ * by some *other* article in this locale. Falls back to the translated
+ * title, then the English slug, if the keyword is empty or slugifies to
+ * nothing.
  */
-async function localizedSlug(translatedTitle: string, locale: string, englishSlug: string): Promise<string> {
-  const base = slugify(translatedTitle) || englishSlug;
+async function localizedSlug(translatedFocusKeyword: string, translatedTitle: string, locale: string, englishSlug: string): Promise<string> {
+  const base = slugify(translatedFocusKeyword) || slugify(translatedTitle) || englishSlug;
   if (!(await slugExists(locale, base))) return base;
   let n = 2;
   while (await slugExists(locale, `${base}-${n}`)) n += 1;
@@ -378,7 +379,7 @@ export async function translateBlogPost(source: BlogPost, locale: string): Promi
           description: regionalizeEnglish(source.featuredImage.description, locale),
         }
       : null;
-    const slug = await localizedSlug(seoTitle || title, locale, source.slug);
+    const slug = await localizedSlug(focusKeyword, seoTitle || title, locale, source.slug);
 
     return {
       ...source, locale, slug, sourceSlug: source.slug, title, excerpt, seoTitle, seoDescription, focusKeyword, content,
@@ -422,7 +423,7 @@ export async function translateBlogPost(source: BlogPost, locale: string): Promi
     caption: source.featuredImage.caption ? await infer(source.featuredImage.caption, locale) : "",
     description: source.featuredImage.description ? await infer(source.featuredImage.description, locale) : "",
   } : null;
-  const slug = await localizedSlug(seoTitle || title, locale, source.slug);
+  const slug = await localizedSlug(focusKeyword, seoTitle || title, locale, source.slug);
 
   return { ...source, locale, slug, sourceSlug: source.slug, title, excerpt, seoTitle, seoDescription, focusKeyword, category, content,
     featuredImage: image, faqs, updatedAt: new Date().toISOString(),
