@@ -78,6 +78,11 @@ faqs: Array.isArray(body.faqs) ? body.faqs : existing.faqs,
       translationOrigin: locale === "en" ? existing.translationOrigin : "manual",
       translationSourceUpdatedAt: existing.translationSourceUpdatedAt,
       translationSourceHash: existing.translationSourceHash,
+      // Carry this forward untouched - the editor has no field for it, so
+      // the only way it would ever be lost is by leaving it out of this
+      // object (as this one used to), silently breaking the post's hreflang
+      // and sitemap linkage back to its English source on the next manual edit.
+      sourceSlug: existing.sourceSlug,
     };
 
   await savePost(post);
