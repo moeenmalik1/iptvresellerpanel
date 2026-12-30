@@ -15,18 +15,23 @@ export default function AdminDashboard() {
     const [bulkTranslating, setBulkTranslating] = useState(false);
     const [bulkLog, setBulkLog] = useState<string[]>([]);
 
-  // Every published English post whose slug is missing from at least one
+  // Every published English post missing a translation in at least one
   // other locale. These are the posts a translation run never reached —
   // typically because they were created before auto-translate-on-publish
   // existed, or because "Translate Missing Languages" was never clicked.
+  // Keyed by article identity (the English slug), not by a shared slug —
+  // a translation's own slug is now localized per locale, so it's tied
+  // back to its English source via sourceSlug (see getTranslatedPost).
   const missingTranslations = useMemo(() => {
-    const bySlugLocale = new Set(posts.map((p) => `${p.locale}:${p.slug}`));
+    const byArticleLocale = new Set(
+      posts.map((p) => `${p.locale}:${p.locale === "en" ? p.slug : p.sourceSlug ?? p.slug}`)
+    );
     return posts
       .filter((p) => p.locale === "en" && p.status === "published")
       .map((p) => ({
         post: p,
         missingLocales: TRANSLATION_LOCALES.filter(
-          (l) => !bySlugLocale.has(`${l}:${p.slug}`)
+          (l) => !byArticleLocale.has(`${l}:${p.slug}`)
         ),
       }))
       .filter((entry) => entry.missingLocales.length > 0);
@@ -210,9 +215,9 @@ export default function AdminDashboard() {
                                                                                                                     }}
                                                                                                                 >
                                                                                             {post.status === "published" ? "Published" : "Draft"}
-                                                                                           </span>
+                                                                                            </span>
                                                                                           <span style={{ fontSize: "0.7rem", color: "var(--text-muted)" }}>
-                                                                                          {post.locale.toUpperCase()} · {post.category}
+                                                                                            {post.locale.toUpperCase()} · {post.category}
                                                                                             </span>
                                                                       </div>
                                                                       <div
