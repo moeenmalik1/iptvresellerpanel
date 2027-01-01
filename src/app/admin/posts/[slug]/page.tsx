@@ -454,6 +454,55 @@ function PostEditor() {
     }
   };
 
+  // For when the English content was edited after it was last translated:
+  // "Translate Missing Languages" only fills locales with no translation at
+  // all, and deliberately refuses to touch an existing one that's gone
+  // stale (see publishTranslations' "Outdated AI translation" message) so a
+  // manual edit never gets silently clobbered. This button is the explicit
+  // opt-in to clobber it anyway - but only an AI-made translation that's
+  // actually outdated; a manually-edited one is still never touched, and
+  // the locale's existing URL (slug) never changes, only its content.
+  const handleForceRetranslate = async () => {
+    if (translating || saving !== null || isNew || locale !== "en") return;
+    if (!window.confirm(
+      "This re-translates every outdated AI translation of this post with the current English content, overwriting what's there now. Manually-edited translations are never touched. Continue?"
+    )) return;
+
+    setTranslating(true);
+    setError("");
+    setTranslationMessage("");
+
+    try {
+      const results = await runTranslationJob(displaySlug, [
+        "en-gb", "en-au", "es", "fr", "pt", "sv", "no",
+      ], true);
+
+      const published = results.filter(r => r.status === "published");
+      const skipped = results.filter(r => r.status === "skipped");
+      const failed = results.filter(r => r.status === "failed");
+
+      setTranslationMessage(
+        `Re-translate: ${published.length} updated, ` +
+        `${skipped.length} preserved, ${failed.length} failed.`
+      );
+
+      if (failed.length || results.length !== 7) {
+        setError(
+          "Some translations still need attention: " +
+          failed.map(r => `${r.locale}: ${r.message || "Failed"}`).join(" | ") +
+          (results.length !== 7 ? " | Incomplete API response" : "")
+        );
+      }
+    } catch (error) {
+      setError(
+        "Re-translation failed: " +
+        (error instanceof Error ? error.message : "Unknown error")
+      );
+    } finally {
+      setTranslating(false);
+    }
+  };
+
   const handleSave = async (status: "draft" | "published") => {
 
         setError("");
@@ -622,6 +671,15 @@ function PostEditor() {
                                                       style={ghostBtn}
                                                     >
                                                       {translating ? "Translating…" : "Translate Missing Languages"}
+                                                    </button>
+
+                                                    <button
+                                                      onClick={handleForceRetranslate}
+                                                      disabled={saving !== null || translating || isNew || locale !== "en"}
+                                                      title="Re-translate every outdated AI translation of this post with the current English content. Manually-edited translations are never touched."
+                                                      style={ghostBtn}
+                                                    >
+                                                      {translating ? "Translating…" : "Re-translate Outdated"}
                                                     </button>
 
                                                     <button onClick={() => handleSave("draft")} disabled={saving !== null} style={ghostBtn}>
