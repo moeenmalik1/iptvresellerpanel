@@ -33,9 +33,11 @@ export async function POST(req: NextRequest, { params }: { params: Promise<{ slu
     return NextResponse.json({ error: "Published English source blog not found." }, { status: 404 });
   }
   let requestedLocales: string[] = [...TRANSLATION_LOCALES];
+  let force = false;
   try {
     const body = await req.json().catch(() => ({}));
     if (Array.isArray(body.locales)) requestedLocales = body.locales.filter((x: unknown): x is string => typeof x === "string" && TRANSLATION_LOCALES.includes(x as never));
+    force = body.force === true;
   } catch { /* all locales by default */ }
   if (!requestedLocales.length) return NextResponse.json({ error: "No eligible locale specified." }, { status: 400 });
 
@@ -48,7 +50,7 @@ export async function POST(req: NextRequest, { params }: { params: Promise<{ slu
   // and the client polls GET on this same route for progress/completion.
   after(async () => {
     try {
-      const outcomes = await publishTranslations(source, requestedLocales);
+      const outcomes = await publishTranslations(source, requestedLocales, { force });
       await finishTranslationJob(slug, outcomes);
     } catch (error) {
       await failTranslationJob(slug, error instanceof Error ? error.message : String(error));
