@@ -355,7 +355,12 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/es/guides/iptv-service-provider-complete-guide-to-choosing-reliable-streaming-in-2026",
-        destination: "/es/guides/iptv-service-provider",
+        destination: "/es/guides/proveedores-de-servicios-iptv",
+        permanent: true,
+      },
+      {
+        source: "/es/guides/iptv-service-provider",
+        destination: "/es/guides/proveedores-de-servicios-iptv",
         permanent: true,
       },
       {
@@ -415,7 +420,12 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/fr/guides/iptv-service-provider-complete-guide-to-choosing-reliable-streaming-in-2026",
-        destination: "/fr/guides/iptv-service-provider",
+        destination: "/fr/guides/fournisseur-de-services-iptv",
+        permanent: true,
+      },
+      {
+        source: "/fr/guides/iptv-service-provider",
+        destination: "/fr/guides/fournisseur-de-services-iptv",
         permanent: true,
       },
       {
@@ -470,7 +480,12 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/no/guides/iptv-service-provider-complete-guide-to-choosing-reliable-streaming-in-2026",
-        destination: "/no/guides/iptv-service-provider",
+        destination: "/no/guides/iptv-tjenesteleverandr",
+        permanent: true,
+      },
+      {
+        source: "/no/guides/iptv-service-provider",
+        destination: "/no/guides/iptv-tjenesteleverandr",
         permanent: true,
       },
       {
@@ -530,7 +545,12 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/pt/guides/iptv-service-provider-complete-guide-to-choosing-reliable-streaming-in-2026",
-        destination: "/pt/guides/iptv-service-provider",
+        destination: "/pt/guides/provedor-de-servicos-iptv",
+        permanent: true,
+      },
+      {
+        source: "/pt/guides/iptv-service-provider",
+        destination: "/pt/guides/provedor-de-servicos-iptv",
         permanent: true,
       },
       {
@@ -585,7 +605,12 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/sv/guides/iptv-service-provider-complete-guide-to-choosing-reliable-streaming-in-2026",
-        destination: "/sv/guides/iptv-service-provider",
+        destination: "/sv/guides/iptv-tjansteleverantor",
+        permanent: true,
+      },
+      {
+        source: "/sv/guides/iptv-service-provider",
+        destination: "/sv/guides/iptv-tjansteleverantor",
         permanent: true,
       },
       {
