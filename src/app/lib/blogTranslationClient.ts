@@ -25,14 +25,15 @@ const TRANSLATE_POLL_TIMEOUT_MS = 280_000; // stay under the route's 300s maxDur
  */
 export async function runTranslationJob(
   displaySlug: string,
-  locales: string[]
+  locales: string[],
+  force = false
 ): Promise<TranslationResult[]> {
   const startRes = await fetch(
     `/api/admin/posts/${encodeURIComponent(displaySlug)}/translate`,
     {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ locales }),
+      body: JSON.stringify({ locales, force }),
     }
   );
   const startData = await startRes.json();
